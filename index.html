@@ -1,65 +1,2879 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f3f1eb">
-<meta name="description" content="Professor Lalit Kumar — microwave engineering, vacuum electronics and computational electromagnetics.">
-<title>Prof. Lalit Kumar — Engineering, Research & Education</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
-<style>
-:root{--paper:#f4f1eb;--white:#fcfbf8;--ink:#202824;--muted:#68716b;--line:#dedbd3;--blue:#354c42;--lime:#d8c7a6;--deep:#1d2924;--serif:'Playfair Display',Georgia,serif;--sans:'Manrope','DM Sans',Arial,sans-serif;--mono:'DM Mono',monospace}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:86px}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offset:4px}.wrap{width:min(1160px,calc(100% - 72px));margin:auto}
-header{height:78px;position:sticky;top:0;z-index:20;background:rgba(243,241,235,.93);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.navrow{height:100%;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:12px;font-weight:700;font-size:10px;letter-spacing:1.3px}.brand-mark{width:37px;height:37px;display:grid;place-items:center;border:1px solid var(--blue);color:var(--blue);font:500 16px var(--serif);letter-spacing:-1px}.brand-label{color:#69736c;font:9px var(--mono);letter-spacing:1.4px}nav{display:flex;align-items:center;gap:27px}nav a{font-size:10px;font-weight:700;letter-spacing:.4px;color:#5e6861}nav a:hover,nav a.active{color:var(--blue)}.nav-contact{background:var(--blue);color:white;padding:12px 16px}.menu{display:none;background:none;border:0;font:700 10px var(--sans);letter-spacing:1px}
-.hero{background:var(--deep);color:#f7f6ef;position:relative;overflow:hidden}.hero:before{content:"";position:absolute;width:660px;height:660px;border:1px solid #d8f36a24;border-radius:50%;right:-200px;top:-330px;box-shadow:0 0 0 65px #d8f36a0b,0 0 0 130px #d8f36a08}.hero:after{content:"";position:absolute;width:310px;height:310px;border:1px solid #d8f36a45;border-radius:50%;right:7%;bottom:-245px}.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:center;padding:110px 0 88px;min-height:590px}.eyebrow{font:10px var(--mono);letter-spacing:1.7px;text-transform:uppercase;color:var(--lime)}.hero h1{font:800 clamp(66px,9vw,116px)/.91 var(--sans);letter-spacing:-7px;margin:33px 0 25px}.hero h1 span{color:var(--lime);display:block;font-weight:500;font-family:var(--serif);font-style:italic;letter-spacing:-5px}.hero-role{font-size:12px;line-height:1.9;color:#c8d0c9}.hero-role strong{color:#fff;font-weight:700}.hero-intro{font:19px/1.6 var(--serif);color:#c6cec5;max-width:510px;margin:24px 0 30px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.button{font-size:10px;font-weight:800;letter-spacing:.5px;padding:15px 19px;display:inline-flex;align-items:center;gap:14px}.button.lime{background:var(--lime);color:var(--deep)}.button.outline{border:1px solid #ffffff55;color:white}.hero-side{position:relative;min-height:355px;display:flex;align-items:center;justify-content:center}.orbit{width:310px;height:310px;border:1px solid #d8f36a55;border-radius:50%;display:flex;align-items:center;justify-content:center;position:relative}.orbit:before{content:"";position:absolute;width:235px;height:235px;border:1px dashed #d8f36a55;border-radius:50%}.orbit:after{content:"";position:absolute;width:145px;height:145px;background:var(--lime);border-radius:50%;opacity:.95}.orbit-word{position:relative;z-index:1;color:var(--deep);font:600 46px var(--serif);letter-spacing:-4px}.side-note{position:absolute;bottom:12px;right:8px;font:9px var(--mono);color:#c7d1c8;letter-spacing:1.5px}.hero-index{border-top:1px solid #ffffff27;display:flex;justify-content:space-between;padding:17px 0 19px;color:#9eaaa0;font:9px var(--mono);letter-spacing:1.4px}
-.metrics{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line);background:var(--white)}.metric{padding:25px 30px;border-right:1px solid var(--line)}.metric:first-child{padding-left:max(36px,calc((100vw - 1160px)/2))}.metric:last-child{border:0}.metric b{font:500 28px var(--serif);display:block;color:var(--blue)}.metric span{font:9px var(--mono);letter-spacing:1px;color:var(--muted);text-transform:uppercase}
-.section{padding:100px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:190px 1fr;gap:60px}.section-tag{font:10px var(--mono);letter-spacing:1.5px;color:var(--blue);text-transform:uppercase;padding-top:9px}.section h2{font:700 clamp(38px,5vw,62px)/1.05 var(--sans);letter-spacing:-3px;margin:0 0 28px}.section h2 em{font:500 1em var(--serif);color:var(--blue)}.lead{font:22px/1.6 var(--serif);max-width:750px;margin:0 0 22px}.bodycopy{font-size:13px;line-height:2;color:#5e6962;max-width:760px}.bodycopy p{margin:0 0 16px}.credential-row{display:flex;flex-wrap:wrap;gap:9px;margin-top:25px}.credential{padding:10px 13px;border:1px solid #c8ccc1;font:9px var(--mono);letter-spacing:1px;background:#ffffff5c}
-.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:32px}.section-head p{max-width:260px;color:var(--muted);font-size:11px;line-height:1.8;margin:0}.research-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.research-card{background:var(--white);padding:25px 25px 27px;min-height:190px;border:1px solid #e2e2d9;position:relative;transition:transform .25s,border-color .25s}.research-card:hover{transform:translateY(-4px);border-color:var(--blue)}.research-card small{font:10px var(--mono);color:var(--blue)}.research-card h3{font:500 22px/1.25 var(--serif);margin:22px 0 9px}.research-card p{font-size:11px;line-height:1.8;color:var(--muted);margin:0;max-width:360px}.research-card .corner{position:absolute;right:21px;top:19px;color:#9da69c;font-size:16px}
-.experience{background:#e9ece3}.experience .section{border:0}.timeline{border-top:1px solid #cbd0c5}.event{display:grid;grid-template-columns:145px 1fr;gap:20px;padding:21px 0;border-bottom:1px solid #cbd0c5}.date{font:10px var(--mono);color:var(--blue);padding-top:4px}.event h3{font-size:14px;margin:0 0 5px}.event .org{font-size:10px;color:#718075;margin:0 0 7px}.event p:last-child{font-size:11px;line-height:1.7;color:#69736b;margin:0}
-.split{display:grid;grid-template-columns:1fr 1fr;gap:14px}.info-card{background:var(--white);padding:27px;border:1px solid #e2e2d9}.info-card .mini{font:9px var(--mono);color:var(--blue);letter-spacing:1.3px}.info-card h3{font:500 25px var(--serif);margin:18px 0 12px}.info-card p{font-size:11px;line-height:1.9;color:var(--muted);margin:0 0 14px}.textlink{display:inline-block;color:var(--blue);font-size:10px;font-weight:800;border-bottom:1px solid #b9c5bc;padding-bottom:4px}
-.publication{background:var(--blue);color:white}.publication .section{border:0}.publication .section-tag{color:var(--lime)}.publication h2 em{color:var(--lime)}.publication .bodycopy{color:#dce2dc}.pubstats{display:flex;gap:50px;flex-wrap:wrap;margin:35px 0}.pubstats b{display:block;font:500 47px var(--serif);color:var(--lime)}.pubstats span{font:9px var(--mono);letter-spacing:1px;color:#d7dff8}.pub-links{display:flex;gap:12px;flex-wrap:wrap}.pub-links a{padding:13px 16px;border:1px solid #ffffff75;font-size:10px;font-weight:700}.pub-links a:hover{background:var(--lime);color:var(--deep);border-color:var(--lime)}
-.contact{background:var(--deep);color:#f7f6ef;padding:88px 0 65px}.contact-top{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;padding-bottom:55px;border-bottom:1px solid #ffffff2c}.contact h2{font:700 clamp(42px,6vw,72px)/1 var(--sans);letter-spacing:-4px;margin:18px 0}.contact h2 em{font:500 1em var(--serif);color:var(--lime)}.contact-intro{color:#b8c4b9;font-size:12px;line-height:1.9;max-width:360px}.contact-details{display:grid;grid-template-columns:1fr 1fr;gap:30px}.contact-item small{font:9px var(--mono);letter-spacing:1.4px;color:var(--lime);display:block;margin-bottom:12px}.contact-item p,.contact-item a{font-size:12px;line-height:1.9;color:#e7ece5;margin:0;overflow-wrap:anywhere}.contact-item a:hover{color:var(--lime)}.contact-bottom{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-top:25px;color:#8e9c91;font:9px var(--mono);letter-spacing:1px}.contact-bottom a{color:var(--lime)}
-@media(max-width:850px){.wrap{width:calc(100% - 48px)}nav{gap:15px}.hero-grid{gap:20px}.section{grid-template-columns:140px 1fr;gap:35px}.metric{padding:22px 16px}.metric:first-child{padding-left:24px}}
-@media(max-width:650px){.wrap{width:calc(100% - 40px)}header{height:68px}.menu{display:block}nav{display:none;position:absolute;top:67px;left:0;right:0;background:var(--paper);padding:10px 20px 20px;flex-direction:column;align-items:stretch;gap:0;border-bottom:1px solid var(--line)}nav.open{display:flex}nav a{padding:13px 0;border-bottom:1px solid var(--line)}nav .nav-contact{margin-top:12px;text-align:center;padding:13px}.hero-grid{display:block;padding:76px 0 60px;min-height:0}.hero h1{font-size:clamp(61px,16vw,86px);letter-spacing:-4px;margin:27px 0 20px}.hero h1 span{letter-spacing:-3px}.hero-intro{font-size:17px}.hero-side{min-height:220px;margin-top:40px}.orbit{width:205px;height:205px}.orbit:before{width:155px;height:155px}.orbit:after{width:100px;height:100px}.orbit-word{font-size:33px}.side-note{right:0;bottom:0}.metrics{grid-template-columns:1fr 1fr}.metric{padding:19px 20px;border-bottom:1px solid var(--line)}.metric:first-child{padding-left:20px}.metric:nth-child(2){border-right:0}.metric b{font-size:25px}.section{display:block;padding:68px 0}.section-tag{margin-bottom:26px}.section h2{font-size:43px;letter-spacing:-2px}.lead{font-size:19px}.section-head{display:block}.section-head p{margin-top:15px}.research-grid,.split{grid-template-columns:1fr}.research-card{min-height:155px}.event{grid-template-columns:100px 1fr;gap:12px}.date{font-size:9px;line-height:1.6}.contact{padding:68px 0 35px}.contact-top{display:block;padding-bottom:35px}.contact h2{font-size:54px}.contact-details{margin-top:32px;grid-template-columns:1fr;gap:24px}.pubstats{gap:30px}.pubstats b{font-size:40px}.contact-bottom{font-size:8px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.research-card{transition:none}}
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prof. Dr. Lalit Kumar</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 
-/* Refined palette and finish: quiet forest, parchment and brushed champagne */
-.hero:before{border-color:#d8c7a62b;box-shadow:0 0 0 65px #d8c7a60d,0 0 0 130px #d8c7a608}
-.hero:after{border-color:#d8c7a64a}
-.orbit{border-color:#d8c7a66b}.orbit:before{border-color:#d8c7a65c}.orbit:after{background:var(--lime)}
-.orbit-word{color:var(--deep)}
-.metric b{color:var(--blue)}
-.section-tag,.research-card small,.date,.info-card .mini,.textlink{color:var(--blue)}
-.research-card:hover{border-color:#89998d}
-.publication{background:#354c42;color:#fbfaf6}
-.publication .section-tag{color:var(--lime)}
-.publication h2 em{color:var(--lime)}
-.publication .bodycopy{color:#e0e6df}
-.publication .pubstats b{color:var(--lime)}
-.publication .pubstats span{color:#e0e6df}
-.publication .pub-links a{border-color:#aebbb0;color:#fbfaf6}
-.publication .pub-links a:hover{background:var(--lime);color:var(--deep);border-color:var(--lime)}
-.contact{background:#1d2924}
-.button.lime{background:var(--lime);color:#1d2924}
-.nav-contact{background:var(--blue);color:#fff}
-@media(max-width:650px){.brand-label{font-size:8px;letter-spacing:1.1px}}
-</style>
+  <style type="text/tailwindcss">
+    
+    @custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+--color-surface: #ffffff;
+--color-surface-subtle: #f8fafc;
+--color-text: #0f172a;
+--color-text-muted: #475569;
+--color-primary: #1d4ed8;
+--color-secondary: #0284c7;
+--color-border: #e2e8f0;
+}
+
+html.dark {
+--color-surface: #0f172a;
+--color-surface-subtle: #1e293b;
+--color-text: #f8fafc;
+--color-text-muted: #94a3b8;
+--color-primary: #3b82f6;
+--color-secondary: #38bdf8;
+--color-border: #334155;
+}
+
+body {
+background-color: var(--color-surface);
+color: var(--color-text);
+}
+  </style>
 </head>
 <body>
-<header><div class="wrap navrow"><a class="brand" href="#home" aria-label="Academic profile home"><span class="brand-mark">LK</span><span class="brand-label">ACADEMIC PROFILE</span></a><button class="menu" aria-expanded="false" aria-controls="nav">MENU</button><nav id="nav" aria-label="Main navigation"><a href="#about">About</a><a href="#research">Research</a><a href="#experience">Experience</a><a href="#teaching">Teaching</a><a href="#publications">Publications</a><a class="nav-contact" href="#contact">Contact ↗</a></nav></div></header>
-<main>
-<section class="hero" id="home"><div class="wrap hero-grid"><div><div class="eyebrow">ENGINEERING · RESEARCH · EDUCATION</div><h1>Prof. Lalit <span>Kumar.</span></h1><div class="hero-role"><strong>Professor of Practice</strong><br>Department of Electrical and Electronics Engineering<br>BITS Pilani, Hyderabad Campus</div><p class="hero-intro">Advancing microwave engineering and vacuum electronics through research, technology development and academic mentorship.</p><div class="hero-actions"><a class="button lime" href="#research">Explore research <span>↘</span></a><a class="button outline" href="#contact">Get in touch <span>↗</span></a></div></div><div class="hero-side"><div class="orbit"><span class="orbit-word">LK</span></div><div class="side-note">MICROWAVE · ELECTRONICS · SYSTEMS</div></div></div><div class="wrap hero-index"><span>ACADEMIC PROFILE / INDIA</span><span>SCROLL TO EXPLORE ↓</span></div></section>
-<div class="metrics"><div class="metric"><b>40+ yrs</b><span>Engineering experience</span></div><div class="metric"><b>84+</b><span>Indexed publications</span></div><div class="metric"><b>525</b><span>Citations · profile snapshot</span></div><div class="metric"><b>11</b><span>H-index · profile snapshot</span></div></div>
-<section class="section wrap" id="about"><div class="section-tag">01 / ABOUT</div><div><h2>Engineering ideas.<br><em>Real-world impact.</em></h2><p class="lead">Dr. Lalit Kumar is an academic and microwave electronics specialist with a career spanning scientific research, technology development, institutional leadership and teaching.</p><div class="bodycopy"><p>He is currently Professor of Practice in the Department of Electrical and Electronics Engineering at BITS Pilani, Hyderabad Campus. His professional interests centre on microwave vacuum electronic devices, vacuum microelectronics and computational electromagnetics.</p><p>Over several decades, his work has covered the theory, simulation and engineering development of microwave tubes and high-power microwave systems, alongside national and international collaborative projects.</p></div><div class="credential-row"><span class="credential">FNAE</span><span class="credential">FIETE</span><span class="credential">FVEDAS</span><span class="credential">SMIEEE</span></div></div></section>
-<section class="section wrap" id="research"><div class="section-tag">02 / RESEARCH</div><div><div class="section-head"><h2>Areas of <em>expertise.</em></h2><p>Research interests and technical contributions across microwave and vacuum electronic technologies.</p></div><div class="research-grid"><article class="research-card"><small>01 / DEVICES</small><span class="corner">↗</span><h3>Microwave Vacuum Electronic Devices</h3><p>Design, analysis and development of coaxial magnetrons, helix and coupled-cavity TWTs, multi-beam klystrons and gyrotrons.</p></article><article class="research-card"><small>02 / MODELLING</small><span class="corner">↗</span><h3>Computational Electromagnetics</h3><p>Electromagnetic simulation, computer-aided design and numerical analysis for high-frequency devices and systems.</p></article><article class="research-card"><small>03 / TECHNOLOGY</small><span class="corner">↗</span><h3>Vacuum Microelectronics</h3><p>Vacuum electronic devices, electron-beam technologies and their engineering applications.</p></article><article class="research-card"><small>04 / SYSTEMS</small><span class="corner">↗</span><h3>Microwave Power & Transmitters</h3><p>Microwave power modules, compact transmitters, high-power microwave sources and device-to-system development.</p></article></div><div style="margin-top:25px"><a class="textlink" href="https://www.inae.in/expert-profile-view/?cid=1873" target="_blank" rel="noopener">Full technical profile at INAE ↗</a></div></div></section>
-<section class="experience" id="experience"><div class="section wrap"><div class="section-tag">03 / EXPERIENCE</div><div><h2>A career in <em>research & leadership.</em></h2><div class="timeline"><article class="event"><span class="date">2024 — PRESENT</span><div><h3>Professor of Practice</h3><p class="org">BITS Pilani · Hyderabad Campus</p><p>Department of Electrical and Electronics Engineering.</p></div></article><article class="event"><span class="date">2021 — PRESENT</span><div><h3>Adjunct Professor</h3><p class="org">BITS Pilani · Hyderabad</p><p>Academic association recorded in the INAE expert profile.</p></div></article><article class="event"><span class="date">2016 — 2018</span><div><h3>Chairman, Centre for Personnel Talent Management (CEPTAM)</h3><p class="org">DRDO · New Delhi</p><p>Institutional leadership and talent management.</p></div></article><article class="event"><span class="date">2016</span><div><h3>Adjunct Professor</h3><p class="org">IIT Roorkee</p><p>Academic appointment recorded in the INAE expert profile.</p></div></article><article class="event"><span class="date">2016 — PRESENT</span><div><h3>Editor, IEEE Transactions on Electron Devices</h3><p class="org">IEEE</p><p>Editorial service in the field of electronic devices.</p></div></article><article class="event"><span class="date">2003 — 2015</span><div><h3>Director, Microwave Tube Research & Development Centre</h3><p class="org">DRDO · Bengaluru</p><p>Led microwave tube research and development.</p></div></article><article class="event"><span class="date">1997 — 2003</span><div><h3>Additional / Associate Director</h3><p class="org">MTRDC · DRDO, Bengaluru</p><p>Progressive technical and laboratory leadership roles.</p></div></article><article class="event"><span class="date">1978 — 1997</span><div><h3>Scientist</h3><p class="org">CSIR–CEERI · Pilani</p><p>Microwave Tubes Division; research and development.</p></div></article></div></div></div></section>
-<section class="section wrap" id="teaching"><div class="section-tag">04 / TEACHING & ACADEMICS</div><div><h2>Connecting research<br>with <em>learning.</em></h2><div class="bodycopy"><p>Teaching and academic engagement through the Department of Electrical and Electronics Engineering at BITS Pilani, Hyderabad Campus.</p><p>For current course allocations, teaching activities and faculty updates, use the official BITS faculty page.</p></div><div class="split" style="margin-top:25px"><article class="info-card"><div class="mini">FACULTY PROFILE</div><h3>Teaching & courses</h3><p>Official faculty overview and teaching information hosted by BITS Pilani.</p><a class="textlink" href="https://www.bits-pilani.ac.in/hyderabad/teaching/?faculty=prof-lalit-kumar" target="_blank" rel="noopener">View teaching details ↗</a></article><article class="info-card"><div class="mini">ACADEMIC QUALIFICATIONS</div><h3>M.Sc. · Ph.D.</h3><p>M.Sc. in Physics, Meerut University (1973); Ph.D., BITS Pilani (1980).</p><a class="textlink" href="https://www.inae.in/expert-profile-view/?cid=1873" target="_blank" rel="noopener">View expert profile ↗</a></article></div></div></section>
-<section class="section wrap" id="projects"><div class="section-tag">05 / PROJECTS & FACILITIES</div><div><h2>Research in <em>practice.</em></h2><div class="split"><article class="info-card"><div class="mini">RESEARCH PROJECTS</div><h3>Projects & collaborations</h3><p>Work includes microwave tube development, electron-beam simulation, microwave power modules and collaborative research projects.</p><a class="textlink" href="https://www.bits-pilani.ac.in/hyderabad/research-projects/?faculty=prof-lalit-kumar" target="_blank" rel="noopener">BITS research projects ↗</a></article><article class="info-card"><div class="mini">FACILITIES</div><h3>Laboratories & facilities</h3><p>Explore institutional facilities and research infrastructure through the official faculty portal.</p><a class="textlink" href="https://www.bits-pilani.ac.in/hyderabad/facilities/?faculty=prof-lalit-kumar" target="_blank" rel="noopener">Explore facilities ↗</a></article></div><div class="bodycopy" style="margin-top:22px"><p>Consultancy areas: microwave components, devices and systems — design and development.</p></div></div></section>
-<section class="publication" id="publications"><div class="section wrap"><div class="section-tag">06 / PUBLICATIONS</div><div><h2>Research that<br><em>moves the field.</em></h2><p class="bodycopy">The institutional research profile lists 84 publications, including journal articles, conference proceedings and editorial contributions. Publication records and citation indicators can change as databases update.</p><div class="pubstats"><div><b>84</b><span>PUBLICATIONS</span></div><div><b>525</b><span>CITATIONS*</span></div><div><b>11</b><span>H-INDEX*</span></div></div><div class="pub-links"><a href="https://bits-pilani.irins.org/profile/612435" target="_blank" rel="noopener">Institutional publication profile ↗</a><a href="https://scholar.google.co.in/citations?user=hy_2NsUAAAAJ" target="_blank" rel="noopener">Google Scholar ↗</a><a href="https://www.scopus.com/authid/detail.uri?authorId=57550067500" target="_blank" rel="noopener">Scopus ↗</a></div><p style="font:9px var(--mono);color:#dce2dc;margin-top:18px">*Citation and h-index figures reflect the indexed profile snapshot and may change.</p></div></div></section>
-<section class="section wrap" id="education"><div class="section-tag">07 / EDUCATION & RECOGNITION</div><div><h2>Academic foundations.<br><em>Professional service.</em></h2><div class="split"><article class="info-card"><div class="mini">EDUCATION</div><h3>Ph.D. · 1980</h3><p>Birla Institute of Technology and Science, Pilani.</p><p>M.Sc. in Physics, Meerut University, 1973.</p></article><article class="info-card"><div class="mini">FELLOWSHIPS & SERVICE</div><h3>Professional affiliations</h3><p>FNAE · FIETE · FVEDAS · SMIEEE. Elected Fellow of the Indian National Academy of Engineering in 2015.</p><p>Former Member, IEEE Electron Devices Society Sectional Committee on Vacuum Electronic Devices; Member, IEEE Delhi Section Executive Committee (2017–2019).</p></article></div><div class="bodycopy" style="margin-top:20px"><p>Conference leadership includes General Chair, 12th IEEE International Conference on Vacuum Electronics (IVEC 2011), Bengaluru. Visiting research appointments include Lancaster University, UK, and DAAD fellowship visits in Germany.</p></div></div></section>
-<section class="contact" id="contact"><div class="wrap"><div class="contact-top"><div><div class="eyebrow">LET'S CONNECT</div><h2>Contact <em>Prof. Kumar.</em></h2><p class="contact-intro">For academic enquiries, research collaboration, consultancy and professional correspondence.</p></div><div class="contact-details"><div class="contact-item"><small>INSTITUTIONAL EMAIL</small><a href="mailto:lalitkumar@hyderabad.bits-pilani.ac.in">lalitkumar@hyderabad.bits-pilani.ac.in</a></div><div class="contact-item"><small>PROFESSIONAL EMAIL</small><a href="mailto:dr.kumarlalit@gmail.com">dr.kumarlalit@gmail.com</a></div><div class="contact-item"><small>OFFICE / INSTITUTION</small><p>Department of Electrical and Electronics Engineering<br>BITS Pilani, Hyderabad Campus<br>Jawahar Nagar, Kapra Mandal<br>Medchal District – 500 078<br>Telangana, India</p></div><div class="contact-item"><small>PROFESSIONAL LINKS</small><p><a href="https://www.bits-pilani.ac.in/hyderabad/lalit-kumar/" target="_blank" rel="noopener">BITS faculty profile ↗</a><br><a href="https://www.inae.in/expert-profile-view/?cid=1873" target="_blank" rel="noopener">INAE expert profile ↗</a><br><a href="https://scholar.google.co.in/citations?user=hy_2NsUAAAAJ" target="_blank" rel="noopener">Google Scholar ↗</a><br><a href="https://www.scopus.com/authid/detail.uri?authorId=57550067500" target="_blank" rel="noopener">Scopus author profile ↗</a></p></div></div></div><div class="contact-bottom"><span>© <span id="year">2026</span> PROF. LALIT KUMAR</span><span>BUILT FOR RESEARCH · ENGINEERING · EDUCATION</span><a href="#home">BACK TO TOP ↑</a></div></div></section>
-</main>
+
+
+  <header
+  class="sticky top-0 z-50 w-full backdrop-blur-md bg-[var(--color-surface)]/90 border-b border-[var(--color-border)] transition-colors duration-300">
+
+  <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10 h-20 flex items-center justify-between gap-4">
+
+    <!-- Brand / Name & Avatar with Adaptive Gradient Backdrop -->
+    <a href="javascript:void(0)" onclick="scrollToTarget('home')" class="flex items-center gap-3 min-w-0 group">
+      <!-- Avatar Outer Container with Gradient & Micro-Border -->
+      <div
+        class="relative w-11 h-11 shrink-0 rounded-xl p-[1.5px] bg-gradient-to-tr from-blue-600 via-indigo-500 to-teal-400 shadow-sm group-hover:shadow-md transition-all duration-300">
+        <!-- Inner Image Frame -->
+        <div
+          class="relative w-full h-full rounded-[10px] overflow-hidden bg-gradient-to-b from-blue-50 via-slate-100 to-blue-100/60 dark:from-slate-800 dark:via-slate-850 dark:to-slate-900 flex items-center justify-center">
+          <div
+            class="absolute inset-0 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-blue-500/20 via-transparent to-transparent pointer-events-none">
+          </div>
+
+          <img src="https://bharatdefencetechshow.com/images/speakers/lalitji.png" alt="Prof. Dr. Lalit Kumar"
+            class="relative z-10 w-full h-full object-cover object-top transition-transform duration-300 group-hover:scale-110"
+            onerror="this.onerror=null; this.src='https://ui-avatars.com/api/?name=Lalit+Kumar&background=1d4ed8&color=fff&size=128';" />
+        </div>
+      </div>
+
+      <div class="flex flex-col min-w-0">
+        <span
+          class="text-base sm:text-lg font-extrabold text-[var(--color-text)] font-heading tracking-tight leading-tight truncate">
+          Prof. Dr. Lalit Kumar
+        </span>
+        <span class="text-xs sm:text-sm font-bold text-blue-600 dark:text-blue-400 leading-snug truncate">
+          Department of Electrical and Electronics Engineering
+        </span>
+      </div>
+    </a>
+
+    <!-- Desktop Navigation Links -->
+    <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-[var(--color-text-muted)]">
+      <a href="javascript:void(0)" onclick="scrollToTarget('about')"
+        class="hover:text-[var(--color-primary)] transition-colors">About</a>
+      <a href="javascript:void(0)" onclick="scrollToTarget('journey')"
+        class="hover:text-[var(--color-primary)] transition-colors">Journey &amp; Honors</a>
+      <a href="javascript:void(0)" onclick="scrollToTarget('research')"
+        class="hover:text-[var(--color-primary)] transition-colors">Research</a>
+      <a href="javascript:void(0)" onclick="scrollToTarget('publications')"
+        class="hover:text-[var(--color-primary)] transition-colors">Publications &amp; Media</a>
+      <a href="javascript:void(0)" onclick="scrollToTarget('contact')"
+        class="hover:text-[var(--color-primary)] transition-colors">Inquiries</a>
+    </nav>
+
+    <!-- Right Controls: Theme Switcher, Contact CTA & Mobile Menu Toggle -->
+    <div class="flex items-center gap-2.5 sm:gap-3 shrink-0">
+      <!-- Theme Switcher (Sun in Light Mode, Moon in Dark Mode) -->
+      <button type="button" onclick="toggleHeaderTheme()"
+        class="p-2.5 rounded-xl border border-[var(--color-border)] bg-[var(--color-surface-subtle)] text-[var(--color-text)] hover:border-[var(--color-primary)] transition-all cursor-pointer"
+        title="Toggle Light/Dark Theme" aria-label="Toggle Theme">
+        <!-- Sun Icon (Visible when Light) -->
+        <svg id="headerSunIcon" class="w-4 h-4 block dark:hidden text-amber-500" fill="none" stroke="currentColor"
+          stroke-width="2.2" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2.2" />
+          <path stroke-linecap="round" stroke-linejoin="round"
+            d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41m14.14-14.14l-1.41 1.41" />
+        </svg>
+
+        <!-- Moon Icon (Visible when Dark) -->
+        <svg id="headerMoonIcon" class="w-4 h-4 hidden dark:block text-slate-200" fill="none" stroke="currentColor"
+          stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round"
+            d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+        </svg>
+      </button>
+
+      <!-- Desktop Contact Pill -->
+      <a href="javascript:void(0)" onclick="scrollToTarget('contact')"
+        class="hidden sm:inline-flex px-5 py-2.5 rounded-full bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold shadow-xs transition-colors cursor-pointer">
+        Contact
+      </a>
+
+      <!-- Mobile Menu Button -->
+      <button type="button" onclick="toggleMobileNav()"
+        class="md:hidden p-2.5 rounded-xl border border-[var(--color-border)] bg-[var(--color-surface-subtle)] text-[var(--color-text)] hover:border-[var(--color-primary)] transition-all cursor-pointer"
+        aria-label="Open Navigation Menu" aria-expanded="false" id="mobileNavBtn">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+  </div>
+
+  <!-- Collapsible Mobile Navigation Drawer -->
+  <nav id="mobileNavMenu"
+    class="hidden md:hidden border-t border-[var(--color-border)] bg-[var(--color-surface)] px-5 py-4 space-y-2.5 text-sm font-semibold text-[var(--color-text-muted)]">
+    <a href="javascript:void(0)" onclick="scrollToTarget('about'); closeMobileNav();"
+      class="block py-1.5 hover:text-[var(--color-primary)] transition-colors">About</a>
+    <a href="javascript:void(0)" onclick="scrollToTarget('journey'); closeMobileNav();"
+      class="block py-1.5 hover:text-[var(--color-primary)] transition-colors">Journey &amp; Honors</a>
+    <a href="javascript:void(0)" onclick="scrollToTarget('research'); closeMobileNav();"
+      class="block py-1.5 hover:text-[var(--color-primary)] transition-colors">Research</a>
+    <a href="javascript:void(0)" onclick="scrollToTarget('publications'); closeMobileNav();"
+      class="block py-1.5 hover:text-[var(--color-primary)] transition-colors">Publications &amp; Media</a>
+    <a href="javascript:void(0)" onclick="scrollToTarget('contact'); closeMobileNav();"
+      class="block py-1.5 text-blue-600 dark:text-blue-400 font-bold">Contact &amp; Inquiries</a>
+  </nav>
+
+  <script>
+    function toggleMobileNav() {
+      const menu = document.getElementById('mobileNavMenu');
+      const btn = document.getElementById('mobileNavBtn');
+      if (!menu) return;
+      const isHidden = menu.classList.toggle('hidden');
+      if (btn) btn.setAttribute('aria-expanded', String(!isHidden));
+    }
+
+    function closeMobileNav() {
+      const menu = document.getElementById('mobileNavMenu');
+      const btn = document.getElementById('mobileNavBtn');
+      if (menu) menu.classList.add('hidden');
+      if (btn) btn.setAttribute('aria-expanded', 'false');
+    }
+
+    function scrollToTarget(id) {
+      if (id === 'home' || id === 'about') {
+        if (typeof window.scrollToTop === 'function') {
+          window.scrollToTop();
+        } else {
+          window.scrollTo({
+            top: 0,
+            behavior: 'smooth'
+          });
+        }
+        return;
+      }
+
+      let target = null;
+
+      if (id === 'research' || id === 'lambda' || id === 'rd-achievements' || id === 'services') {
+        target = document.getElementById('research') ||
+          document.getElementById('lambda') ||
+          document.getElementById('rd-achievements') ||
+          document.querySelector('section[id*="research"]') ||
+          Array.from(document.querySelectorAll('section, div')).find(el => {
+            const txt = el.textContent || '';
+            return txt.includes('Traveling-Wave Tubes') ||
+              txt.includes('Scholarly Contributions') ||
+              txt.includes('Thematic Contributions');
+          });
+      } else if (id === 'journey' || id === 'credentials') {
+        target = document.getElementById('journey') ||
+          document.getElementById('credentials') ||
+          document.querySelector('section[id*="journey"]') ||
+          Array.from(document.querySelectorAll('section')).find(s => {
+            const txt = s.textContent || '';
+            return txt.includes('Professional Journey') || txt.includes('Honors & Credentials');
+          });
+      } else if (id === 'publications') {
+        target = document.getElementById('publications') ||
+          document.querySelector('section[id*="publication"]') ||
+          Array.from(document.querySelectorAll('section')).find(s => {
+            const txt = s.textContent || '';
+            return txt.includes('Publications & Media');
+          });
+      } else if (id === 'contact' || id === 'inquiries') {
+        target = document.getElementById('contact') ||
+          document.querySelector('section[id*="contact"]');
+      } else {
+        target = document.getElementById(id);
+      }
+
+      if (target) {
+        target.scrollIntoView({
+          behavior: 'smooth',
+          block: 'start'
+        });
+      }
+    }
+
+    function toggleHeaderTheme() {
+      if (typeof window.toggleTheme === 'function') {
+        window.toggleTheme();
+        return;
+      }
+      const html = document.documentElement;
+      const isDark = html.classList.toggle('dark');
+      localStorage.setItem('theme-preference', isDark ? 'dark' : 'light');
+      localStorage.setItem('theme', isDark ? 'dark' : 'light');
+      if (typeof updateThemeIcons === 'function') {
+        updateThemeIcons(isDark);
+      }
+    }
+  </script>
+</header>
+  <!-- ================= ABOUT / HERO HOME SECTION ================= -->
+<section id="about"
+  class="w-full relative clear-both block pt-8 pb-12 sm:pt-10 sm:pb-14 scroll-mt-20 bg-gradient-to-b from-slate-50 via-white to-slate-50/60 dark:from-slate-950 dark:via-slate-900 dark:to-slate-900 transition-colors duration-300">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+
+      <!-- Left Column: First-Person Biography, Research Interests & Metric Strip (8 Cols) -->
+      <div class="lg:col-span-8 lg:order-1 flex flex-col gap-5">
+
+        <div
+          class="p-5 sm:p-6 rounded-3xl bg-white dark:bg-slate-800/70 border border-slate-200/90 dark:border-slate-700/80 shadow-2xs">
+          <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
+            Former Director of the Microwave Tube Research &amp; Development Centre (MTRDC), DRDO for over a decade, I
+            led the
+            indigenous development of helix- and coupled-cavity TWTs, coaxial magnetrons, multi-beam klystrons, MPMs,
+            and compact
+            transmitters. My foundational research spans high-power microwave sources (Vircator, Relativistic Magnetron,
+            MILO,
+            Gyrotron), vacuum microelectronics (CNT field emitters, micro-triodes), and authoring the PIERCE (2.5D) and
+            LKOBRA
+            (3D) simulation suites. I currently serve as Editor of IEEE Electron Device Letters.
+          </p>
+
+          <!-- Current Research Interests -->
+          <div class="mt-4 pt-3.5 border-t border-slate-100 dark:border-slate-700/70">
+            <span
+              class="text-[11px] font-extrabold uppercase tracking-wider text-slate-500 dark:text-slate-400 block mb-2">
+              Current Research Interests
+            </span>
+            <div class="flex flex-wrap gap-1.5 text-xs font-semibold">
+              <span
+                class="px-3 py-1 rounded-full bg-blue-50 dark:bg-blue-950/50 text-blue-700 dark:text-blue-300 border border-blue-200/70 dark:border-blue-800/60">
+                High-Power Microwaves (HPM) &amp; Directed Energy
+              </span>
+              <span
+                class="px-3 py-1 rounded-full bg-cyan-50 dark:bg-cyan-950/50 text-cyan-700 dark:text-cyan-300 border border-cyan-200/70 dark:border-cyan-800/60">
+                Traveling-Wave Tubes (TWTs) &amp; Slow-Wave Structures
+              </span>
+              <span
+                class="px-3 py-1 rounded-full bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 border border-emerald-200/70 dark:border-emerald-800/60">
+                Electron Optics, PPM Focusing &amp; Depressed Collectors
+              </span>
+              <span
+                class="px-3 py-1 rounded-full bg-amber-50 dark:bg-amber-950/50 text-amber-700 dark:text-amber-300 border border-amber-200/70 dark:border-amber-800/60">
+                Millimeter-Wave &amp; Sub-THz Vacuum Devices
+              </span>
+              <span
+                class="px-3 py-1 rounded-full bg-purple-50 dark:bg-purple-950/50 text-purple-700 dark:text-purple-300 border border-purple-200/70 dark:border-purple-800/60">
+                Microwave Power Modules (MPMs)
+              </span>
+              <span
+                class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-700/60 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-600">
+                3D Electromagnetic &amp; PIC Simulation
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4-Stat Metric Strip -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+          <div
+            class="p-3.5 rounded-2xl bg-white dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700/80 text-center shadow-2xs">
+            <div class="text-xl sm:text-2xl font-extrabold text-blue-600 dark:text-blue-400 font-heading">40+</div>
+            <div class="text-[11px] font-semibold text-slate-600 dark:text-slate-300 mt-0.5">Years R&amp;D Leadership
+            </div>
+          </div>
+          <div
+            class="p-3.5 rounded-2xl bg-white dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700/80 text-center shadow-2xs">
+            <div class="text-xl sm:text-2xl font-extrabold text-cyan-600 dark:text-cyan-400 font-heading">100+</div>
+            <div class="text-[11px] font-semibold text-slate-600 dark:text-slate-300 mt-0.5">Peer-Reviewed Publications
+            </div>
+          </div>
+          <div
+            class="p-3.5 rounded-2xl bg-white dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700/80 text-center shadow-2xs">
+            <div class="text-xl sm:text-2xl font-extrabold text-emerald-600 dark:text-emerald-400 font-heading">4+</div>
+            <div class="text-[11px] font-semibold text-slate-600 dark:text-slate-300 mt-0.5">Patents &amp; Proprietary
+              Codes</div>
+          </div>
+          <div
+            class="p-3.5 rounded-2xl bg-white dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700/80 text-center shadow-2xs">
+            <div class="text-xl sm:text-2xl font-extrabold text-amber-600 dark:text-amber-400 font-heading">7+</div>
+            <div class="text-[11px] font-semibold text-slate-600 dark:text-slate-300 mt-0.5">National &amp; Society
+              Awards</div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Right Column: Portrait & Action Buttons (4 Cols) -->
+      <div class="lg:col-span-4 lg:order-2 flex flex-col items-center text-center">
+        <div class="relative group mb-4">
+          <!-- Ambient Electromagnetic Glow Rings -->
+          <div
+            class="absolute -inset-2 rounded-full bg-gradient-to-tr from-blue-600 via-cyan-400 to-indigo-600 opacity-30 blur-lg group-hover:opacity-50 transition-opacity duration-500">
+          </div>
+          <div
+            class="relative w-44 h-44 sm:w-52 sm:h-52 rounded-full p-1.5 bg-gradient-to-tr from-blue-600 to-cyan-400 shadow-xl">
+            <img src="https://bharatdefencetechshow.com/images/speakers/lalitji.png" alt="Prof. Dr. Lalit Kumar"
+              referrerpolicy="no-referrer"
+              onerror="this.onerror=null;this.src='data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20240%20240%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22bg%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230f172a%22%2F%3E%3Cstop%20offset%3D%2255%25%22%20stop-color%3D%22%231e3a8a%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%230284c7%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22240%22%20height%3D%22240%22%20fill%3D%22url(%23bg)%22%2F%3E%3Ctext%20x%3D%22120%22%20y%3D%22132%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22sans-serif%22%20font-size%3D%2268%22%20font-weight%3D%22800%22%3ELK%3C%2Ftext%3E%3C%2Fsvg%3E';"
+              class="w-full h-full object-cover object-top rounded-full bg-slate-200 dark:bg-slate-800" />
+          </div>
+        </div>
+
+        <p class="text-xs text-slate-500 dark:text-slate-400">
+          Birla Institute of Technology &amp; Science (BITS) Pilani, Hyderabad Campus
+        </p>
+
+        <!-- Primary Action Buttons + LinkedIn Profile on Home Page -->
+        <div class="mt-4 flex flex-wrap items-center justify-center gap-2.5">
+          <a href="https://linkedin.com/in/dr-lalitkumar" target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#0A66C2] hover:bg-[#004182] text-white text-xs font-bold shadow-xs transition-all">
+            <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
+              <path
+                d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+            </svg>
+            <span>LinkedIn Profile</span>
+          </a>
+
+
+
+          <a href="#contact"
+            class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-blue-500 text-slate-800 dark:text-slate-200 text-xs font-bold transition-all">
+            <span>Contact</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+  <!-- ================= COMPACT SINGLE-VIEW JOURNEY, HONORS, FELLOWSHIPS & AWARDS ================= -->
+<section id="journey"
+  class="w-full relative clear-both block py-8 sm:py-10 scroll-mt-20 bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 transition-colors duration-300">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <!-- Top Inline Header -->
+    <div class="flex items-center gap-2.5 pb-4 mb-5 border-b border-slate-200 dark:border-slate-800">
+      <span class="w-2.5 h-2.5 rounded-full bg-blue-600"></span>
+      <h2 class="text-2xl sm:text-3xl font-extrabold font-heading text-slate-900 dark:text-white tracking-tight">
+        Professional Journey
+      </h2>
+    </div>
+
+    <!-- 2-COLUMN ZERO-SCROLL DENSE GRID (Equal Height Columns) -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-stretch">
+
+      <!-- ================= LEFT COLUMN: 1. CAREER & EDITORIAL TIMELINE + 2. AWARDS (6 COLS) ================= -->
+      <div class="lg:col-span-6 flex flex-col justify-between gap-4">
+
+        <!-- BLOCK 1: CAREER & EDITORIAL APPOINTMENTS -->
+        <div
+          class="flex-1 p-4 sm:p-5 rounded-2xl bg-slate-50/80 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700/80 shadow-2xs">
+          <div
+            class="flex items-center justify-between gap-2 pb-2 mb-3.5 border-b border-blue-200/80 dark:border-blue-800/60">
+            <h3
+              class="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-blue-700 dark:text-blue-400 font-heading flex items-center gap-2">
+              <span class="w-2 h-2 rounded-full bg-blue-600"></span>
+              Career &amp; Editorial Appointments
+            </h3>
+            <span class="text-[10px] font-bold text-blue-600/80 dark:text-blue-400/80">1978 &ndash; Present</span>
+          </div>
+
+          <div class="relative pl-4 border-l-2 border-blue-200 dark:border-blue-900/60 space-y-2.5 text-xs">
+
+            <!-- Editor, IEEE EDL -->
+            <div class="relative">
+              <span class="absolute -left-[21px] top-1 w-2.5 h-2.5 rounded-full bg-cyan-500"></span>
+              <div class="flex flex-wrap items-baseline justify-between gap-x-2">
+                <strong class="text-slate-900 dark:text-white font-bold">Editor, IEEE Electron Devices Letters
+                  (EDL)</strong>
+                <span class="text-[11px] font-bold text-cyan-700 dark:text-cyan-400">2026 &ndash; Cont.</span>
+              </div>
+              <p class="text-slate-600 dark:text-slate-300 leading-snug">IEEE Electron Devices Society (EDS)</p>
+            </div>
+
+            <!-- BITS Pilani -->
+            <div class="relative">
+              <span class="absolute -left-[21px] top-1 w-2.5 h-2.5 rounded-full bg-blue-600"></span>
+              <div class="flex flex-wrap items-baseline justify-between gap-x-2">
+                <strong class="text-slate-900 dark:text-white font-bold">Birla Institute of Technology &amp; Science,
+                  Pilani, Hyderabad</strong>
+                <span class="text-[11px] font-bold text-blue-600 dark:text-blue-400">2024 &ndash; Cont.</span>
+              </div>
+              <p class="text-slate-600 dark:text-slate-300 leading-snug">Sr. Professor of Practice, EEE Department</p>
+            </div>
+
+            <!-- Editor, IEEE T-ED -->
+            <div class="relative">
+              <span class="absolute -left-[21px] top-1 w-2.5 h-2.5 rounded-full bg-cyan-500"></span>
+              <div class="flex flex-wrap items-baseline justify-between gap-x-2">
+                <strong class="text-slate-900 dark:text-white font-bold">Editor, IEEE Transactions on Electron Devices
+                  (VE)</strong>
+                <span class="text-[11px] font-bold text-slate-500">2016 &ndash; 25</span>
+              </div>
+              <p class="text-slate-600 dark:text-slate-300 leading-snug">Vacuum Electronics Editorial Board</p>
+            </div>
+
+            <!-- CEPTAM -->
+            <div class="relative">
+              <span class="absolute -left-[21px] top-1 w-2.5 h-2.5 rounded-full bg-slate-400 dark:bg-slate-600"></span>
+              <div class="flex flex-wrap items-baseline justify-between gap-x-2">
+                <strong class="text-slate-900 dark:text-white font-bold">Centre for Personnel Talent Management
+                  (CEPTAM), Delhi</strong>
+                <span class="text-[11px] font-bold text-slate-500">2016 &ndash; 18</span>
+              </div>
+              <p class="text-slate-600 dark:text-slate-300 leading-snug">Chairman</p>
+            </div>
+
+            <!-- MTRDC-DRDO -->
+            <div class="relative">
+              <span class="absolute -left-[21px] top-1 w-2.5 h-2.5 rounded-full bg-slate-400 dark:bg-slate-600"></span>
+              <div class="flex flex-wrap items-baseline justify-between gap-x-2">
+                <strong class="text-slate-900 dark:text-white font-bold">Microwave Tube Research &amp; Development
+                  Centre (MTRDC-DRDO), Bangalore</strong>
+                <span class="text-[11px] font-bold text-slate-500">1997 &ndash; 2015</span>
+              </div>
+              <p class="text-slate-600 dark:text-slate-300 leading-snug">
+                Outstanding Scientist &amp; Director (2009&ndash;15); Director (2003&ndash;09); Associate Director
+                (2002); Additional Director (1997)
+              </p>
+            </div>
+
+            <!-- CSIR-CEERI -->
+            <div class="relative">
+              <span class="absolute -left-[21px] top-1 w-2.5 h-2.5 rounded-full bg-slate-400 dark:bg-slate-600"></span>
+              <div class="flex flex-wrap items-baseline justify-between gap-x-2">
+                <strong class="text-slate-900 dark:text-white font-bold">Central Electronics Engineering Research
+                  Institute (CSIR-CEERI), Pilani</strong>
+                <span class="text-[11px] font-bold text-slate-500">1978 &ndash; 1996</span>
+              </div>
+              <p class="text-slate-600 dark:text-slate-300 leading-snug">
+                Microwave Tube Division: Project Leader TWTs &amp; Sr. Principal Scientist F (1996), Scientist B (1978)
+              </p>
+            </div>
+
+            <!-- Lancaster University -->
+            <div class="relative">
+              <span class="absolute -left-[21px] top-1 w-2.5 h-2.5 rounded-full bg-slate-400 dark:bg-slate-600"></span>
+              <div class="flex flex-wrap items-baseline justify-between gap-x-2">
+                <strong class="text-slate-900 dark:text-white font-bold">Lancaster University, UK</strong>
+                <span class="text-[11px] font-bold text-slate-500">1990&ndash;91, 1994</span>
+              </div>
+              <p class="text-slate-600 dark:text-slate-300 leading-snug">Visiting Research Fellow</p>
+            </div>
+
+            <!-- DAAD Fellow -->
+            <div class="relative">
+              <span class="absolute -left-[21px] top-1 w-2.5 h-2.5 rounded-full bg-slate-400 dark:bg-slate-600"></span>
+              <div class="flex flex-wrap items-baseline justify-between gap-x-2">
+                <strong class="text-slate-900 dark:text-white font-bold">DAAD Fellow in Germany</strong>
+                <span class="text-[11px] font-bold text-slate-500">1983 &ndash; 85</span>
+              </div>
+              <p class="text-slate-600 dark:text-slate-300 leading-snug">
+                University of Tübingen, Valvo-Philips (Hamburg), and Technical University Hamburg-Harburg
+              </p>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- BLOCK 2: AWARDS & DISTINCTIONS -->
+        <div
+          class="p-4 rounded-2xl bg-amber-50/50 dark:bg-amber-950/15 border border-amber-200/80 dark:border-amber-800/50 shadow-2xs">
+          <div class="flex items-center gap-2 pb-1.5 mb-2.5 border-b border-amber-200/80 dark:border-amber-800/50">
+            <span class="w-2 h-2 rounded-full bg-amber-500"></span>
+            <h3
+              class="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-amber-800 dark:text-amber-400 font-heading">
+              Awards &amp; Distinctions
+            </h3>
+          </div>
+
+          <div
+            class="grid grid-cols-1 sm:grid-cols-2 gap-x-3 gap-y-1.5 text-xs text-slate-700 dark:text-slate-200 leading-snug">
+            <div
+              class="sm:col-span-2 flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-amber-100/70 dark:bg-amber-900/30 border border-amber-300/60 dark:border-amber-700/50 font-bold text-amber-950 dark:text-amber-200">
+              <span>&#9733;</span>
+              <span>VEDA-Society Lifetime Achievement Award (2024)</span>
+            </div>
+            <div class="flex items-start gap-1.5">
+              <span class="text-amber-600 font-bold">•</span>
+              <span><strong>DRDO Agni Award (2013)</strong> &mdash; Team Leader</span>
+            </div>
+            <div class="flex items-start gap-1.5">
+              <span class="text-amber-600 font-bold">•</span>
+              <span><strong>DRDO Agni Award (2003)</strong> &mdash; Team Leader</span>
+            </div>
+            <div class="flex items-start gap-1.5">
+              <span class="text-amber-600 font-bold">•</span>
+              <span><strong>IETE Ram Lal Wadhwa Award</strong></span>
+            </div>
+            <div class="flex items-start gap-1.5">
+              <span class="text-amber-600 font-bold">•</span>
+              <span><strong>IETE-IRSI-983 Award</strong></span>
+            </div>
+            <div class="flex items-start gap-1.5">
+              <span class="text-amber-600 font-bold">•</span>
+              <span><strong>IETE JC Bose Best Paper Award</strong> (Co-author)</span>
+            </div>
+            <div class="flex items-start gap-1.5">
+              <span class="text-amber-600 font-bold">•</span>
+              <span><strong>CEERI Best Project Award</strong> (Team Leader)</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- ================= RIGHT COLUMN: 3. HONORARY POSITIONS + 4. FELLOWSHIPS & PROFESSIONAL BODIES (6 COLS) ================= -->
+      <div class="lg:col-span-6 flex flex-col justify-between gap-4">
+
+        <!-- BLOCK 3: HONORARY POSITIONS -->
+        <div
+          class="flex-1 p-4 sm:p-5 rounded-2xl bg-emerald-50/40 dark:bg-emerald-950/15 border border-emerald-200/80 dark:border-emerald-800/50 shadow-2xs flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-2 pb-2 mb-3.5 border-b border-emerald-200/80 dark:border-emerald-800/50">
+              <span class="w-2 h-2 rounded-full bg-emerald-600"></span>
+              <h3
+                class="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-emerald-800 dark:text-emerald-400 font-heading">
+                Honorary Positions
+              </h3>
+            </div>
+
+            <ul class="space-y-3 text-xs text-slate-600 dark:text-slate-300 leading-snug">
+              <li class="flex items-start gap-2">
+                <span class="text-emerald-600 font-bold mt-0.5">•</span>
+                <div>
+                  <strong class="text-slate-900 dark:text-white block">Birla Institute of Technology &amp; Science,
+                    Pilani, Hyderabad</strong>
+                  <span>Adjunct Professor, EEE Department (2021&ndash;24)</span>
+                </div>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-emerald-600 font-bold mt-0.5">•</span>
+                <div>
+                  <strong class="text-slate-900 dark:text-white block">IIT-BHU, Varanasi Dept. of ECE</strong>
+                  <span>AICTE-INAE Distinguished Visiting Professor (2005&ndash;08)</span>
+                </div>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-emerald-600 font-bold mt-0.5">•</span>
+                <div>
+                  <strong class="text-slate-900 dark:text-white block">IIT Roorkee Dept. of ECE</strong>
+                  <span>Adjunct Professor (2016&ndash;17)</span>
+                </div>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-emerald-600 font-bold mt-0.5">•</span>
+                <div>
+                  <strong class="text-slate-900 dark:text-white block">Siddaganga Institute of Technology, Tumkur,
+                    Bangalore</strong>
+                  <span>Hon. Distinguished Research Advisor (2021&ndash;23); Distinguished Research Advisor
+                    (2019&ndash;21); AICTE-INAE Distinguished Visiting Professor</span>
+                </div>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-emerald-600 font-bold mt-0.5">•</span>
+                <div>
+                  <strong class="text-slate-900 dark:text-white block">Dayanand Sagar Academy for Technology &amp;
+                    Management, Bangalore</strong>
+                  <span>AICTE-INAE Distinguished Visiting Professor</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- BLOCK 4: FELLOWSHIPS & PROFESSIONAL BODIES -->
+        <div
+          class="flex-1 p-4 sm:p-5 rounded-2xl bg-purple-50/40 dark:bg-purple-950/15 border border-purple-200/80 dark:border-purple-800/50 shadow-2xs flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-2 pb-2 mb-3.5 border-b border-purple-200/80 dark:border-purple-800/50">
+              <span class="w-2 h-2 rounded-full bg-purple-600"></span>
+              <h3
+                class="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-purple-800 dark:text-purple-400 font-heading">
+                Fellowships &amp; Professional Bodies
+              </h3>
+            </div>
+
+            <ul class="space-y-2.5 text-xs text-slate-600 dark:text-slate-300 leading-snug">
+              <li class="flex items-start gap-2">
+                <span class="text-purple-600 font-bold">•</span>
+                <span><strong class="text-slate-900 dark:text-white">Fellow</strong>, Indian National Academy of
+                  Engineering (INAE)</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-purple-600 font-bold">•</span>
+                <span><strong class="text-slate-900 dark:text-white">Fellow</strong>, Inst. of Electronics &amp;
+                  Telecomm Engineers (IETE)</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-purple-600 font-bold">•</span>
+                <span><strong class="text-slate-900 dark:text-white">Founder President &amp; Fellow</strong>, Vacuum
+                  Electron Devices &amp; Application Society (VEDA-S)</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-purple-600 font-bold">•</span>
+                <span><strong class="text-slate-900 dark:text-white">Sr. Member</strong>, Inst. of Electrical &amp;
+                  Electronics Engineers (IEEE)</span>
+              </li>
+              <li class="flex items-start gap-2 pt-1.5 border-t border-purple-200/50 dark:border-purple-800/40">
+                <span class="text-purple-600 font-bold">•</span>
+                <div>
+                  <strong class="text-slate-900 dark:text-white block mb-0.5">Professional Memberships:</strong>
+                  <span>Indian Physics Association (IPA) • Indian Vacuum Society (IVS) • Magnetic Society of India
+                    (MSI)</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+  <!-- ================= RESEARCH SECTION (4 COLLAPSIBLE DROPDOWN CARDS) ================= -->
+<section id="research"
+  class="w-full relative clear-both block py-16 sm:py-20 scroll-mt-24 bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 transition-colors duration-300 overflow-hidden">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10 relative z-10">
+
+    <!-- Section Heading & Context Summary -->
+    <div class="max-w-4xl mb-12">
+      <div
+        class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-gradient-to-r from-blue-500/10 via-indigo-500/10 to-teal-500/10 border border-blue-500/20 text-blue-600 dark:text-blue-400 text-xs font-bold uppercase tracking-wider mb-3">
+        <span class="w-2 h-2 rounded-full bg-blue-600 animate-ping"></span>
+        Thematic Contributions &amp; Core Competencies
+      </div>
+      <h2 class="text-3xl sm:text-4xl font-extrabold font-heading text-slate-900 dark:text-white tracking-tight">
+        Research
+      </h2>
+      <p class="mt-3 text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
+        Spanning more than four decades and over 100 peer-reviewed journal and conference publications across CSIR-CEERI
+        (Pilani), MTRDC-DRDO (Bengaluru), CEPTAM-DRDO (Delhi), and BITS Pilani – Hyderabad Campus, Prof. Lalit Kumar's
+        broader portfolio combines analytical physics, equivalent-circuit and CAD/3D electromagnetic modeling (HFSS, CST
+        Microwave Studio, PIC simulations), and end-to-end hardware prototyping for strategic radar, space
+        communications, and high-frequency systems.
+      </p>
+    </div>
+
+    <!-- ROW 1: Traveling-Wave Tubes & Electron Optics -->
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-6 items-start">
+
+      <!-- Dropdown Card 1: TWTs & SWSs (Electric Blue & Cyan Gesture) -->
+      <details
+        class="group relative rounded-3xl bg-slate-50/90 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700/80 shadow-xs hover:shadow-xl hover:border-blue-500/60 transition-all duration-300 overflow-hidden">
+
+        <!-- Top Neon Accent Rail -->
+        <div
+          class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-blue-600 via-cyan-400 to-indigo-600 opacity-80 group-hover:opacity-100 transition-opacity">
+        </div>
+
+        <!-- Ambient Radial Glow Gesture -->
+        <div
+          class="absolute -top-16 -right-16 w-44 h-44 bg-blue-500/15 dark:bg-blue-500/20 rounded-full blur-3xl pointer-events-none group-hover:scale-150 transition-transform duration-700">
+        </div>
+
+        <!-- Dropdown Summary Trigger -->
+        <summary
+          class="list-none [&::-webkit-details-marker]:hidden cursor-pointer p-6 sm:p-7 flex items-center justify-between gap-4 select-none">
+          <div class="flex items-center gap-3.5">
+            <div
+              class="w-12 h-12 rounded-2xl bg-gradient-to-br from-blue-600 to-cyan-500 text-white flex items-center justify-center shadow-md shadow-blue-500/20 group-hover:scale-105 transition-transform duration-300 shrink-0">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+              </svg>
+            </div>
+            <div>
+              <span
+                class="text-[10px] font-black tracking-widest text-blue-600 dark:text-cyan-400 uppercase block">Interaction
+                Circuits</span>
+              <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white leading-snug">
+                Traveling-Wave Tubes (TWTs) &amp; Slow-Wave Structures (SWSs)
+              </h3>
+            </div>
+          </div>
+          <div
+            class="w-8 h-8 rounded-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 flex items-center justify-center text-blue-600 dark:text-cyan-400 shrink-0 transition-transform duration-300 group-open:rotate-180">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7" />
+            </svg>
+          </div>
+        </summary>
+
+        <!-- Dropdown Collapsible Body -->
+        <div class="px-6 sm:px-7 pb-6 sm:pb-7 pt-1 border-t border-slate-200/60 dark:border-slate-700/60">
+          <div class="space-y-3 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed mt-3">
+            <div
+              class="p-3.5 rounded-2xl bg-white/80 dark:bg-slate-900/40 border border-blue-100/80 dark:border-slate-700/50">
+              <strong class="text-blue-700 dark:text-cyan-300 block font-bold mb-1 flex items-center gap-1.5">
+                <span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span> Helix &amp; Loaded Helix Circuits
+              </strong>
+              Developed analytical, tape-loaded, vane-loaded, asymmetric, and metamaterial-supported helix models,
+              alongside computer-aided design workflows for S-band, Ku-band space, and K–Ka band millimeter-wave helix
+              TWTs.
+            </div>
+
+            <div
+              class="p-3.5 rounded-2xl bg-white/80 dark:bg-slate-900/40 border border-blue-100/80 dark:border-slate-700/50">
+              <strong class="text-blue-700 dark:text-cyan-300 block font-bold mb-1 flex items-center gap-1.5">
+                <span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span> Loss, Stopbands &amp; Stability
+              </strong>
+              Formulated closed-form and equivalent-circuit models for dielectric and circuit losses (including
+              broadband
+              segment-loaded helices), attenuator/sever designs, &pi;-mode stopband attenuation, and backward-wave
+              oscillation (BWO) characteristics.
+            </div>
+
+            <div
+              class="p-3.5 rounded-2xl bg-white/80 dark:bg-slate-900/40 border border-blue-100/80 dark:border-slate-700/50">
+              <strong class="text-blue-700 dark:text-cyan-300 block font-bold mb-1 flex items-center gap-1.5">
+                <span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span> Space-Charge &amp; Plasma-Filled Interactions
+              </strong>
+              Derived a closed-form plasma-frequency reduction factor formula for solid cylindrical electron beams and
+              conducted Pierce-type one-dimensional Eulerian hydrodynamic analyses of beam–wave interactions in
+              plasma-filled helix TWTs.
+            </div>
+
+            <div
+              class="p-3.5 rounded-2xl bg-white/80 dark:bg-slate-900/40 border border-blue-100/80 dark:border-slate-700/50">
+              <strong class="text-blue-700 dark:text-cyan-300 block font-bold mb-1 flex items-center gap-1.5">
+                <span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span> Couplers &amp; RF Transitions
+              </strong>
+              Investigated waveguide and ridge couplers, including time-domain reflectometry (TDR) and artificial neural
+              network (ANN) optimization methods.
+            </div>
+          </div>
+
+          <!-- Card Footer -->
+          <div
+            class="mt-4 pt-3 border-t border-slate-200/60 dark:border-slate-700/60 flex items-center justify-between text-[11px] font-semibold text-blue-600 dark:text-cyan-400">
+            <span>Broadband SWS • S/Ku/Ka Bands • BWO Suppression</span>
+            <span>&rarr;</span>
+          </div>
+        </div>
+      </details>
+
+      <!-- Dropdown Card 2: Electron Optics, Guns & Collectors (Emerald & Teal Gesture) -->
+      <details
+        class="group relative rounded-3xl bg-slate-50/90 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700/80 shadow-xs hover:shadow-xl hover:border-emerald-500/60 transition-all duration-300 overflow-hidden">
+
+        <!-- Top Neon Accent Rail -->
+        <div
+          class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-emerald-600 via-teal-400 to-green-500 opacity-80 group-hover:opacity-100 transition-opacity">
+        </div>
+
+        <!-- Ambient Radial Glow Gesture -->
+        <div
+          class="absolute -top-16 -right-16 w-44 h-44 bg-emerald-500/15 dark:bg-emerald-500/20 rounded-full blur-3xl pointer-events-none group-hover:scale-150 transition-transform duration-700">
+        </div>
+
+        <!-- Dropdown Summary Trigger -->
+        <summary
+          class="list-none [&::-webkit-details-marker]:hidden cursor-pointer p-6 sm:p-7 flex items-center justify-between gap-4 select-none">
+          <div class="flex items-center gap-3.5">
+            <div
+              class="w-12 h-12 rounded-2xl bg-gradient-to-br from-emerald-600 to-teal-400 text-white flex items-center justify-center shadow-md shadow-emerald-500/20 group-hover:scale-105 transition-transform duration-300 shrink-0">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z" />
+              </svg>
+            </div>
+            <div>
+              <span
+                class="text-[10px] font-black tracking-widest text-emerald-600 dark:text-teal-400 uppercase block">Optics
+                &amp; Energy Recovery</span>
+              <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white leading-snug">
+                Electron Optics: Guns, Magnetic Focusing &amp; Depressed Collectors
+              </h3>
+            </div>
+          </div>
+          <div
+            class="w-8 h-8 rounded-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 flex items-center justify-center text-emerald-600 dark:text-teal-400 shrink-0 transition-transform duration-300 group-open:rotate-180">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7" />
+            </svg>
+          </div>
+        </summary>
+
+        <!-- Dropdown Collapsible Body -->
+        <div class="px-6 sm:px-7 pb-6 sm:pb-7 pt-1 border-t border-slate-200/60 dark:border-slate-700/60">
+          <div class="space-y-3 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed mt-3">
+            <div
+              class="p-3.5 rounded-2xl bg-white/80 dark:bg-slate-900/40 border border-emerald-100/80 dark:border-slate-700/50">
+              <strong class="text-emerald-700 dark:text-teal-300 block font-bold mb-1 flex items-center gap-1.5">
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> Electron Guns &amp; Cathodes
+              </strong>
+              Designed coaxial convergent electron guns for miniature helix TWTs—refining anode aperture synthesis
+              methods
+              for closer experimental agreement—and studied dual-anode gun configurations paired with periodic magnetic
+              focusing, gridded Pierce gun designs, and improved emission from W–Ir (tungsten–iridium) dispenser
+              cathodes.
+            </div>
+
+            <div
+              class="p-3.5 rounded-2xl bg-white/80 dark:bg-slate-900/40 border border-emerald-100/80 dark:border-slate-700/50">
+              <strong class="text-emerald-700 dark:text-teal-300 block font-bold mb-1 flex items-center gap-1.5">
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> PPM Magnetic Focusing &amp; Beam Transport
+              </strong>
+              Analyzed Periodic Permanent Magnet (PPM) and ring-magnet focusing structures—incorporating nonlinear
+              demagnetization and iron pole-piece magnetic saturation—alongside analytical synthesis methods for
+              user-defined axial magnetic field profiles and long-periodic focusing stacks to maintain low-interception
+              beam confinement over long interaction lengths.
+            </div>
+
+            <div
+              class="p-3.5 rounded-2xl bg-white/80 dark:bg-slate-900/40 border border-emerald-100/80 dark:border-slate-700/50">
+              <strong class="text-emerald-700 dark:text-teal-300 block font-bold mb-1 flex items-center gap-1.5">
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> Single- &amp; Multi-Stage Depressed
+                Collectors (MDCs)
+              </strong>
+              Investigated single-stage and multi-stage depressed collectors (including two- and three-stage MDCs) for
+              TWTs and gyro-devices, accounting for secondary electron emission (SEE), using energy-space trajectory
+              visualization alongside coordinate-space tracking, and performing electro-thermal co-simulation to
+              evaluate
+              thermal loads and hot-spots with and without RF drive.
+            </div>
+
+            <div
+              class="p-3.5 rounded-2xl bg-white/80 dark:bg-slate-900/40 border border-emerald-100/80 dark:border-slate-700/50">
+              <strong class="text-emerald-700 dark:text-teal-300 block font-bold mb-1 flex items-center gap-1.5">
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> Electron-Optics &amp; Simulation Codes
+              </strong>
+              Paired analytical workflows with PIERCE (2.5D finite-difference code for collector/focusing studies),
+              microcomputer-based 3D MDC simulation packages with energy-space trajectory visualization (with P.
+              Spädtke,
+              R. G. Carter, and D. Perring), 2D FDM collector codes for axi-symmetric collectors with secondary
+              electrons,
+              and CST Particle Studio with coupled electro-thermal solvers.
+            </div>
+          </div>
+
+          <!-- Card Footer -->
+          <div
+            class="mt-4 pt-3 border-t border-slate-200/60 dark:border-slate-700/60 flex items-center justify-between text-[11px] font-semibold text-emerald-600 dark:text-teal-400">
+            <span>PIERCE 2.5D • LKOBRA 3D • PPM Stacks • MDCs</span>
+            <span>&rarr;</span>
+          </div>
+        </div>
+      </details>
+
+    </div>
+
+    <!-- ROW 2: Millimeter-Wave & Computational EM -->
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 items-start">
+
+      <!-- Dropdown Card 3: Millimeter-Wave, Sub-THz & High-Power Sources (Amber & Orange Gesture) -->
+      <details
+        class="group relative rounded-3xl bg-slate-50/90 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700/80 shadow-xs hover:shadow-xl hover:border-amber-500/60 transition-all duration-300 overflow-hidden">
+
+        <!-- Top Neon Accent Rail -->
+        <div
+          class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-amber-500 via-orange-500 to-red-500 opacity-80 group-hover:opacity-100 transition-opacity">
+        </div>
+
+        <!-- Ambient Radial Glow Gesture -->
+        <div
+          class="absolute -top-16 -right-16 w-44 h-44 bg-amber-500/15 dark:bg-amber-500/20 rounded-full blur-3xl pointer-events-none group-hover:scale-150 transition-transform duration-700">
+        </div>
+
+        <!-- Dropdown Summary Trigger -->
+        <summary
+          class="list-none [&::-webkit-details-marker]:hidden cursor-pointer p-6 sm:p-7 flex items-center justify-between gap-4 select-none">
+          <div class="flex items-center gap-3.5">
+            <div
+              class="w-12 h-12 rounded-2xl bg-gradient-to-br from-amber-500 to-orange-600 text-white flex items-center justify-center shadow-md shadow-amber-500/20 group-hover:scale-105 transition-transform duration-300 shrink-0">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
+              </svg>
+            </div>
+            <div>
+              <span
+                class="text-[10px] font-black tracking-widest text-amber-600 dark:text-orange-400 uppercase block">Sub-THz
+                &amp; High Power</span>
+              <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white leading-snug">
+                Millimeter-Wave, Sub-THz &amp; High-Power Sources
+              </h3>
+            </div>
+          </div>
+          <div
+            class="w-8 h-8 rounded-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 flex items-center justify-center text-amber-600 dark:text-orange-400 shrink-0 transition-transform duration-300 group-open:rotate-180">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7" />
+            </svg>
+          </div>
+        </summary>
+
+        <!-- Dropdown Collapsible Body -->
+        <div class="px-6 sm:px-7 pb-6 sm:pb-7 pt-1 border-t border-slate-200/60 dark:border-slate-700/60">
+          <div class="space-y-3 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed mt-3">
+            <div
+              class="p-3.5 rounded-2xl bg-white/80 dark:bg-slate-900/40 border border-amber-100/80 dark:border-slate-700/50">
+              <strong class="text-amber-700 dark:text-orange-300 block font-bold mb-1 flex items-center gap-1.5">
+                <span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span> W-Band &amp; Sub-THz Circuits
+              </strong>
+              Studied W-band meander-line, folded-waveguide, cosine-shaped vane folded-waveguide, planar inter-digital,
+              and folded meander-line structures extending toward millimeter-wave and sub-THz (~140 GHz to 0.3 THz)
+              regimes where conventional helices face fabrication and thermal limits.
+            </div>
+
+            <div
+              class="p-3.5 rounded-2xl bg-white/80 dark:bg-slate-900/40 border border-amber-100/80 dark:border-slate-700/50">
+              <strong class="text-amber-700 dark:text-orange-300 block font-bold mb-1 flex items-center gap-1.5">
+                <span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span> High-Power &amp; Multi-Beam/Gyro Devices
+              </strong>
+              Contributed to equivalent-circuit and electromagnetic analyses of ring-bar slow-wave structures for
+              high-power TWTs, miniature multi-beam klystrons (MBKs), gyro-TWTs/gyrotrons, and mode converters (such as
+              TM<sub>01</sub> to TE<sub>11</sub> converters) for high-power microwave sources.
+            </div>
+          </div>
+
+          <!-- Card Footer -->
+          <div
+            class="mt-4 pt-3 border-t border-slate-200/60 dark:border-slate-700/60 flex items-center justify-between text-[11px] font-semibold text-amber-600 dark:text-orange-400">
+            <span>94 GHz (W-Band) • 220 GHz • Multi-Beam Klystrons</span>
+            <span>&rarr;</span>
+          </div>
+        </div>
+      </details>
+
+      <!-- Dropdown Card 4: Computational Electromagnetics, RF & Microelectronics (Purple & Fuchsia Gesture) -->
+      <details
+        class="group relative rounded-3xl bg-slate-50/90 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700/80 shadow-xs hover:shadow-xl hover:border-purple-500/60 transition-all duration-300 overflow-hidden">
+
+        <!-- Top Neon Accent Rail -->
+        <div
+          class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-purple-600 via-fuchsia-500 to-indigo-600 opacity-80 group-hover:opacity-100 transition-opacity">
+        </div>
+
+        <!-- Ambient Radial Glow Gesture -->
+        <div
+          class="absolute -top-16 -right-16 w-44 h-44 bg-purple-500/15 dark:bg-purple-500/20 rounded-full blur-3xl pointer-events-none group-hover:scale-150 transition-transform duration-700">
+        </div>
+
+        <!-- Dropdown Summary Trigger -->
+        <summary
+          class="list-none [&::-webkit-details-marker]:hidden cursor-pointer p-6 sm:p-7 flex items-center justify-between gap-4 select-none">
+          <div class="flex items-center gap-3.5">
+            <div
+              class="w-12 h-12 rounded-2xl bg-gradient-to-br from-purple-600 to-fuchsia-500 text-white flex items-center justify-center shadow-md shadow-purple-500/20 group-hover:scale-105 transition-transform duration-300 shrink-0">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+              </svg>
+            </div>
+            <div>
+              <span
+                class="text-[10px] font-black tracking-widest text-purple-600 dark:text-fuchsia-400 uppercase block">Numerical
+                Methods &amp; Devices</span>
+              <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white leading-snug">
+                Computational EM, RF Engineering &amp; Microelectronics
+              </h3>
+            </div>
+          </div>
+          <div
+            class="w-8 h-8 rounded-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 flex items-center justify-center text-purple-600 dark:text-fuchsia-400 shrink-0 transition-transform duration-300 group-open:rotate-180">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7" />
+            </svg>
+          </div>
+        </summary>
+
+        <!-- Dropdown Collapsible Body -->
+        <div class="px-6 sm:px-7 pb-6 sm:pb-7 pt-1 border-t border-slate-200/60 dark:border-slate-700/60">
+          <div class="space-y-3 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed mt-3">
+            <div
+              class="p-3.5 rounded-2xl bg-white/80 dark:bg-slate-900/40 border border-purple-100/80 dark:border-slate-700/50">
+              <strong class="text-purple-700 dark:text-fuchsia-300 block font-bold mb-1 flex items-center gap-1.5">
+                <span class="w-1.5 h-1.5 rounded-full bg-purple-500"></span> 3D Electromagnetic &amp; PIC Simulation
+              </strong>
+              Benchmarked analytical and equivalent-circuit theories against full-wave 3D electromagnetic and
+              particle-in-cell (PIC) simulations for complex RF geometries, waveguides, and beam–field interactions.
+            </div>
+
+            <div
+              class="p-3.5 rounded-2xl bg-white/80 dark:bg-slate-900/40 border border-purple-100/80 dark:border-slate-700/50">
+              <strong class="text-purple-700 dark:text-fuchsia-300 block font-bold mb-1 flex items-center gap-1.5">
+                <span class="w-1.5 h-1.5 rounded-full bg-purple-500"></span> RF/Microwave &amp; Vacuum Microelectronics
+              </strong>
+              Applied electromagnetics and vacuum-environment electron transport principles to waveguides,
+              high-frequency
+              components, and compact vacuum microelectronic concepts.
+            </div>
+          </div>
+
+          <!-- Card Footer -->
+          <div
+            class="mt-4 pt-3 border-t border-slate-200/60 dark:border-slate-700/60 flex items-center justify-between text-[11px] font-semibold text-purple-600 dark:text-fuchsia-400">
+            <span>HFSS • CST Studio • PIC Codes • Microelectronics</span>
+            <span>&rarr;</span>
+          </div>
+        </div>
+      </details>
+
+    </div>
+
+  </div>
+</section>
+  <!-- ================= PUBLICATIONS SECTION (COMPLETE CATEGORIZED DATASET + DYNAMIC SEARCH) ================= -->
+<section id="publications"
+  class="w-full relative clear-both block py-12 sm:py-16 scroll-mt-20 bg-slate-50 dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 transition-colors duration-300">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
+
+    <!-- Top Header & Search + 3-Line Domain Filter Dropdown Row -->
+    <div
+      class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 pb-5 mb-5 border-b border-slate-200 dark:border-slate-800">
+      <div class="flex items-center gap-2.5 shrink-0">
+        <span class="w-3 h-3 rounded-full bg-blue-600"></span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold font-heading text-slate-900 dark:text-white tracking-tight">
+          Publications
+        </h2>
+      </div>
+
+      <!-- Search Bar + 3-Line Domain Filter Dropdown -->
+      <div class="flex items-center gap-2.5 w-full md:max-w-2xl">
+        <div class="relative flex-1">
+          <input type="text" id="pubSearchInput"
+            placeholder="Search by keyword, topic, year, or author within selected category..."
+            class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white text-xs sm:text-sm focus:outline-none focus:border-blue-600 transition-colors shadow-2xs"
+            oninput="handlePubSearch()" />
+          <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-3" fill="none" stroke="currentColor"
+            viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+          </svg>
+        </div>
+
+        <!-- 3-Lines Domain Dropdown Trigger -->
+        <div class="relative shrink-0">
+          <button type="button" id="domainMenuTrigger" onclick="toggleDomainMenu(event)"
+            class="flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-blue-500 text-slate-700 dark:text-slate-200 text-xs font-bold transition-all shadow-2xs cursor-pointer"
+            title="Filter by Specialized Domain" aria-expanded="false">
+            <svg class="w-4 h-4 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <span id="selectedDomainText" class="hidden sm:inline">All Domains</span>
+            <svg class="w-3.5 h-3.5 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+            </svg>
+          </button>
+
+          <div id="domainDropdownMenu"
+            class="hidden absolute right-0 top-full mt-2 w-72 p-2 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 shadow-2xl z-40">
+            <div
+              class="px-3 py-1.5 text-[10px] font-extrabold uppercase tracking-wider text-slate-400 border-b border-slate-100 dark:border-slate-700/60 mb-1 flex items-center justify-between">
+              <span>Specialized Domain</span>
+              <span class="text-blue-600 font-bold cursor-pointer hover:underline"
+                onclick="selectDomainFromMenu('all', 'All Domains')">Reset</span>
+            </div>
+            <div class="flex flex-col gap-0.5 max-h-64 overflow-y-auto text-xs">
+              <button type="button"
+                class="domain-item flex items-center justify-between px-3 py-1.5 rounded-lg font-semibold text-slate-700 dark:text-slate-200 hover:bg-blue-50 dark:hover:bg-blue-950/50 text-left cursor-pointer"
+                onclick="selectDomainFromMenu('all', 'All Domains')">
+                <span>All Research Domains</span><span class="check-icon text-blue-600 font-bold">&#10003;</span>
+              </button>
+              <button type="button"
+                class="domain-item flex items-center justify-between px-3 py-1.5 rounded-lg font-semibold text-slate-700 dark:text-slate-200 hover:bg-blue-50 dark:hover:bg-blue-950/50 text-left cursor-pointer"
+                onclick="selectDomainFromMenu('twt', 'Traveling-Wave Tubes (TWTs)')">
+                <span>Traveling-Wave Tubes (TWTs)</span><span
+                  class="check-icon hidden text-blue-600 font-bold">&#10003;</span>
+              </button>
+              <button type="button"
+                class="domain-item flex items-center justify-between px-3 py-1.5 rounded-lg font-semibold text-slate-700 dark:text-slate-200 hover:bg-blue-50 dark:hover:bg-blue-950/50 text-left cursor-pointer"
+                onclick="selectDomainFromMenu('slow-wave', 'Slow-Wave Structures (SWS)')">
+                <span>Slow-Wave Structures (SWS)</span><span
+                  class="check-icon hidden text-blue-600 font-bold">&#10003;</span>
+              </button>
+              <button type="button"
+                class="domain-item flex items-center justify-between px-3 py-1.5 rounded-lg font-semibold text-slate-700 dark:text-slate-200 hover:bg-blue-50 dark:hover:bg-blue-950/50 text-left cursor-pointer"
+                onclick="selectDomainFromMenu('ppm', 'PPM Focusing &amp; Optics')">
+                <span>PPM Focusing &amp; Optics</span><span
+                  class="check-icon hidden text-blue-600 font-bold">&#10003;</span>
+              </button>
+              <button type="button"
+                class="domain-item flex items-center justify-between px-3 py-1.5 rounded-lg font-semibold text-slate-700 dark:text-slate-200 hover:bg-blue-50 dark:hover:bg-blue-950/50 text-left cursor-pointer"
+                onclick="selectDomainFromMenu('collector', 'Depressed Collectors (MDCs)')">
+                <span>Depressed Collectors (MDCs)</span><span
+                  class="check-icon hidden text-blue-600 font-bold">&#10003;</span>
+              </button>
+              <button type="button"
+                class="domain-item flex items-center justify-between px-3 py-1.5 rounded-lg font-semibold text-slate-700 dark:text-slate-200 hover:bg-blue-50 dark:hover:bg-blue-950/50 text-left cursor-pointer"
+                onclick="selectDomainFromMenu('mpm', 'Microwave Power Modules (MPMs)')">
+                <span>Microwave Power Modules (MPMs)</span><span
+                  class="check-icon hidden text-blue-600 font-bold">&#10003;</span>
+              </button>
+              <button type="button"
+                class="domain-item flex items-center justify-between px-3 py-1.5 rounded-lg font-semibold text-slate-700 dark:text-slate-200 hover:bg-blue-50 dark:hover:bg-blue-950/50 text-left cursor-pointer"
+                onclick="selectDomainFromMenu('millimeter', 'Millimeter-Wave &amp; Sub-THz')">
+                <span>Millimeter-Wave &amp; Sub-THz</span><span
+                  class="check-icon hidden text-blue-600 font-bold">&#10003;</span>
+              </button>
+              <button type="button"
+                class="domain-item flex items-center justify-between px-3 py-1.5 rounded-lg font-semibold text-slate-700 dark:text-slate-200 hover:bg-blue-50 dark:hover:bg-blue-950/50 text-left cursor-pointer"
+                onclick="selectDomainFromMenu('hpm', 'High-Power Microwaves &amp; Gyrotrons')">
+                <span>High-Power Microwaves &amp; Gyrotrons</span><span
+                  class="check-icon hidden text-blue-600 font-bold">&#10003;</span>
+              </button>
+              <button type="button"
+                class="domain-item flex items-center justify-between px-3 py-1.5 rounded-lg font-semibold text-slate-700 dark:text-slate-200 hover:bg-blue-50 dark:hover:bg-blue-950/50 text-left cursor-pointer"
+                onclick="selectDomainFromMenu('simulation', 'Computational EM &amp; Codes')">
+                <span>Computational EM &amp; Codes</span><span
+                  class="check-icon hidden text-blue-600 font-bold">&#10003;</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MAIN 2-COLUMN GRID: Left = Category Filter & Dynamic List | Right = LinkedIn & Scholarly Profiles -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+
+      <!-- ================= LEFT COLUMN (8 COLS) ================= -->
+      <div class="lg:col-span-8 flex flex-col gap-3">
+
+        <!-- Category Pills Row (Properly Categorized from Uploaded Document) -->
+        <div class="flex flex-wrap items-center gap-1.5">
+          <span class="text-xs font-extrabold uppercase tracking-wider text-slate-500 dark:text-slate-400 mr-1">
+            Category:
+          </span>
+          <button type="button"
+            class="type-filter-btn active px-3 py-1.5 rounded-full text-xs font-bold bg-blue-600 text-white shadow-2xs transition-colors cursor-pointer"
+            onclick="filterByType('all', this)">
+            All Works (<span id="count-all">0</span>)
+          </button>
+          <button type="button"
+            class="type-filter-btn px-3 py-1.5 rounded-full text-xs font-bold bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 hover:border-blue-500 transition-colors cursor-pointer"
+            onclick="filterByType('patent', this)">
+            Patents (<span id="count-patent">0</span>)
+          </button>
+          <button type="button"
+            class="type-filter-btn px-3 py-1.5 rounded-full text-xs font-bold bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 hover:border-blue-500 transition-colors cursor-pointer"
+            onclick="filterByType('intl-journal', this)">
+            Intl. Journals (<span id="count-intl-journal">0</span>)
+          </button>
+          <button type="button"
+            class="type-filter-btn px-3 py-1.5 rounded-full text-xs font-bold bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 hover:border-blue-500 transition-colors cursor-pointer"
+            onclick="filterByType('indian-journal', this)">
+            Indian Journals (<span id="count-indian-journal">0</span>)
+          </button>
+          <button type="button"
+            class="type-filter-btn px-3 py-1.5 rounded-full text-xs font-bold bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 hover:border-blue-500 transition-colors cursor-pointer"
+            onclick="filterByType('intl-conf', this)">
+            Intl. Conferences (<span id="count-intl-conf">0</span>)
+          </button>
+          <button type="button"
+            class="type-filter-btn px-3 py-1.5 rounded-full text-xs font-bold bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 hover:border-blue-500 transition-colors cursor-pointer"
+            onclick="filterByType('nat-conf', this)">
+            Nat. Conferences (<span id="count-nat-conf">0</span>)
+          </button>
+          <button type="button"
+            class="type-filter-btn px-3 py-1.5 rounded-full text-xs font-bold bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 hover:border-blue-500 transition-colors cursor-pointer"
+            onclick="filterByType('talk', this)">
+            Talks &amp; Lectures (<span id="count-talk">0</span>)
+          </button>
+          <button type="button"
+            class="type-filter-btn px-3 py-1.5 rounded-full text-xs font-bold bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 hover:border-blue-500 transition-colors cursor-pointer"
+            onclick="filterByType('report', this)">
+            Reports &amp; Thesis (<span id="count-report">0</span>)
+          </button>
+        </div>
+
+        <!-- Active Filter & Result Counter Bar -->
+        <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500 dark:text-slate-400 px-1">
+          <span>
+            Showing <strong id="visibleCount" class="text-slate-900 dark:text-white">0</strong> items in
+            <strong id="activeCategoryName" class="text-blue-600 dark:text-blue-400">All Works</strong>
+          </span>
+          <div id="activeFilterBadge" class="hidden flex items-center gap-1.5">
+            <span>Domain: <strong id="currentFilterLabel" class="text-blue-600"></strong></span>
+            <button type="button" onclick="clearTopicFilter()"
+              class="text-blue-600 font-bold hover:underline cursor-pointer">Reset</button>
+          </div>
+        </div>
+
+        <!-- Dynamic Publications Stream (Updates immediately based on selected category + search + domain) -->
+        <div id="publicationsContainer" class="space-y-2.5 max-h-[600px] overflow-y-auto pr-1.5">
+          <!-- Populated dynamically via JS -->
+        </div>
+
+        <!-- Empty State -->
+        <div id="noPubsFound"
+          class="hidden p-8 text-center rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs sm:text-sm text-slate-500">
+          No items found in <strong id="emptyCatLabel">this category</strong> matching your search query. Try switching
+          category or clearing your search.
+        </div>
+
+      </div>
+
+      <!-- ================= RIGHT COLUMN (4 COLS): LINKEDIN ICON & SCHOLARLY PROFILES ================= -->
+      <div class="lg:col-span-4 flex flex-col gap-3 lg:sticky lg:top-24">
+
+        <!-- LinkedIn Profile Card (Highlighted at top as requested) -->
+        <a href="https://linkedin.com/in/dr-lalitkumar" target="_blank" rel="noopener noreferrer"
+          class="p-4 rounded-2xl bg-[#0A66C2] hover:bg-[#004182] text-white transition-all flex items-center justify-between group shadow-sm">
+          <div class="flex items-center gap-3.5">
+            <span
+              class="w-10 h-10 rounded-xl bg-white text-[#0A66C2] flex items-center justify-center shrink-0 shadow-2xs">
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                <path
+                  d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+              </svg>
+            </span>
+            <div>
+              <h4 class="text-sm font-bold text-white">
+                LinkedIn Profile
+              </h4>
+              <p class="text-xs text-blue-100">linkedin.com/in/dr-lalitkumar</p>
+            </div>
+          </div>
+          <span
+            class="text-sm font-bold text-white shrink-0 group-hover:translate-x-0.5 transition-transform">&rarr;</span>
+        </a>
+
+        <!-- ResearchGate -->
+        <a href="https://www.researchgate.net/profile/Lalit-Kumar-71" target="_blank" rel="noopener noreferrer"
+          class="p-3.5 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-emerald-500/60 transition-all flex items-center justify-between group shadow-2xs">
+          <div class="flex items-center gap-3">
+            <span
+              class="w-9 h-9 rounded-xl bg-emerald-600 text-white font-bold text-xs flex items-center justify-center shrink-0">
+              RG
+            </span>
+            <div>
+              <h4
+                class="text-xs sm:text-sm font-bold text-slate-900 dark:text-white group-hover:text-emerald-600 transition-colors">
+                ResearchGate
+              </h4>
+              <p class="text-[11px] text-slate-500 dark:text-slate-400">Publications, citations &amp; preprints</p>
+            </div>
+          </div>
+          <span class="text-xs font-bold text-emerald-600 shrink-0">&rarr;</span>
+        </a>
+
+        <!-- Academia.edu -->
+        <a href="https://independent.academia.edu/LalitKumar186" target="_blank" rel="noopener noreferrer"
+          class="p-3.5 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-blue-500/60 transition-all flex items-center justify-between group shadow-2xs">
+          <div class="flex items-center gap-3">
+            <span
+              class="w-9 h-9 rounded-xl bg-slate-800 text-white font-bold text-xs flex items-center justify-center shrink-0">
+              A
+            </span>
+            <div>
+              <h4
+                class="text-xs sm:text-sm font-bold text-slate-900 dark:text-white group-hover:text-blue-600 transition-colors">
+                Academia.edu
+              </h4>
+              <p class="text-[11px] text-slate-500 dark:text-slate-400">Scholarly papers &amp; archive</p>
+            </div>
+          </div>
+          <span class="text-xs font-bold text-blue-600 shrink-0">&rarr;</span>
+        </a>
+
+        <!-- ORCID Registry -->
+        <a href="https://orcid.org/0000-0002-7200-8613" target="_blank" rel="noopener noreferrer"
+          class="p-3.5 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-emerald-500/60 transition-all flex items-center justify-between group shadow-2xs">
+          <div class="flex items-center gap-3">
+            <span
+              class="w-9 h-9 rounded-xl bg-[#A6CE39] text-slate-900 font-extrabold text-[11px] flex items-center justify-center shrink-0">
+              iD
+            </span>
+            <div>
+              <h4
+                class="text-xs sm:text-sm font-bold text-slate-900 dark:text-white group-hover:text-emerald-600 transition-colors">
+                ORCID Registry
+              </h4>
+              <p class="text-[11px] text-slate-500 dark:text-slate-400">0000-0002-7200-8613</p>
+            </div>
+          </div>
+          <span class="text-xs font-bold text-emerald-600 shrink-0">Verified &rarr;</span>
+        </a>
+
+        <!-- IEEE Xplore -->
+        <a href="https://ieeexplore.ieee.org" target="_blank" rel="noopener noreferrer"
+          class="p-3.5 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-blue-500/60 transition-all flex items-center justify-between group shadow-2xs">
+          <div class="flex items-center gap-3">
+            <span
+              class="w-9 h-9 rounded-xl bg-blue-700 text-white font-bold text-[10px] flex items-center justify-center shrink-0">
+              IEEE
+            </span>
+            <div>
+              <h4
+                class="text-xs sm:text-sm font-bold text-slate-900 dark:text-white group-hover:text-blue-600 transition-colors">
+                IEEE EDL &amp; T-ED Portals
+              </h4>
+              <p class="text-[11px] text-slate-500 dark:text-slate-400">Editor, IEEE Electron Device Letters</p>
+            </div>
+          </div>
+          <span class="text-xs font-bold text-blue-600 shrink-0">Portal &rarr;</span>
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
 <script>
-const menu=document.querySelector('.menu'),nav=document.querySelector('#nav');menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'CLOSE':'MENU'});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='MENU'}));const sections=[...document.querySelectorAll('main section[id]')],links=[...nav.querySelectorAll('a[href^="#"]')];if('IntersectionObserver'in window){const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('active',a.hash==='#'+e.target.id))}),{rootMargin:'-25% 0px -65% 0px'});sections.forEach(s=>observer.observe(s))}
+  // Complete Categorized Dataset Extracted from LK_List of PublicationsDEC_2026.docx
+  const ALL_PUBLICATIONS = [
+    // ================= 1. PATENTS (4 Items) =================
+    {
+      type: "patent",
+      badge: "PATENT GRANTED • 2011",
+      badgeClass: "bg-amber-100 text-amber-800 dark:bg-amber-900/40 dark:text-amber-300",
+      title: "An impregnant cathode composition and process for preparing the same",
+      meta: "Indian Patent No. 249485 • Date of Grant: 21/10/2011 (Co-author)",
+      year: "2011",
+      domains: ["patent", "twt", "ppm"]
+    },
+    {
+      type: "patent",
+      badge: "PATENT FILED • 2011",
+      badgeClass: "bg-amber-100 text-amber-800 dark:bg-amber-900/40 dark:text-amber-300",
+      title: "An invention of octave-bandwidth folded-waveguide slow-wave structure",
+      meta: "Patent Application File No. 1290/DEL/2011",
+      year: "2011",
+      domains: ["patent", "slow-wave", "millimeter"]
+    },
+    {
+      type: "patent",
+      badge: "PATENT FILED • 2011",
+      badgeClass: "bg-amber-100 text-amber-800 dark:bg-amber-900/40 dark:text-amber-300",
+      title: "An invention of high efficiency folded-waveguide slow-wave structure",
+      meta: "Patent Application File No. 1930/DEL/2011",
+      year: "2011",
+      domains: ["patent", "slow-wave", "millimeter"]
+    },
+    {
+      type: "patent",
+      badge: "PATENT FILED • 2014",
+      badgeClass: "bg-amber-100 text-amber-800 dark:bg-amber-900/40 dark:text-amber-300",
+      title: "An invention of slow-wave structures of a travelling-wave tube",
+      meta: "Patent Application File No. 845/DEL/2014",
+      year: "2014",
+      domains: ["patent", "slow-wave", "twt"]
+    },
+
+    // ================= 2. INTERNATIONAL JOURNALS (30 Items) =================
+    {
+      type: "intl-journal",
+      badge: "IEEE TRANS. ELECTRON DEVICES • AUG 2024",
+      badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
+      title: "A TM01 to TE11 Mode Converter Based on Step Waveguide Discontinuities for High Power Microwave Sources",
+      meta: "N. Parmar, A. Jadhav, R. Kumari, D. R. Sanjay, H. V. Dixit and L. Kumar • Vol. 71, No. 8, pp. 5060–5065",
+      year: "2024",
+      domains: ["hpm", "simulation"]
+    },
+    {
+      type: "intl-journal",
+      badge: "IEEE TRANS. ELECTRON DEVICES • JUN 2018",
+      badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
+      title: "Guest Editorial Special Issue on Vacuum Electronics",
+      meta: "D. K. Abe, D. R. Whaley, J. Feng, J. Jelonnek and L. Kumar • Vol. 65, No. 6, pp. 2058–2060",
+      year: "2018",
+      domains: ["twt", "hpm"]
+    },
+    {
+      type: "intl-journal",
+      badge: "IEEE TRANS. ELECTRON DEVICES • MAY 2013",
+      badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
+      title: "Analysis of Long-Periodic Permanent Magnet Structures for Electron Beam Focusing",
+      meta: "Mrityunjay Santra, Lalit Kumar and Jyothi Balakrishnan • Vol. 60, No. 5, pp. 1776–1781",
+      year: "2013",
+      domains: ["ppm", "twt"]
+    },
+    {
+      type: "intl-journal",
+      badge: "IEEE TRANS. ELECTRON DEVICES • MAY 2013",
+      badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
+      title: "Design and RF Characterization of Meander-Line and Folded-Waveguide Slow-Wave Structure for Millimeter-Wave Traveling-Wave Tubes",
+      meta: "M. Sumathy, A. Deepu, S. K. Datta, Latha Christie and Lalit Kumar • Vol. 60, No. 5, pp. 1769–1775",
+      year: "2013",
+      domains: ["slow-wave", "millimeter", "twt"]
+    },
+    {
+      type: "intl-journal",
+      badge: "IEEE TRANS. ELECTRON DEVICES • NOV 2011",
+      badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
+      title: "An Analytical Approach for Obtaining User Defined Axial Magnetic Field Profile of a PPM Focusing Structure",
+      meta: "Mrityunjay Santra, Lalit Kumar and Jyothi Balakrishnan • Vol. 58, No. 11, pp. 4087–4092",
+      year: "2011",
+      domains: ["ppm", "simulation"]
+    },
+    {
+      type: "intl-journal",
+      badge: "IEEE TRANS. ELECTRON DEVICES • MAR 2011",
+      badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
+      title: "Pierce Type One-Dimensional Eulerian Hydrodynamical Analysis of a Plasma-Filled Helix Travelling Wave Tube",
+      meta: "S. K. Datta, Lalit Kumar and B. N. Basu • Vol. 58, No. 3, pp. 882–890",
+      year: "2011",
+      domains: ["twt", "slow-wave", "hpm"]
+    },
+    {
+      type: "intl-journal",
+      badge: "IEEE TRANS. ELECTRON DEVICES • JUN 2010",
+      badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
+      title: "Simple Formulas for Stopband Attenuation Characteristics of Asymmetric Helical Slow-Wave Structures of Traveling-Wave Tubes",
+      meta: "S. K. Datta, V. Bhanu Naidu, P. Raja Ramana Rao, Lalit Kumar and B. N. Basu • Vol. 57, No. 6, pp. 1447–1454",
+      year: "2010",
+      domains: ["slow-wave", "twt"]
+    },
+    {
+      type: "intl-journal",
+      badge: "INT. J. ELECTRONICS & COMM. • MAR 2010",
+      badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
+      title: "Estimation of Circuit Loss in a Broadband Segment-Loaded Helical Slow-Wave Structure of a Traveling-Wave Tube",
+      meta: "P. R. R. Rao, V. A. Deshmukh, S. K. Datta and Lalit Kumar • Vol. 46, No. 3, pp. 280–284",
+      year: "2010",
+      domains: ["slow-wave", "twt"]
+    },
+    {
+      type: "intl-journal",
+      badge: "IEEE TRANS. ELECTRON DEVICES • MAY 2009",
+      badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
+      title: "Three Dimensional Electromagnetic Analysis of Attenuator-Coated Helix-Support Rods of a Traveling-Wave Tube",
+      meta: "V. Bhanu Naidu, S. K. Datta, P. R. Ramana Rao, A. K. Agrawal, S. U. M. Reddy, Lalit Kumar and B. N. Basu • Vol. 56, No. 5, pp. 945–950",
+      year: "2009",
+      domains: ["slow-wave", "twt", "simulation"]
+    },
+    {
+      type: "intl-journal",
+      badge: "IEEE TRANS. ELECTRON DEVICES • MAY 2009",
+      badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
+      title: "An Improved Analysis of PPM Focusing Structures Including the Effect of Magnetic Saturation in the Iron Pole Pieces",
+      meta: "Mrityunjay Santra, Lalit Kumar and Jyothi Balakrishnan • Vol. 56, No. 5, pp. 974–980",
+      year: "2009",
+      domains: ["ppm", "simulation"]
+    },
+    {
+      type: "intl-journal",
+      badge: "IEEE TRANS. ELECTRON DEVICES • JUN 2009",
+      badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
+      title: "A Simple Equivalent Circuit Analysis of the Dielectric Loss in a Helical Slow-Wave Structure of a Traveling-Wave Tube",
+      meta: "S. K. Datta, Lalit Kumar and B. N. Basu • Vol. 56, No. 6, pp. 1338–1343",
+      year: "2009",
+      domains: ["slow-wave", "twt"]
+    },
+    {
+      type: "intl-journal",
+      badge: "IEEE TRANS. ELECTRON DEVICES • JUN 2009",
+      badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
+      title: "A Simple Closed-Form Formula for Plasma Frequency Reduction Factor for a Solid Cylindrical Electron Beam",
+      meta: "S. K. Datta and Lalit Kumar • Vol. 56, No. 6, pp. 1344–1346",
+      year: "2009",
+      domains: ["twt", "ppm"]
+    },
+    {
+      type: "intl-journal",
+      badge: "IEEE TRANS. PLASMA SCIENCE • FEB 2009",
+      badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
+      title: "Analytical Exploration of Ultrawideband Helix Slow-Wave Structures Using Multidispersion Phase Velocity Taper",
+      meta: "S. K. Datta, V. Bhanu Naidu, S. U. M. Reddy, Lalit Kumar and B. N. Basu • Vol. 37, No. 2, pp. 311–316",
+      year: "2009",
+      domains: ["slow-wave", "twt"]
+    },
+    {
+      type: "intl-journal",
+      badge: "IEEE TRANS. PLASMA SCIENCE • FEB 2009",
+      badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
+      title: "Analysis of a Multibeam Vircator Configuration for Efficiency Enhancement",
+      meta: "M. Sumathy, S. K. Chhotray, D. Senthil Kumar, K. S. Bhat and Lalit Kumar • Vol. 37, No. 2, pp. 293–297",
+      year: "2009",
+      domains: ["hpm", "simulation"]
+    },
+    {
+      type: "intl-journal",
+      badge: "PROGRESS IN EM RESEARCH • FEB 2009",
+      badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
+      title: "Design of TM0n-Mode Couplers for Diagnostics of a Vircator",
+      meta: "M. Sumathy, S. K. Chhotray, D. Senthil Kumar, K. S. Bhat and Lalit Kumar • Vol. 10, pp. 49–57",
+      year: "2009",
+      domains: ["hpm", "simulation"]
+    },
+    {
+      type: "intl-journal",
+      badge: "IEEE TRANS. ELECTRON DEVICES • DEC 2009",
+      badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
+      title: "Equivalent Circuit Analysis of a Ring-Bar Slow-Wave Structure for High-Power Traveling-Wave Tubes",
+      meta: "S. K. Datta, V. B. Naidu, P. R. R. Rao, Lalit Kumar and B. N. Basu • Vol. 56, No. 12, pp. 3184–3190",
+      year: "2009",
+      domains: ["slow-wave", "twt", "hpm"]
+    },
+    {
+      type: "intl-journal",
+      badge: "INT. J. INFRARED & MM WAVES • APR 2009",
+      badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
+      title: "A Simple And Accurate Analysis of Conductivity Loss in Millimeter-Wave Helical Slow-Wave Structures",
+      meta: "S. K. Datta, Lalit Kumar and B. N. Basu • Vol. 30, No. 4, pp. 381–392",
+      year: "2009",
+      domains: ["slow-wave", "millimeter", "twt"]
+    },
+    {
+      type: "intl-journal",
+      badge: "INT. J. INFRARED & MM WAVES • NOV 2008",
+      badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
+      title: "Analysis of Pi-Mode Stop Band in an Asymmetric Millimeter-Wave Helical Slow-Wave Structure",
+      meta: "S. K. Datta, Lalit Kumar and B. N. Basu • Vol. 29, No. 11, pp. 1048–1059",
+      year: "2008",
+      domains: ["slow-wave", "millimeter", "twt"]
+    },
+    {
+      type: "intl-journal",
+      badge: "INT. J. INFRARED & MM WAVES • JUN 2008",
+      badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
+      title: "A Simple Closed-Form Formula for Backward-Wave Start-Oscillation Condition in Millimeter-Wave Helix TWTs",
+      meta: "S. K. Datta, Lalit Kumar and B. N. Basu • Vol. 29, No. 6, pp. 608–616",
+      year: "2008",
+      domains: ["twt", "millimeter", "slow-wave"]
+    },
+    {
+      type: "intl-journal",
+      badge: "INT. J. INFRARED & MM WAVES • SEP 2007",
+      badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
+      title: "Analysis of a Chiral Dielectric Supported Broadband Helix Slow-Wave Structure for Millimeter-Wave TWTs",
+      meta: "S. K. Datta, E. V. Jayashree, S. D. Veena and Lalit Kumar • Vol. 28, No. 9, pp. 779–787",
+      year: "2007",
+      domains: ["slow-wave", "millimeter", "twt"]
+    },
+    {
+      type: "intl-journal",
+      badge: "IEEE TRANS. MICROWAVE THEORY TECH. • JUN 2007",
+      badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
+      title: "Inverted Slot-Mode Slow Wave Structures for Traveling-Wave Tubes",
+      meta: "V. Latha Christie, Lalit Kumar and N. Balakrishnan • Vol. 55, No. 6, pp. 1112–1117",
+      year: "2007",
+      domains: ["slow-wave", "twt"]
+    },
+    {
+      type: "intl-journal",
+      badge: "PROGRESS IN EM RESEARCH • 2007",
+      badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
+      title: "Analysis of Propagation Characteristics of Circular Corrugated Waveguides Using Coupled Integral Equation Technique",
+      meta: "V. L. Christie, Lalit Kumar and N. Balakrishnan • Vol. 27, No. 3",
+      year: "2007",
+      domains: ["simulation", "hpm"]
+    },
+    {
+      type: "intl-journal",
+      badge: "MICROWAVE & OPTICAL TECH. LETTERS • NOV 2002",
+      badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
+      title: "Improved Equivalent Circuit Model of Practical Coupled Cavity Slow-Wave Structures for TWTs",
+      meta: "V. Latha Christie, Lalit Kumar and N. Balakrishnan • Vol. 35, No. 4",
+      year: "2002",
+      domains: ["slow-wave", "twt"]
+    },
+    {
+      type: "intl-journal",
+      badge: "ITG FACHBERICHT 150 (GERMANY) • APR 1998",
+      badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
+      title: "PIERCE: A Program for Improved Ray Tracing In Collectors & Electron Guns",
+      meta: "Lalit Kumar • Displays and Vacuum Electronics, VDE Verlag, Germany, pp. 503–507",
+      year: "1998",
+      domains: ["collector", "simulation", "ppm"]
+    },
+    {
+      type: "intl-journal",
+      badge: "IEEE TRANS. ELECTRON DEVICES • SEP 1995",
+      badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
+      title: "Three-Dimensional Simulation of Multistage Depressed Collectors on Micro-Computers",
+      meta: "Lalit Kumar, P. Spadtke, R. G. Carter and D. Perring • Vol. 42, No. 9, pp. 1663–1673",
+      year: "1995",
+      domains: ["collector", "simulation"]
+    },
+    {
+      type: "intl-journal",
+      badge: "IEE PROCEEDINGS-H • AUG 1992",
+      badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
+      title: "Simplified Tape Model of Arbitrarily Loaded Helical Slow-Wave Structures of a Traveling-Wave Tube",
+      meta: "A. K. Sinha, R. Verma, R. K. Gupta, Lalit Kumar, S. N. Joshi, P. K. Jain and B. N. Basu • Vol. 139, No. 4, pp. 347–350",
+      year: "1992",
+      domains: ["slow-wave", "twt"]
+    },
+    {
+      type: "intl-journal",
+      badge: "NUCLEAR INSTRUMENTS & METHODS (NORTH HOLLAND) • DEC 1990",
+      badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
+      title: "Computer Simulation of Electron Flow in Linear-Beam Microwave Tubes",
+      meta: "Lalit Kumar • Vol. A298, No. 1–3, pp. 332–343",
+      year: "1990",
+      domains: ["simulation", "ppm", "twt"]
+    },
+    {
+      type: "intl-journal",
+      badge: "IEEE TRANS. ELECTRON DEVICES • SEP 1989",
+      badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
+      title: "Modelling of Vane-Loaded Helical Slow-Wave Structures for Broadband Traveling-Wave Tubes",
+      meta: "Lalit Kumar, R. S. Raju, S. N. Joshi and B. N. Basu • Vol. 36, No. 9, pp. 1991–1999",
+      year: "1989",
+      domains: ["slow-wave", "twt"]
+    },
+    {
+      type: "intl-journal",
+      badge: "OPTIK (GERMANY) • JUN 1985",
+      badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
+      title: "On The Numerical Design of Electron Guns",
+      meta: "Lalit Kumar and E. Kasper • Vol. 72, No. 1, pp. 23–30",
+      year: "1985",
+      domains: ["ppm", "simulation"]
+    },
+    {
+      type: "intl-journal",
+      badge: "ELECTRONICS LETTERS • FEB 1978",
+      badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
+      title: "Radiation From a Radial Waveguide in a Magnetoplasma",
+      meta: "Lalit Kumar and J. S. Verma • Vol. 14, No. 3, pp. 57–59",
+      year: "1978",
+      domains: ["hpm", "simulation"]
+    },
+
+    // ================= 3. INDIAN JOURNALS (16 Items) =================
+    {
+      type: "indian-journal",
+      badge: "NANOTECH INSIGHTS (DRDO) • JUL–OCT 2014",
+      badgeClass: "bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300",
+      title: "Nano electron emitters for vacuum electron devices",
+      meta: "K. Santhosh Kumar, Meduri Ravi, K. S. Bhatt, Lalit Kumar, J. S. Rawat, P. K. Chaudary, P. K. Jain and Balaji Padya • Vol. 5, Issue 3&4, pp. 94–97",
+      year: "2014",
+      domains: ["ppm", "twt"]
+    },
+    {
+      type: "indian-journal",
+      badge: "DEFENCE SCIENCE JOURNAL • SEP 2009",
+      badgeClass: "bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300",
+      title: "Analysis of dielectric loss in a helix slow-wave structure",
+      meta: "S. K. Datta, Lalit Kumar and B. N. Basu • Vol. 59, No. 5, pp. 549–552",
+      year: "2009",
+      domains: ["slow-wave", "twt"]
+    },
+    {
+      type: "indian-journal",
+      badge: "DEFENCE SCIENCE JOURNAL • JAN 2009",
+      badgeClass: "bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300",
+      title: "Backward-wave oscillation criterion in a step-tapered helix traveling-wave tube",
+      meta: "S. K. Datta, S. Sinha, P. Raja Ramana Rao, S. U. M. Reddy and Lalit Kumar • Vol. 59, No. 1, pp. 49–54",
+      year: "2009",
+      domains: ["twt", "slow-wave"]
+    },
+    {
+      type: "indian-journal",
+      badge: "DEFENCE SCIENCE JOURNAL • NOV 2008",
+      badgeClass: "bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300",
+      title: "Plasma frequency reduction factor",
+      meta: "S. K. Datta and Lalit Kumar • Vol. 58, No. 6, pp. 768–770",
+      year: "2008",
+      domains: ["twt", "ppm"]
+    },
+    {
+      type: "indian-journal",
+      badge: "IETE TECHNICAL REVIEW • APR 2003",
+      badgeClass: "bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300",
+      title: "Review of progress in indigenous design development and production of microwave vacuum electronics devices",
+      meta: "Lalit Kumar and K. U. Limaye • Vol. 20, No. 2, pp. 75–93",
+      year: "2003",
+      domains: ["twt", "mpm", "hpm"]
+    },
+    {
+      type: "indian-journal",
+      badge: "IETE TECHNICAL REVIEW • SEP–DEC 1999",
+      badgeClass: "bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300",
+      title: "Design and development of coaxial convergent electron gun for gain and phase matched miniature helix TWT",
+      meta: "R. K. Sharma, S. M. Sharma, A. K. Sinha, R. K. Gupta, S. N. Joshi and Lalit Kumar • Vol. 16, Nos. 5&6, pp. 487–496",
+      year: "1999",
+      domains: ["ppm", "twt", "mpm"]
+    },
+    {
+      type: "indian-journal",
+      badge: "IVS BULLETIN • JUN 1999",
+      badgeClass: "bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300",
+      title: "Determination of dispersion characteristics of coupled-cavity slow wave structures using a synthetic technique",
+      meta: "S. K. Datta, Saif Ulla Taraq, B. Geetha, V. Latha Christie and Lalit Kumar • Vol. 2, No. 3",
+      year: "1999",
+      domains: ["slow-wave", "twt"]
+    },
+    {
+      type: "indian-journal",
+      badge: "IETE JOURNAL • JAN–FEB 1994",
+      badgeClass: "bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300",
+      title: "Design and development of an S-band 30W (pulsed) traveling-wave tube",
+      meta: "Lalit Kumar, S. M. Sharma, R. S. Raju, V. Srivastava, R. K. Gupta et al. • Vol. 40, No. 1, pp. 25–30",
+      year: "1994",
+      domains: ["twt"]
+    },
+    {
+      type: "indian-journal",
+      badge: "IETE TECHNICAL REVIEW • JUL–AUG 1993",
+      badgeClass: "bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300",
+      title: "Development of a 30W (peak) S-band helix travelling-wave tube",
+      meta: "Lalit Kumar, S. M. Sharma, R. S. Raju, V. Srivastava, R. K. Gupta et al. • Vol. 10, No. 4, pp. 379–380",
+      year: "1993",
+      domains: ["twt"]
+    },
+    {
+      type: "indian-journal",
+      badge: "IETE TECHNICAL REVIEW (JC BOSE AWARD) • JAN 1992",
+      badgeClass: "bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300",
+      title: "Computer-aided design of a helix traveling-wave tube (Won IETE JC Bose Best Paper Award 1993)",
+      meta: "R. S. Raju, R. Verma, V. Srivastava, L. Kumar and S. N. Joshi • Vol. 9, No. 1, pp. 11–19",
+      year: "1992",
+      domains: ["twt", "simulation"]
+    },
+    {
+      type: "indian-journal",
+      badge: "IETE TECHNICAL REVIEW • JAN 1992",
+      badgeClass: "bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300",
+      title: "A new approach to analysis for loaded tape helix",
+      meta: "A. K. Sinha, R. Verma, S. Kapoor, R. K. Gupta, L. Kumar, S. N. Joshi and B. N. Basu • Vol. 9, No. 1, pp. 35–40",
+      year: "1992",
+      domains: ["slow-wave", "twt"]
+    },
+    {
+      type: "indian-journal",
+      badge: "IETE TECHNICAL REVIEW • NOV–DEC 1989",
+      badgeClass: "bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300",
+      title: "Study of a potentially broadband vane-loaded helix slow-wave structure",
+      meta: "S. Kapoor, Lalit Kumar and S. N. Joshi • Vol. 6, No. 6, pp. 433–435",
+      year: "1989",
+      domains: ["slow-wave", "twt"]
+    },
+    {
+      type: "indian-journal",
+      badge: "IETE TECHNICAL REVIEW • NOV–DEC 1989",
+      badgeClass: "bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300",
+      title: "A review of experimental techniques for the analysis of gyrotron output modes",
+      meta: "Lalit Kumar • Vol. 6, No. 6, pp. 447–454",
+      year: "1989",
+      domains: ["hpm", "millimeter"]
+    },
+    {
+      type: "indian-journal",
+      badge: "TATA MCGRAW HILL • AUG 1988",
+      badgeClass: "bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300",
+      title: "Mathematical Modelling of electron beam related aspects of linear beam microwave tubes",
+      meta: "H. N. Bandopadhyay, Lalit Kumar, V. Srivastava and S. N. Joshi • Mathematical Modelling in Science & Technology, pp. 87–94",
+      year: "1988",
+      domains: ["simulation", "ppm", "twt"]
+    },
+    {
+      type: "indian-journal",
+      badge: "INDIAN J. PURE & APPLIED PHYSICS • MAY 1979",
+      badgeClass: "bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300",
+      title: "Measurement of plasma density in an argon discharge by Langmuir probe and microwave interferometer",
+      meta: "H. Kumar, Lalit Kumar and J. S. Verma • Vol. 17, No. 5, pp. 316–318",
+      year: "1979",
+      domains: ["hpm"]
+    },
+    {
+      type: "indian-journal",
+      badge: "INDIAN J. RADIO & SPACE PHYSICS • FEB 1978",
+      badgeClass: "bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300",
+      title: "Radiation from a plasma column contained in a glass tube & excited by a waveguide",
+      meta: "Lalit Kumar and J. S. Verma • Vol. 7, No. 1, pp. 51–53",
+      year: "1978",
+      domains: ["hpm"]
+    },
+
+    // ================= 4. INTERNATIONAL CONFERENCES (Selected Key & Full Records) =================
+    {
+      type: "intl-conf",
+      badge: "IEEE IVEC 2015",
+      badgeClass: "bg-cyan-100 text-cyan-800 dark:bg-cyan-900/40 dark:text-cyan-300",
+      title: "Design and realization aspects of 0.22 THz TWT",
+      meta: "Anurag Srivastava, Santhosh Kumar K, Santosh Kumar, K. S. Bhat, Lalit Kumar • IEEE IVEC 2015",
+      year: "2015",
+      domains: ["millimeter", "twt"]
+    },
+    {
+      type: "intl-conf",
+      badge: "IEEE IVEC 2015",
+      badgeClass: "bg-cyan-100 text-cyan-800 dark:bg-cyan-900/40 dark:text-cyan-300",
+      title: "Studies on RF breakdown phenomena in helix TWT",
+      meta: "Talur Chanakya, P. Raja Ramana Rao, S. K. Datta, S. Kamath, Lalit Kumar • IEEE IVEC 2015",
+      year: "2015",
+      domains: ["twt", "slow-wave"]
+    },
+    {
+      type: "intl-conf",
+      badge: "IEEE IVEC 2015",
+      badgeClass: "bg-cyan-100 text-cyan-800 dark:bg-cyan-900/40 dark:text-cyan-300",
+      title: "Multigap Cavity design and particle simulation of W-Band EIK",
+      meta: "V. Bhanu Naidu, S. K. Datta, Lalit Kumar • IEEE IVEC 2015",
+      year: "2015",
+      domains: ["millimeter", "simulation"]
+    },
+    {
+      type: "intl-conf",
+      badge: "IEEE IVEC 2015",
+      badgeClass: "bg-cyan-100 text-cyan-800 dark:bg-cyan-900/40 dark:text-cyan-300",
+      title: "Analysis of sheet beam folded waveguide slow wave structure for THz TWT",
+      meta: "Sudhamani HS, SUM Reddy, Lalit Kumar • IEEE IVEC 2015",
+      year: "2015",
+      domains: ["millimeter", "slow-wave", "twt"]
+    },
+    {
+      type: "intl-conf",
+      badge: "IEEE IVEC 2014 • MONTEREY USA",
+      badgeClass: "bg-cyan-100 text-cyan-800 dark:bg-cyan-900/40 dark:text-cyan-300",
+      title: "Analysis of a Planar Inter-Digital Slow Wave Structure",
+      meta: "M. Sumathy, Latha Christie, S. K. Datta and Lalit Kumar • IEEE IVEC-2014, Monterey, USA, pp. 203–204",
+      year: "2014",
+      domains: ["slow-wave", "millimeter"]
+    },
+    {
+      type: "intl-conf",
+      badge: "IEEE IVEC 2013 • PARIS FRANCE",
+      badgeClass: "bg-cyan-100 text-cyan-800 dark:bg-cyan-900/40 dark:text-cyan-300",
+      title: "Folded Meander-Line Slow-Wave Structure for Millimeter-Wave Traveling-Wave Tubes",
+      meta: "M. Sumathy, S. K. Datta and Lalit Kumar • IEEE IVEC-2013, Paris, France",
+      year: "2013",
+      domains: ["slow-wave", "millimeter", "twt"]
+    },
+    {
+      type: "intl-conf",
+      badge: "IEEE IVEC 2012 • MONTEREY USA",
+      badgeClass: "bg-cyan-100 text-cyan-800 dark:bg-cyan-900/40 dark:text-cyan-300",
+      title: "Optimization of Couplers of TWT Using TDR Method",
+      meta: "P. R. R. Rao, S. K. Datta and Lalit Kumar • IEEE IVEC-2012, Monterey, USA",
+      year: "2012",
+      domains: ["twt", "simulation"]
+    },
+    {
+      type: "intl-conf",
+      badge: "IEEE IVEC 2011 • BANGALORE",
+      badgeClass: "bg-cyan-100 text-cyan-800 dark:bg-cyan-900/40 dark:text-cyan-300",
+      title: "Design of a K-Ka Band Helix TWT",
+      meta: "Sushil Raina, A. K. Agrawal, M. Vijay Kumar, Ashok Bansiwal, M. K. Geetha, George Abraham, Kiran Kumar and Lalit Kumar • IEEE IVEC-2011",
+      year: "2011",
+      domains: ["twt", "millimeter"]
+    },
+    {
+      type: "intl-conf",
+      badge: "IEEE IVEC 2011 • BANGALORE",
+      badgeClass: "bg-cyan-100 text-cyan-800 dark:bg-cyan-900/40 dark:text-cyan-300",
+      title: "Embedded Cooling Scheme to Increase the Electronics Packing Density for MPM",
+      meta: "P. Srikrishna, P. V. Siva Rao, S. Subramanian and Lalit Kumar • IEEE IVEC-2011",
+      year: "2011",
+      domains: ["mpm"]
+    },
+    {
+      type: "intl-conf",
+      badge: "IEEE IVEC 2011 • BANGALORE",
+      badgeClass: "bg-cyan-100 text-cyan-800 dark:bg-cyan-900/40 dark:text-cyan-300",
+      title: "Simulation of Collectors for TWT Including the Effects of SEE Using PIERCE",
+      meta: "P. Raja Ramana Rao, S. K. Datta, Lalit Kumar and V. A. Deshmukh • IEEE IVEC-2011",
+      year: "2011",
+      domains: ["collector", "simulation"]
+    },
+    {
+      type: "intl-conf",
+      badge: "IEEE IVEC 2010 • MONTEREY USA",
+      badgeClass: "bg-cyan-100 text-cyan-800 dark:bg-cyan-900/40 dark:text-cyan-300",
+      title: "2D And 3D Analysis of a 2-Stage Depressed Collector Including the Effects of Secondary Electrons",
+      meta: "P. Raja Ramana Rao, S. K. Datta, V. A. Deshmukh and Lalit Kumar • IEEE IVEC-2010, Monterey, California",
+      year: "2010",
+      domains: ["collector", "simulation"]
+    },
+    {
+      type: "intl-conf",
+      badge: "IEEE IVEC 2009 • ROME ITALY",
+      badgeClass: "bg-cyan-100 text-cyan-800 dark:bg-cyan-900/40 dark:text-cyan-300",
+      title: "Three-Dimensional Particle-In-Cell Analysis of Beam-Wave Interaction in a Multi-Section Severed Helix TWT",
+      meta: "V. B. Naidu, S. K. Datta, S. U. M. Reddy and Lalit Kumar • IEEE IVEC-2009, Rome, Italy",
+      year: "2009",
+      domains: ["twt", "simulation"]
+    },
+    {
+      type: "intl-conf",
+      badge: "IEEE IVEC 2004 • MONTEREY USA",
+      badgeClass: "bg-cyan-100 text-cyan-800 dark:bg-cyan-900/40 dark:text-cyan-300",
+      title: "Design and Development of 6.5 kW X-Band Inverted Slot-Mode Coupled Cavity TWT",
+      meta: "S. Kamath, S. Karmakar, R. Hemamalini, R. Seshadri, M. Santra, M. Ramaswamy, V. L. Christie et al. • IEEE IVEC-2004",
+      year: "2004",
+      domains: ["twt", "slow-wave"]
+    },
+    {
+      type: "intl-conf",
+      badge: "ESA SPACE TWTAS • NOORDWIJK NETHERLANDS",
+      badgeClass: "bg-cyan-100 text-cyan-800 dark:bg-cyan-900/40 dark:text-cyan-300",
+      title: "Three-Dimensional Modelling of Asymmetric Depressed Collectors",
+      meta: "Lalit Kumar, R. G. Carter and D. Perring • Proc. ESA Workshop on Space TWTAs-1991, ESTEC, Noordwijk, pp. 6.3.1–18",
+      year: "1991",
+      domains: ["collector", "simulation"]
+    },
+
+    // ================= 5. NATIONAL CONFERENCES (Selected Key & Full Records) =================
+    {
+      type: "nat-conf",
+      badge: "VEDA 2025 • BANGALORE",
+      badgeClass: "bg-teal-100 text-teal-800 dark:bg-teal-900/40 dark:text-teal-300",
+      title: "Design and simulation of a UHF band Inductive Output Tube (IOT)",
+      meta: "Presented at National Conference VEDA-2025, MTRDC Bengaluru",
+      year: "2025",
+      domains: ["hpm", "simulation"]
+    },
+    {
+      type: "nat-conf",
+      badge: "VEDA 2015 • MTRDC BANGALORE",
+      badgeClass: "bg-teal-100 text-teal-800 dark:bg-teal-900/40 dark:text-teal-300",
+      title: "A preliminary experimental demonstration of microwave power transmission",
+      meta: "Jeevan, M., D. Senthil Kumar, R. Seshadri, and Lalit Kumar • Proc. VEDA-2015, pp. 81–84",
+      year: "2015",
+      domains: ["hpm"]
+    },
+    {
+      type: "nat-conf",
+      badge: "EWCI 2014 • BANGALORE",
+      badgeClass: "bg-teal-100 text-teal-800 dark:bg-teal-900/40 dark:text-teal-300",
+      title: "Design and development of microwave power module for multibeam transmitters for ship borne applications",
+      meta: "Naveen Kumar Sharma, Khilawan Choudhury, Santhosh Kumar Jha, A. J. Zabiulla, K. Mirjith, P. Sidharthan, R. Seshadri, S. Kamath and Lalit Kumar • 3rd Int. Conf. on Electronic Warfare (EWCI 2014)",
+      year: "2014",
+      domains: ["mpm", "twt"]
+    },
+    {
+      type: "nat-conf",
+      badge: "EWCI 2014 • BANGALORE",
+      badgeClass: "bg-teal-100 text-teal-800 dark:bg-teal-900/40 dark:text-teal-300",
+      title: "Design & Development of C-Ku band MPM based transmitter for airborne EW Applications",
+      meta: "Neeraj Kumar, A. K. Singh, K. Mirjith, Ganapathi Hegde, P. Sidharthan, M. Santra, SUM Reddy and Lalit Kumar • EWCI 2014",
+      year: "2014",
+      domains: ["mpm", "twt"]
+    },
+    {
+      type: "nat-conf",
+      badge: "VEDA 2012 • CEERI PILANI",
+      badgeClass: "bg-teal-100 text-teal-800 dark:bg-teal-900/40 dark:text-teal-300",
+      title: "Design and development of an MPM based dual transmitter",
+      meta: "S. K. Datta, V. B. Naidu, P. V. Siva Rao, Tapas R. Swain, Amit Kumar Singh, D. Senthil Kumar, P. R. R. Rao et al. • VEDA-2012, CEERI Pilani",
+      year: "2012",
+      domains: ["mpm"]
+    },
+    {
+      type: "nat-conf",
+      badge: "VEDA 2012 • CEERI PILANI",
+      badgeClass: "bg-teal-100 text-teal-800 dark:bg-teal-900/40 dark:text-teal-300",
+      title: "Development of a 150 W pulsed Ku-band multiple beam klystron (MBK)",
+      meta: "Sushil Raina, A. K. Agrawal, Ashok Bansiwal, Mithilesh Kumar, Venkat, M. Vijaykumar, B. M. Fazalunisa et al. • VEDA-2012",
+      year: "2012",
+      domains: ["hpm", "ppm"]
+    },
+    {
+      type: "nat-conf",
+      badge: "EWCI 2012",
+      badgeClass: "bg-teal-100 text-teal-800 dark:bg-teal-900/40 dark:text-teal-300",
+      title: "Development of broadband helix TWTs, microwave power modules and transmitters for EW applications",
+      meta: "S. U. M. Reddy, P. Sidharthan, H. S. Sudhamani, S. Subramanian, M. Santra, S. K. Datta, S. Raina, R. Seshadri, S. Kamath and Lalit Kumar • 2nd Int. Conf. on Electronic Warfare (EWCI 2012)",
+      year: "2012",
+      domains: ["twt", "mpm"]
+    },
+    {
+      type: "nat-conf",
+      badge: "ETEW 2001 • ADE BANGALORE",
+      badgeClass: "bg-teal-100 text-teal-800 dark:bg-teal-900/40 dark:text-teal-300",
+      title: "Microwave Power Module-an electronic super component for EW systems",
+      meta: "Lalit Kumar and K. U. Limaye • Proc. Seminar on Emerging Trends in Electronic Warfare, pp. 129–142",
+      year: "2001",
+      domains: ["mpm"]
+    },
+
+    // ================= 6. INVITED TALKS, KEYNOTES & LECTURES (Recent & Landmark) =================
+    {
+      type: "talk",
+      badge: "INVITED TALK • OCT 2026",
+      badgeClass: "bg-indigo-100 text-indigo-800 dark:bg-indigo-900/40 dark:text-indigo-300",
+      title: "High Power Microwave Directed Energy Systems for Defence",
+      meta: "Bharat Defence (BDTS) Strategic Colloquium on Electronics & Directed Energy, BITS Pilani, Hyderabad Campus (1 Oct 2026)",
+      year: "2026",
+      domains: ["hpm"]
+    },
+    {
+      type: "talk",
+      badge: "DRDO OUTREACH • FEB 2026",
+      badgeClass: "bg-indigo-100 text-indigo-800 dark:bg-indigo-900/40 dark:text-indigo-300",
+      title: "High Power Microwave Directed Energy System: Concepts & Challenges",
+      meta: "DRDO Outreach Program on High Power Microwave, IIT-BHU, Varanasi (19 Feb 2026)",
+      year: "2026",
+      domains: ["hpm"]
+    },
+    {
+      type: "talk",
+      badge: "INVITED TALK • DEC 2025",
+      badgeClass: "bg-indigo-100 text-indigo-800 dark:bg-indigo-900/40 dark:text-indigo-300",
+      title: "Microwave Vacuum Electronics Driving Electric Propulsion",
+      meta: "40th National Symposium on Plasma Science & Technology, IIT Tirupati (27–29 Dec 2025)",
+      year: "2025",
+      domains: ["hpm", "twt"]
+    },
+    {
+      type: "talk",
+      badge: "PLENARY & TUTORIAL • DEC 2025",
+      badgeClass: "bg-indigo-100 text-indigo-800 dark:bg-indigo-900/40 dark:text-indigo-300",
+      title: "Vacuum Electronic Devices: Forever Young & Growing | Tutorial: HPM Sources, System & Technologies Shaping the Future",
+      meta: "National Conference on Emerging Trends on Vacuum Electron Devices & Applications (VEDA 2025), MTRDC, Bengaluru",
+      year: "2025",
+      domains: ["twt", "hpm"]
+    },
+    {
+      type: "talk",
+      badge: "CENTENARY & PLENARY TALK • NOV 2024",
+      badgeClass: "bg-indigo-100 text-indigo-800 dark:bg-indigo-900/40 dark:text-indigo-300",
+      title: "(Indian) R & D on Microwave Tubes for Defence & High Power Microwaves DEW for Defence",
+      meta: "Padma Bhushan Dr. Amarjit Singh Centenary Talk & Plenary Lecture, VEDA-2024, CSIR-CEERI, Pilani",
+      year: "2024",
+      domains: ["twt", "hpm"]
+    },
+    {
+      type: "talk",
+      badge: "TUTORIAL • SEP 2024",
+      badgeClass: "bg-indigo-100 text-indigo-800 dark:bg-indigo-900/40 dark:text-indigo-300",
+      title: "Terahertz-wave Vacuum Electronics Devices and Applications",
+      meta: "Tutorial on Terahertz Technology, MTRDC, Bangalore (Sep 2024)",
+      year: "2024",
+      domains: ["millimeter"]
+    },
+    {
+      type: "talk",
+      badge: "KEYNOTE ADDRESS • DEC 2022",
+      badgeClass: "bg-indigo-100 text-indigo-800 dark:bg-indigo-900/40 dark:text-indigo-300",
+      title: "Microwave-THz-wave Technology & Applications – An Indian Perspective",
+      meta: "IEEE Microwaves, Antennas, and Propagation Conference (MAPCON-2022), Bangalore",
+      year: "2022",
+      domains: ["millimeter", "twt"]
+    },
+    {
+      type: "talk",
+      badge: "M.TECH WEB-LECTURE SERIES • 2020–2025",
+      badgeClass: "bg-indigo-100 text-indigo-800 dark:bg-indigo-900/40 dark:text-indigo-300",
+      title: "High Power Microwave Sources and Systems Design (15–20 Web-Lectures Series)",
+      meta: "Visiting Professor, M.Tech Course on High Power Microwave Systems, Defence Institute of Advanced Technology (DIAT), Pune",
+      year: "2025",
+      domains: ["hpm", "twt"]
+    },
+    {
+      type: "talk",
+      badge: "SLAC STANFORD & UNIV. OF MARYLAND • SEP–OCT 2018",
+      badgeClass: "bg-indigo-100 text-indigo-800 dark:bg-indigo-900/40 dark:text-indigo-300",
+      title: "A Perspective on Microwave Vacuum Electronic Devices and Power Modules",
+      meta: "SLAC Seminar, Stanford University & IREAP, University of Maryland, College Park, USA",
+      year: "2018",
+      domains: ["mpm", "twt"]
+    },
+
+    // ================= 7. TECHNICAL REPORTS & THESIS (7 Items) =================
+    {
+      type: "report",
+      badge: "TECHNICAL REPORT • LANCASTER UNIV. UK • JUN 1994",
+      badgeClass: "bg-purple-100 text-purple-800 dark:bg-purple-900/40 dark:text-purple-300",
+      title: "Design Study on a Tilted Electric Field Collector",
+      meta: "Lalit Kumar and R. G. Carter • Lancaster University, UK, Report No. MRG/94/1",
+      year: "1994",
+      domains: ["collector", "simulation"]
+    },
+    {
+      type: "report",
+      badge: "TECHNICAL REPORT • LANCASTER UNIV. UK • OCT 1992",
+      badgeClass: "bg-purple-100 text-purple-800 dark:bg-purple-900/40 dark:text-purple-300",
+      title: "Study of Interaction Theory for Space TWTs",
+      meta: "Lalit Kumar and R. G. Carter • Lancaster University, UK, Report No. MRG/92/5",
+      year: "1992",
+      domains: ["twt", "slow-wave"]
+    },
+    {
+      type: "report",
+      badge: "FINAL REPORT • LANCASTER UNIV. UK • OCT 1991",
+      badgeClass: "bg-purple-100 text-purple-800 dark:bg-purple-900/40 dark:text-purple-300",
+      title: "Microwave Tube Design: 3-D Depressed Collector",
+      meta: "Lalit Kumar and R. G. Carter • Lancaster University, UK, Final Report No. MRG/91/2",
+      year: "1991",
+      domains: ["collector", "simulation"]
+    },
+    {
+      type: "report",
+      badge: "SOFTWARE USER MANUAL • LANCASTER UNIV. UK • MAR 1991",
+      badgeClass: "bg-purple-100 text-purple-800 dark:bg-purple-900/40 dark:text-purple-300",
+      title: "User Manual of LKOBRA: A Package for 3-D Simulation of Asymmetric Depressed Collectors",
+      meta: "Lalit Kumar and R. G. Carter • Lancaster University, UK, Report No. MRG/91/1",
+      year: "1991",
+      domains: ["collector", "simulation"]
+    },
+    {
+      type: "report",
+      badge: "PHASE 1 REPORT • LANCASTER UNIV. UK • JUL 1990",
+      badgeClass: "bg-purple-100 text-purple-800 dark:bg-purple-900/40 dark:text-purple-300",
+      title: "Microwave Tube Design: 3-D Depressed Collector (Phase 1 Report)",
+      meta: "Lalit Kumar and R. G. Carter • Lancaster University, UK, Report No. MRG/90/1",
+      year: "1990",
+      domains: ["collector", "simulation"]
+    },
+    {
+      type: "report",
+      badge: "TECHNICAL REPORT • GERMANY • AUG 1985",
+      badgeClass: "bg-purple-100 text-purple-800 dark:bg-purple-900/40 dark:text-purple-300",
+      title: "Analysis of Modes in Overmoded Waveguides",
+      meta: "Lalit Kumar • TU Hamburg-Harburg & Valvo Roehren und Halbleiterwerke der Philips GmbH, Hamburg",
+      year: "1985",
+      domains: ["hpm", "simulation"]
+    },
+    {
+      type: "report",
+      badge: "PH.D. THESIS • BITS PILANI • MAY 1979",
+      badgeClass: "bg-purple-100 text-purple-800 dark:bg-purple-900/40 dark:text-purple-300",
+      title: "Radiation from plasma columns excited by circularly symmetric EM sources",
+      meta: "Lalit Kumar • Ph.D. Thesis, Birla Institute of Technology & Science (BITS), Pilani",
+      year: "1979",
+      domains: ["hpm"]
+    }
+  ];
+
+  let activePubType = "all";
+  let activePubDomain = "all";
+  let activeCategoryLabel = "All Works";
+
+  const CATEGORY_LABELS = {
+    "all": "All Works",
+    "patent": "Patents",
+    "intl-journal": "Intl. Journals",
+    "indian-journal": "Indian Journals",
+    "intl-conf": "Intl. Conferences",
+    "nat-conf": "Nat. Conferences",
+    "talk": "Talks & Lectures",
+    "report": "Reports & Thesis"
+  };
+
+  function updateCategoryCounts() {
+    document.getElementById("count-all").textContent = ALL_PUBLICATIONS.length;
+    document.getElementById("count-patent").textContent = ALL_PUBLICATIONS.filter(p => p.type === "patent").length;
+    document.getElementById("count-intl-journal").textContent = ALL_PUBLICATIONS.filter(p => p.type === "intl-journal")
+      .length;
+    document.getElementById("count-indian-journal").textContent = ALL_PUBLICATIONS.filter(p => p.type ===
+      "indian-journal").length;
+    document.getElementById("count-intl-conf").textContent = ALL_PUBLICATIONS.filter(p => p.type === "intl-conf")
+    .length;
+    document.getElementById("count-nat-conf").textContent = ALL_PUBLICATIONS.filter(p => p.type === "nat-conf").length;
+    document.getElementById("count-talk").textContent = ALL_PUBLICATIONS.filter(p => p.type === "talk").length;
+    document.getElementById("count-report").textContent = ALL_PUBLICATIONS.filter(p => p.type === "report").length;
+  }
+
+  function renderPublications() {
+    const container = document.getElementById("publicationsContainer");
+    const noPubs = document.getElementById("noPubsFound");
+    const query = document.getElementById("pubSearchInput").value.trim().toLowerCase();
+
+    const filtered = ALL_PUBLICATIONS.filter(item => {
+      const matchesType = activePubType === "all" || item.type === activePubType;
+      const matchesDomain = activePubDomain === "all" || item.domains.includes(activePubDomain);
+      const matchesSearch = !query ||
+        item.title.toLowerCase().includes(query) ||
+        item.meta.toLowerCase().includes(query) ||
+        item.badge.toLowerCase().includes(query) ||
+        item.year.includes(query);
+
+      return matchesType && matchesDomain && matchesSearch;
+    });
+
+    document.getElementById("visibleCount").textContent = filtered.length;
+    document.getElementById("activeCategoryName").textContent = activeCategoryLabel;
+
+    if (filtered.length === 0) {
+      container.innerHTML = "";
+      document.getElementById("emptyCatLabel").textContent = activeCategoryLabel;
+      noPubs.classList.remove("hidden");
+      return;
+    }
+
+    noPubs.classList.add("hidden");
+    container.innerHTML = filtered.map(item => `
+      <div class="p-4 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700/80 hover:border-blue-500/60 transition-all shadow-2xs">
+        <span class="inline-block px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider mb-1.5 ${item.badgeClass}">
+          ${item.badge}
+        </span>
+        <h3 class="text-sm font-bold text-slate-900 dark:text-white leading-snug">
+          ${item.title}
+        </h3>
+        <p class="text-xs text-slate-600 dark:text-slate-300 mt-1">
+          ${item.meta}
+        </p>
+      </div>
+    `).join("");
+  }
+
+  function filterByType(type, btn) {
+    activePubType = type;
+    activeCategoryLabel = CATEGORY_LABELS[type] || "All Works";
+
+    document.querySelectorAll(".type-filter-btn").forEach(b => {
+      b.classList.remove("active", "bg-blue-600", "text-white");
+      b.classList.add("bg-white", "dark:bg-slate-800", "text-slate-700", "dark:text-slate-200");
+    });
+
+    btn.classList.add("active", "bg-blue-600", "text-white");
+    btn.classList.remove("bg-white", "dark:bg-slate-800", "text-slate-700", "dark:text-slate-200");
+
+    renderPublications();
+  }
+
+  function handlePubSearch() {
+    renderPublications();
+  }
+
+  function toggleDomainMenu(e) {
+    e.stopPropagation();
+    const menu = document.getElementById("domainDropdownMenu");
+    menu.classList.toggle("hidden");
+  }
+
+  function selectDomainFromMenu(domain, label) {
+    activePubDomain = domain;
+    document.getElementById("selectedDomainText").textContent = label;
+    document.getElementById("domainDropdownMenu").classList.add("hidden");
+
+    const badge = document.getElementById("activeFilterBadge");
+    if (domain === "all") {
+      badge.classList.add("hidden");
+    } else {
+      document.getElementById("currentFilterLabel").textContent = label;
+      badge.classList.remove("hidden");
+    }
+
+    document.querySelectorAll(".domain-item").forEach(btn => {
+      const icon = btn.querySelector(".check-icon");
+      if (btn.textContent.includes(label) || (domain === "all" && btn.textContent.includes(
+        "All Research Domains"))) {
+        icon.classList.remove("hidden");
+      } else {
+        icon.classList.add("hidden");
+      }
+    });
+
+    renderPublications();
+  }
+
+  function clearTopicFilter() {
+    selectDomainFromMenu("all", "All Domains");
+  }
+
+  document.addEventListener("click", function(e) {
+    const menu = document.getElementById("domainDropdownMenu");
+    const trigger = document.getElementById("domainMenuTrigger");
+    if (menu && trigger && !menu.contains(e.target) && !trigger.contains(e.target)) {
+      menu.classList.add("hidden");
+    }
+  });
+
+  // Initialize counts and render on page load
+  updateCategoryCounts();
+  renderPublications();
 </script>
-</body></html>
+  <!-- ================= CONTACT SECTION (WITH SINGLE GOOGLE PROFILE QR CODE) ================= -->
+<section id="contact"
+  class="w-full relative clear-both block py-12 sm:py-16 scroll-mt-20 bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 transition-colors duration-300">
+  <div class="max-w-6xl mx-auto px-5 sm:px-8 lg:px-10">
+
+    <!-- Section Heading -->
+    <div
+      class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 pb-5 mb-7 border-b border-slate-200 dark:border-slate-800">
+      <div class="flex items-center gap-3">
+        <span class="w-3 h-3 rounded-full bg-blue-600"></span>
+        <h2
+          class="text-3xl sm:text-4xl lg:text-5xl font-extrabold font-heading text-slate-900 dark:text-white tracking-tight">
+          Contact
+        </h2>
+      </div>
+      <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300">
+        <span class="text-red-500 font-bold">*</span> Required fields: Full Name, Institutional / Contact Email, and
+        Message.
+      </p>
+    </div>
+
+    <!-- 12-Column Responsive Layout: Left = Contact Form (8 Cols) | Right = Single QR Code Card (4 Cols) -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+
+      <!-- Left Column: Contact Form (8 Cols) -->
+      <form id="contactForm" onsubmit="handleContactSubmit(event)"
+        class="lg:col-span-8 p-6 sm:p-8 rounded-3xl bg-slate-50/90 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700/80 shadow-xs space-y-6">
+
+        <!-- Anti-Spam Honeypot Field (Hidden from human visitors) -->
+        <div class="hidden" aria-hidden="true">
+          <label for="contactWebsite">Website</label>
+          <input type="text" id="contactWebsite" name="website" tabindex="-1" autocomplete="off" />
+        </div>
+
+        <!-- Row 1: Full Name (Required) & Institutional / Contact Email (Required) -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+          <div>
+            <label for="contactName"
+              class="block text-sm sm:text-base font-bold text-slate-800 dark:text-slate-200 mb-2">
+              Full Name <span class="text-red-500">*</span>
+            </label>
+            <input type="text" id="contactName" name="name" required placeholder="Enter your full name"
+              class="w-full px-4 py-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white text-sm sm:text-base focus:outline-none focus:border-blue-600 transition-colors" />
+          </div>
+
+          <div>
+            <label for="contactEmail"
+              class="block text-sm sm:text-base font-bold text-slate-800 dark:text-slate-200 mb-2">
+              Institutional / Contact Email <span class="text-red-500">*</span>
+            </label>
+            <input type="email" id="contactEmail" name="email" required placeholder="name@institution.edu"
+              class="w-full px-4 py-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white text-sm sm:text-base focus:outline-none focus:border-blue-600 transition-colors" />
+          </div>
+        </div>
+
+        <!-- Row 2: You Are & Subject Dropdown Menu -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+          <div>
+            <label for="contactRole"
+              class="block text-sm sm:text-base font-bold text-slate-800 dark:text-slate-200 mb-2">
+              You are
+            </label>
+            <input type="text" id="contactRole" name="role" placeholder="e.g., Researcher, Student, Industry / DRDO"
+              class="w-full px-4 py-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white text-sm sm:text-base focus:outline-none focus:border-blue-600 transition-colors" />
+          </div>
+
+          <div>
+            <label for="contactSubject"
+              class="block text-sm sm:text-base font-bold text-slate-800 dark:text-slate-200 mb-2">
+              Subject
+            </label>
+            <div class="relative">
+              <select id="contactSubject" name="subject"
+                class="w-full appearance-none px-4 py-3 pr-10 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white text-sm sm:text-base focus:outline-none focus:border-blue-600 transition-colors cursor-pointer">
+                <option value="General">General</option>
+                <option value="Career">Career</option>
+                <option value="Product Development">Product Development</option>
+                <option value="Microwave & Vacuum Electron Devices">Microwave &amp; Vacuum Electron Devices</option>
+              </select>
+              <svg class="w-5 h-5 text-slate-400 pointer-events-none absolute right-3.5 top-3.5" fill="none"
+                stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Row 3: Message (Required) -->
+        <div>
+          <label for="contactMessage"
+            class="block text-sm sm:text-base font-bold text-slate-800 dark:text-slate-200 mb-2">
+            Message <span class="text-red-500">*</span>
+          </label>
+          <textarea id="contactMessage" name="message" rows="4" required placeholder="Write your message here..."
+            class="w-full px-4 py-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white text-sm sm:text-base focus:outline-none focus:border-blue-600 transition-colors resize-y"></textarea>
+        </div>
+
+        <!-- Submit Button & Status Feedback -->
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-1">
+          <button type="submit"
+            class="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm sm:text-base shadow-sm transition-colors cursor-pointer">
+            <span>Send Message</span>
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+            </svg>
+          </button>
+
+          <span id="contactFormStatus"
+            class="hidden text-sm sm:text-base font-semibold text-emerald-600 dark:text-emerald-400">
+            Message prepared! Opening your mail client...
+          </span>
+        </div>
+
+      </form>
+
+      <!-- Right Column: Single Scannable QR Code Card (LinkedIn, ORCID & IEEE on Google) -->
+      <div
+        class="lg:col-span-4 p-6 sm:p-8 rounded-3xl bg-slate-50/90 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700/80 shadow-xs flex flex-col items-center justify-center text-center">
+        <span class="text-xs font-extrabold uppercase tracking-wider text-blue-600 dark:text-blue-400 mb-3">
+          Quick Connect
+        </span>
+
+        <!-- Single High-Contrast QR Code -->
+        <div class="p-4 rounded-2xl bg-white border border-slate-200 shadow-sm flex items-center justify-center">
+          <div id="contactQrCode" class="w-48 h-48 sm:w-52 sm:h-52 flex items-center justify-center"></div>
+        </div>
+
+        <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white mt-4">
+          Scan to View Profiles
+        </h3>
+        <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-1 max-w-xs">
+          Scan with your mobile camera or Google Lens to view <strong>LinkedIn</strong>, <strong>ORCID</strong>, and
+          <strong>IEEE</strong> records on Google.
+        </p>
+
+        <!-- Profile Badges -->
+        <div class="flex flex-wrap items-center justify-center gap-2 mt-3">
+          <span
+            class="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-blue-50 dark:bg-blue-900/30 text-blue-700 dark:text-blue-300 border border-blue-200/70 dark:border-blue-800">
+            LinkedIn
+          </span>
+          <span
+            class="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-emerald-50 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-300 border border-emerald-200/70 dark:border-emerald-800">
+            ORCID
+          </span>
+          <span
+            class="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-indigo-50 dark:bg-indigo-900/30 text-indigo-700 dark:text-indigo-300 border border-indigo-200/70 dark:border-indigo-800">
+            IEEE
+          </span>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+  <footer
+  class="w-full bg-[var(--color-surface-subtle)] border-t border-[var(--color-border)] py-12 transition-colors duration-300">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
+    <div
+      class="flex flex-col md:flex-row items-center justify-between gap-6 pb-8 border-b border-[var(--color-border)]">
+
+      <!-- Brand & Title -->
+      <div class="flex items-center gap-3">
+        <span
+          class="w-8 h-8 rounded-lg bg-[var(--color-primary)]/10 text-[var(--color-primary)] font-heading font-black text-sm flex items-center justify-center border border-[var(--color-primary)]/20">
+          LK
+        </span>
+        <div class="flex flex-col">
+          <span class="text-base font-extrabold text-[var(--color-text)] font-heading tracking-tight leading-tight">
+            Prof. Dr. Lalit Kumar
+          </span>
+          <span class="text-xs text-[var(--color-text-muted)]">BITS Pilani Hyderabad Campus • Ex-DRDO & CSIR</span>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <nav
+        class="flex flex-wrap items-center justify-center gap-6 text-xs sm:text-sm font-semibold text-[var(--color-text-muted)]">
+        <a href="#home" class="hover:text-[var(--color-primary)] transition-colors">Home</a>
+        <a href="#about" class="hover:text-[var(--color-primary)] transition-colors">About</a>
+        <a href="#credentials" class="hover:text-[var(--color-primary)] transition-colors">Credentials</a>
+        <a href="#research" class="hover:text-[var(--color-primary)] transition-colors">Research</a>
+        <a href="#publications" class="hover:text-[var(--color-primary)] transition-colors">Publications</a>
+        <a href="#contact" class="hover:text-[var(--color-primary)] transition-colors">Contact</a>
+      </nav>
+
+      <!-- Back to Top Button -->
+      <a href="#header"
+        class="inline-flex items-center gap-1.5 text-xs font-semibold text-[var(--color-text-muted)] hover:text-[var(--color-primary)] transition-colors">
+        <span>Back to top</span>
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18" />
+        </svg>
+      </a>
+    </div>
+
+    <!-- Legal & Disclaimer -->
+    <div
+      class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[var(--color-text-muted)]">
+      <div>
+        &copy; 2026 All rights reserved.
+      </div>
+      <div>
+        Designed for High-Performance Defense & Microwave Physics Research.
+      </div>
+    </div>
+  </div>
+</footer>
+
+  <script>
+    
+    // ==========================================
+// 1. THEME MANAGEMENT & ICON SYNCHRONIZATION
+// ==========================================
+
+function updateThemeIcons(isDark) {
+  const sunIcons = document.querySelectorAll('#sunIcon, #headerSunIcon, .theme-sun, [data-icon="sun"]');
+  const moonIcons = document.querySelectorAll('#moonIcon, #headerMoonIcon, .theme-moon, [data-icon="moon"]');
+
+  // Rule: Light Mode = Sun visible; Dark Mode = Moon visible
+  sunIcons.forEach(icon => {
+    if (isDark) {
+      icon.classList.add('hidden');
+      icon.style.display = 'none';
+    } else {
+      icon.classList.remove('hidden');
+      icon.style.display = 'block';
+    }
+  });
+
+  moonIcons.forEach(icon => {
+    if (isDark) {
+      icon.classList.remove('hidden');
+      icon.style.display = 'block';
+    } else {
+      icon.classList.add('hidden');
+      icon.style.display = 'none';
+    }
+  });
+
+  // Handle floating bottom theme button if present
+  const floatingBtn = document.querySelector(
+    'button.fixed.bottom-4.right-4, div.fixed.bottom-4.right-4 button, button:has(.lucide-sun), button:has(.lucide-moon)'
+  );
+  if (floatingBtn) {
+    if (isDark) {
+      floatingBtn.innerHTML = `
+        <svg class="w-5 h-5 text-slate-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/>
+        </svg>`;
+    } else {
+      floatingBtn.innerHTML = `
+        <svg class="w-5 h-5 text-amber-500" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="4" stroke="currentColor"/>
+          <path stroke-linecap="round" stroke-linejoin="round" d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41m14.14-14.14l-1.41 1.41"/>
+        </svg>`;
+    }
+  }
+}
+
+function applyTheme(theme) {
+  const isDark = (theme === 'dark' || (theme === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches));
+
+  if (isDark) {
+    document.documentElement.classList.add('dark');
+  } else {
+    document.documentElement.classList.remove('dark');
+  }
+
+  updateThemeIcons(isDark);
+}
+
+function setTheme(mode) {
+  localStorage.setItem('theme-preference', mode);
+  localStorage.setItem('theme', mode);
+  applyTheme(mode);
+}
+
+function toggleTheme() {
+  const isDark = document.documentElement.classList.contains('dark');
+  setTheme(isDark ? 'light' : 'dark');
+}
+
+// Alias so header button onclick="toggleHeaderTheme()" works directly
+window.toggleHeaderTheme = toggleTheme;
+window.toggleTheme = toggleTheme;
+
+// Auto-run theme on initial load
+(function initTheme() {
+  const saved = localStorage.getItem('theme-preference') || localStorage.getItem('theme') || 'light';
+  applyTheme(saved);
+
+  window.addEventListener('DOMContentLoaded', () => {
+    const isDark = document.documentElement.classList.contains('dark');
+    updateThemeIcons(isDark);
+  });
+
+  setTimeout(() => {
+    const isDark = document.documentElement.classList.contains('dark');
+    updateThemeIcons(isDark);
+  }, 250);
+})();
+
+
+// ==========================================
+// 2. UNIVERSAL SCROLL TO TOP & CORNER BUTTON
+// ==========================================
+
+window.scrollToTop = function() {
+  window.scrollTo({
+    top: 0,
+    behavior: 'smooth'
+  });
+
+  const scroller = document.scrollingElement || document.documentElement || document.body;
+  if (scroller) {
+    scroller.scrollTo({
+      top: 0,
+      behavior: 'smooth'
+    });
+  }
+
+  const mainWrapper = document.querySelector('main, #root, #__next, .overflow-y-auto');
+  if (mainWrapper && mainWrapper.scrollTop > 0) {
+    mainWrapper.scrollTo({
+      top: 0,
+      behavior: 'smooth'
+    });
+  }
+};
+
+(function initBackToTop() {
+  function injectBtn() {
+    if (document.getElementById('floatingBackToTopBtn')) return;
+
+    const topBtn = document.createElement('button');
+    topBtn.id = 'floatingBackToTopBtn';
+    topBtn.type = 'button';
+    topBtn.setAttribute('aria-label', 'Back to top');
+    topBtn.title = 'Back to top';
+    topBtn.className = 'fixed bottom-6 right-6 z-[999] p-3 rounded-full bg-blue-600 hover:bg-blue-700 text-white shadow-xl border border-white/20 transition-all duration-300 transform translate-y-20 opacity-0 pointer-events-none cursor-pointer flex items-center justify-center';
+    topBtn.innerHTML = `
+      <svg class="w-5 h-5 stroke-[2.5]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M5 10l7-7m0 0l7 7m-7-7v18" />
+      </svg>
+    `;
+
+    document.body.appendChild(topBtn);
+
+    topBtn.addEventListener('click', function(e) {
+      e.preventDefault();
+      window.scrollToTop();
+    });
+
+    function checkScroll() {
+      const currentScroll = window.pageYOffset || document.documentElement.scrollTop || document.body.scrollTop || 0;
+      if (currentScroll > 250) {
+        topBtn.classList.remove('translate-y-20', 'opacity-0', 'pointer-events-none');
+        topBtn.classList.add('translate-y-0', 'opacity-100', 'pointer-events-auto');
+      } else {
+        topBtn.classList.add('translate-y-20', 'opacity-0', 'pointer-events-none');
+        topBtn.classList.remove('translate-y-0', 'opacity-100', 'pointer-events-auto');
+      }
+    }
+
+    window.addEventListener('scroll', checkScroll, {
+      passive: true
+    });
+    document.addEventListener('scroll', checkScroll, {
+      passive: true
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', injectBtn);
+  } else {
+    injectBtn();
+  }
+})();
+
+
+// ==========================================
+// 3. NAVIGATION & IN-PAGE SMOOTH SCROLLING
+// ==========================================
+
+document.addEventListener('DOMContentLoaded', () => {
+  document.addEventListener('click', function(e) {
+    const link = e.target.closest('a[href^="#"]');
+    if (!link) return;
+
+    const targetId = link.getAttribute('href');
+    if (!targetId || targetId === '#' || !targetId.startsWith('#')) return;
+
+    if (targetId === '#home' || targetId === '#about' || targetId === '#top') {
+      e.preventDefault();
+      window.scrollToTop();
+      return;
+    }
+
+    let targetElement = document.querySelector(targetId);
+
+    if (!targetElement) {
+      const cleanId = targetId.replace('#', '');
+      if (cleanId === 'journey' || cleanId === 'credentials') {
+        targetElement = document.getElementById('journey') || document.getElementById('credentials');
+      } else if (cleanId === 'research' || cleanId === 'rd-achievements' || cleanId === 'achievements' || cleanId === 'services' || cleanId === 'lambda') {
+        targetElement = document.getElementById('research') ||
+          document.getElementById('rd-achievements') ||
+          document.getElementById('services') ||
+          document.getElementById('achievements') ||
+          document.getElementById('lambda');
+      } else if (cleanId === 'publications') {
+        targetElement = document.getElementById('publications') || document.querySelector('section[id*="publication"]');
+      } else if (cleanId === 'contact' || cleanId === 'inquiries') {
+        targetElement = document.getElementById('contact') || document.querySelector('section[id*="contact"]');
+      }
+    }
+
+    if (targetElement) {
+      e.preventDefault();
+      targetElement.scrollIntoView({
+        behavior: 'smooth',
+        block: 'start'
+      });
+    }
+  });
+});
+
+
+// ==========================================
+// 4. SPAM-PROTECTED CONTACT FORM HANDLER
+// ==========================================
+
+const formLoadedAt = Date.now();
+
+function detectSpamSubmission({
+  name,
+  email,
+  role,
+  message,
+  honeypot
+}) {
+  // 1. Honeypot trap check
+  if (honeypot) {
+    return "Automated bot submission detected.";
+  }
+
+  // 2. Minimum human typing time check (under 2.5 seconds)
+  if (Date.now() - formLoadedAt < 2500) {
+    return "Submission sent too quickly. Please review your message and try again.";
+  }
+
+  // 3. Disposable / temporary email domain check
+  const disposableDomains = [
+    "mailinator.com", "tempmail.com", "10minutemail.com", "guerrillamail.com",
+    "throwawaymail.com", "yopmail.com", "trashmail.com", "fakeinbox.com", "getnada.com"
+  ];
+  const emailDomain = (email.split("@")[1] || "").toLowerCase();
+  if (disposableDomains.includes(emailDomain)) {
+    return "Temporary or disposable email addresses are not accepted. Please use an institutional or standard email.";
+  }
+
+  // 4. Excessive URL / link flooding check (more than 2 links)
+  const urlMatches = message.match(/(https?:\/\/|www\.)/gi) || [];
+  if (urlMatches.length > 2) {
+    return "Message blocked: too many external links detected.";
+  }
+
+  // 5. High-risk spam phrase & gibberish check
+  const combinedText = `${name} ${role} ${message}`.toLowerCase();
+  const spamPatterns = [
+    /\b(crypto|bitcoin|forex|casino|jackpot|lottery|viagra|cialis|porn|xxx)\b/i,
+    /\b(seo service|backlinks|rank #1|guaranteed traffic|buy followers|loan approved|wire transfer|urgent inheritance)\b/i,
+    /(.)\1{6,}/
+  ];
+  if (spamPatterns.some(pattern => pattern.test(combinedText))) {
+    return "Message flagged by spam filter. Please remove promotional or flagged keywords and try again.";
+  }
+
+  // 6. Minimum meaningful message length
+  if (message.replace(/\s+/g, "").length < 10) {
+    return "Please enter a brief, meaningful message before sending.";
+  }
+
+  return null;
+}
+
+window.handleContactSubmit = function(e) {
+  e.preventDefault();
+
+  const name = document.getElementById("contactName").value.trim();
+  const email = document.getElementById("contactEmail").value.trim();
+  const role = document.getElementById("contactRole").value.trim();
+  const subject = document.getElementById("contactSubject").value;
+  const message = document.getElementById("contactMessage").value.trim();
+  const honeypot = (document.getElementById("contactWebsite")?.value || "").trim();
+
+  const status = document.getElementById("contactFormStatus");
+  const spamReason = detectSpamSubmission({
+    name,
+    email,
+    role,
+    message,
+    honeypot
+  });
+
+  if (spamReason) {
+    status.textContent = spamReason;
+    status.className = "text-sm sm:text-base font-semibold text-red-600 dark:text-red-400";
+    status.classList.remove("hidden");
+    return;
+  }
+
+  status.textContent = "Verified! Opening your mail client to send to lalitkumar@hyderabad.bits-pilani.ac.in...";
+  status.className = "text-sm sm:text-base font-semibold text-emerald-600 dark:text-emerald-400";
+  status.classList.remove("hidden");
+
+  const displayRole = role || "Not specified";
+  const mailSubject = encodeURIComponent(`[Portfolio Inquiry - ${subject}] from ${name}`);
+  const mailBody = encodeURIComponent(
+    `Name: ${name}\nEmail: ${email}\nRole / Affiliation: ${displayRole}\nSubject: ${subject}\n\nMessage:\n${message}`
+  );
+  window.location.href = `mailto:lalitkumar@hyderabad.bits-pilani.ac.in?subject=${mailSubject}&body=${mailBody}`;
+};
+
+
+// ==========================================
+// 5. CONTACT SECTION SINGLE QR CODE (GOOGLE PROFILE SEARCH)
+// ==========================================
+
+(function initContactQRCode() {
+  // Opens Google Search showing LinkedIn, ORCID, and IEEE profiles when scanned
+  const googleProfileQuery =
+    '"Prof. Dr. Lalit Kumar" ("BITS Pilani" OR "DRDO") (LinkedIn OR ORCID OR IEEE)';
+  const qrTargetUrl = `https://www.google.com/search?q=${encodeURIComponent(googleProfileQuery)}`;
+
+  function renderFallbackImage(container) {
+    if (!container || container.children.length > 0) return;
+    const img = document.createElement("img");
+    img.src = `https://api.qrserver.com/v1/create-qr-code/?size=208x208&margin=4&data=${encodeURIComponent(qrTargetUrl)}`;
+    img.alt = "Scan QR Code to Search Prof. Dr. Lalit Kumar on Google";
+    img.className = "w-full h-full object-contain";
+    container.appendChild(img);
+  }
+
+  function drawQR() {
+    const qrContainer = document.getElementById("contactQrCode");
+    if (!qrContainer || qrContainer.children.length > 0) return;
+
+    if (typeof QRCode !== "undefined") {
+      new QRCode(qrContainer, {
+        text: qrTargetUrl,
+        width: 208,
+        height: 208,
+        colorDark: "#000000",
+        colorLight: "#ffffff",
+        correctLevel: QRCode.CorrectLevel.M
+      });
+    } else {
+      renderFallbackImage(qrContainer);
+    }
+  }
+
+  function loadAndRender() {
+    const qrContainer = document.getElementById("contactQrCode");
+    if (!qrContainer) return;
+
+    if (typeof QRCode !== "undefined") {
+      drawQR();
+      return;
+    }
+
+    const existingScript = document.querySelector('script[src*="qrcode"]');
+    if (existingScript) {
+      existingScript.addEventListener("load", drawQR);
+      existingScript.addEventListener("error", drawQR);
+      setTimeout(drawQR, 800);
+      return;
+    }
+
+    const script = document.createElement("script");
+    script.src = "https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js";
+    script.onload = drawQR;
+    script.onerror = drawQR;
+    document.head.appendChild(script);
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", loadAndRender);
+  } else {
+    loadAndRender();
+  }
+})();
+  </script>
+</body>
+</html>

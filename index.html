@@ -1151,7 +1151,7 @@ Led a team of young scientists & technologists to strengthen, optimize existing 
       <!-- ================= LEFT COLUMN (8 COLS) ================= -->
       <div class="lg:col-span-8 flex flex-col gap-3">
 
-        <!-- Category Pills Row (Properly Categorized from Uploaded Document) -->
+        <!-- Category Pills Row -->
         <div class="flex flex-wrap items-center gap-1.5">
           <span class="text-xs font-extrabold uppercase tracking-wider text-slate-500 dark:text-slate-400 mr-1">
             Category:
@@ -1211,7 +1211,7 @@ Led a team of young scientists & technologists to strengthen, optimize existing 
           </div>
         </div>
 
-        <!-- Dynamic Publications Stream (Updates immediately based on selected category + search + domain) -->
+        <!-- Dynamic Publications Stream (Left: Publication | Right: Year) -->
         <div id="publicationsContainer" class="space-y-2.5 max-h-[600px] overflow-y-auto pr-1.5">
           <!-- Populated dynamically via JS -->
         </div>
@@ -1228,7 +1228,7 @@ Led a team of young scientists & technologists to strengthen, optimize existing 
       <!-- ================= RIGHT COLUMN (4 COLS): LINKEDIN ICON & SCHOLARLY PROFILES ================= -->
       <div class="lg:col-span-4 flex flex-col gap-3 lg:sticky lg:top-24">
 
-        <!-- LinkedIn Profile Card (Highlighted at top as requested) -->
+        <!-- LinkedIn Profile Card -->
         <a href="https://linkedin.com/in/dr-lalitkumar" target="_blank" rel="noopener noreferrer"
           class="p-4 rounded-2xl bg-[#0A66C2] hover:bg-[#004182] text-white transition-all flex items-center justify-between group shadow-sm">
           <div class="flex items-center gap-3.5">
@@ -1334,42 +1334,41 @@ Led a team of young scientists & technologists to strengthen, optimize existing 
 </section>
 
 <script>
-  // Complete Categorized Dataset Extracted from LK_List of PublicationsDEC_2026.docx
   const ALL_PUBLICATIONS = [
     // ================= 1. PATENTS (4 Items) =================
     {
       type: "patent",
-      badge: "PATENT GRANTED • 2011",
+      badge: "PATENT GRANTED",
       badgeClass: "bg-amber-100 text-amber-800 dark:bg-amber-900/40 dark:text-amber-300",
       title: "An impregnant cathode composition and process for preparing the same",
-      meta: "Date of Grant: 21/10/2011 (Co-author)",
+      meta: "Granted Patent (Co-author)",
       year: "2011",
       domains: ["patent", "twt", "ppm"]
     },
     {
       type: "patent",
-      badge: "PATENT FILED • 2011",
+      
       badgeClass: "bg-amber-100 text-amber-800 dark:bg-amber-900/40 dark:text-amber-300",
       title: "An invention of octave-bandwidth folded-waveguide slow-wave structure",
-      meta: "Patent Application (2011)",
+      
       year: "2011",
       domains: ["patent", "slow-wave", "millimeter"]
     },
     {
       type: "patent",
-      badge: "PATENT FILED • 2011",
+      
       badgeClass: "bg-amber-100 text-amber-800 dark:bg-amber-900/40 dark:text-amber-300",
       title: "An invention of high efficiency folded-waveguide slow-wave structure",
-      meta: "Patent Application (2011)",
+     
       year: "2011",
       domains: ["patent", "slow-wave", "millimeter"]
     },
     {
       type: "patent",
-      badge: "PATENT FILED • 2014",
+      badge: "PATENT FILED",
       badgeClass: "bg-amber-100 text-amber-800 dark:bg-amber-900/40 dark:text-amber-300",
       title: "An invention of slow-wave structures of a travelling-wave tube",
-      meta: "Patent Application (2014)",
+      
       year: "2014",
       domains: ["patent", "slow-wave", "twt"]
     },
@@ -1377,271 +1376,271 @@ Led a team of young scientists & technologists to strengthen, optimize existing 
     // ================= 2. INTERNATIONAL JOURNALS (30 Items) =================
     {
       type: "intl-journal",
-      badge: "IEEE TRANS. ELECTRON DEVICES • AUG 2024",
+      badge: "IEEE TRANS. ELECTRON DEVICES",
       badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
       title: "A TM01 to TE11 Mode Converter Based on Step Waveguide Discontinuities for High Power Microwave Sources",
-      meta: "N. Parmar, A. Jadhav, R. Kumari, D. R. Sanjay, H. V. Dixit and L. Kumar • 
+      meta: "N. Parmar, A. Jadhav, R. Kumari, D. R. Sanjay, H. V. Dixit and L. Kumar",
       year: "2024",
       domains: ["hpm", "simulation"]
     },
     {
       type: "intl-journal",
-      badge: "IEEE TRANS. ELECTRON DEVICES • JUN 2018",
+      badge: "IEEE TRANS. ELECTRON DEVICES",
       badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
       title: "Guest Editorial Special Issue on Vacuum Electronics",
-      meta: "D. K. Abe, D. R. Whaley, J. Feng, J. Jelonnek and L. Kumar • 
+      meta: "D. K. Abe, D. R. Whaley, J. Feng, J. Jelonnek and L. Kumar",
       year: "2018",
       domains: ["twt", "hpm"]
     },
     {
       type: "intl-journal",
-      badge: "IEEE TRANS. ELECTRON DEVICES • MAY 2013",
+      badge: "IEEE TRANS. ELECTRON DEVICES",
       badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
       title: "Analysis of Long-Periodic Permanent Magnet Structures for Electron Beam Focusing",
-      meta: "Mrityunjay Santra, Lalit Kumar and Jyothi Balakrishnan • 
+      meta: "Mrityunjay Santra, Lalit Kumar and Jyothi Balakrishnan",
       year: "2013",
       domains: ["ppm", "twt"]
     },
     {
       type: "intl-journal",
-      badge: "IEEE TRANS. ELECTRON DEVICES • MAY 2013",
+      badge: "IEEE TRANS. ELECTRON DEVICES",
       badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
       title: "Design and RF Characterization of Meander-Line and Folded-Waveguide Slow-Wave Structure for Millimeter-Wave Traveling-Wave Tubes",
-      meta: "M. Sumathy, A. Deepu, S. K. Datta, Latha Christie and Lalit Kumar •
+      meta: "M. Sumathy, A. Deepu, S. K. Datta, Latha Christie and Lalit Kumar",
       year: "2013",
       domains: ["slow-wave", "millimeter", "twt"]
     },
     {
       type: "intl-journal",
-      badge: "IEEE TRANS. ELECTRON DEVICES • NOV 2011",
+      badge: "IEEE TRANS. ELECTRON DEVICES",
       badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
       title: "An Analytical Approach for Obtaining User Defined Axial Magnetic Field Profile of a PPM Focusing Structure",
-      meta: "Mrityunjay Santra, Lalit Kumar and Jyothi Balakrishnan •
+      meta: "Mrityunjay Santra, Lalit Kumar and Jyothi Balakrishnan",
       year: "2011",
       domains: ["ppm", "simulation"]
     },
     {
       type: "intl-journal",
-      badge: "IEEE TRANS. ELECTRON DEVICES • MAR 2011",
+      badge: "IEEE TRANS. ELECTRON DEVICES",
       badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
       title: "Pierce Type One-Dimensional Eulerian Hydrodynamical Analysis of a Plasma-Filled Helix Travelling Wave Tube",
-      meta: "S. K. Datta, Lalit Kumar and B. N. Basu •
+      meta: "S. K. Datta, Lalit Kumar and B. N. Basu",
       year: "2011",
       domains: ["twt", "slow-wave", "hpm"]
     },
     {
       type: "intl-journal",
-      badge: "IEEE TRANS. ELECTRON DEVICES • JUN 2010",
+      badge: "IEEE TRANS. ELECTRON DEVICES",
       badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
       title: "Simple Formulas for Stopband Attenuation Characteristics of Asymmetric Helical Slow-Wave Structures of Traveling-Wave Tubes",
-      meta: "S. K. Datta, V. Bhanu Naidu, P. Raja Ramana Rao, Lalit Kumar and B. N. Basu • 
+      meta: "S. K. Datta, V. Bhanu Naidu, P. Raja Ramana Rao, Lalit Kumar and B. N. Basu",
       year: "2010",
       domains: ["slow-wave", "twt"]
     },
     {
       type: "intl-journal",
-      badge: "INT. J. ELECTRONICS & COMM. • MAR 2010",
+      badge: "INT. J. ELECTRONICS & COMM.",
       badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
       title: "Estimation of Circuit Loss in a Broadband Segment-Loaded Helical Slow-Wave Structure of a Traveling-Wave Tube",
-      meta: "P. R. R. Rao, V. A. Deshmukh, S. K. Datta and Lalit Kumar •
+      meta: "P. R. R. Rao, V. A. Deshmukh, S. K. Datta and Lalit Kumar",
       year: "2010",
       domains: ["slow-wave", "twt"]
     },
     {
       type: "intl-journal",
-      badge: "IEEE TRANS. ELECTRON DEVICES • MAY 2009",
+      badge: "IEEE TRANS. ELECTRON DEVICES",
       badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
       title: "Three Dimensional Electromagnetic Analysis of Attenuator-Coated Helix-Support Rods of a Traveling-Wave Tube",
-      meta: "V. Bhanu Naidu, S. K. Datta, P. R. Ramana Rao, A. K. Agrawal, S. U. M. Reddy, Lalit Kumar and B. N. Basu •
+      meta: "V. Bhanu Naidu, S. K. Datta, P. R. Ramana Rao, A. K. Agrawal, S. U. M. Reddy, Lalit Kumar and B. N. Basu",
       year: "2009",
       domains: ["slow-wave", "twt", "simulation"]
     },
     {
       type: "intl-journal",
-      badge: "IEEE TRANS. ELECTRON DEVICES • MAY 2009",
+      badge: "IEEE TRANS. ELECTRON DEVICES",
       badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
       title: "An Improved Analysis of PPM Focusing Structures Including the Effect of Magnetic Saturation in the Iron Pole Pieces",
-      meta: "Mrityunjay Santra, Lalit Kumar and Jyothi Balakrishnan •
+      meta: "Mrityunjay Santra, Lalit Kumar and Jyothi Balakrishnan",
       year: "2009",
       domains: ["ppm", "simulation"]
     },
     {
       type: "intl-journal",
-      badge: "IEEE TRANS. ELECTRON DEVICES • JUN 2009",
+      badge: "IEEE TRANS. ELECTRON DEVICES",
       badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
       title: "A Simple Equivalent Circuit Analysis of the Dielectric Loss in a Helical Slow-Wave Structure of a Traveling-Wave Tube",
-      meta: "S. K. Datta, Lalit Kumar and B. N. Basu •
+      meta: "S. K. Datta, Lalit Kumar and B. N. Basu",
       year: "2009",
       domains: ["slow-wave", "twt"]
     },
     {
       type: "intl-journal",
-      badge: "IEEE TRANS. ELECTRON DEVICES • JUN 2009",
+      badge: "IEEE TRANS. ELECTRON DEVICES",
       badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
       title: "A Simple Closed-Form Formula for Plasma Frequency Reduction Factor for a Solid Cylindrical Electron Beam",
-      meta: "S. K. Datta and Lalit Kumar • 
+      meta: "S. K. Datta and Lalit Kumar",
       year: "2009",
       domains: ["twt", "ppm"]
     },
     {
       type: "intl-journal",
-      badge: "IEEE TRANS. PLASMA SCIENCE • FEB 2009",
+      badge: "IEEE TRANS. PLASMA SCIENCE",
       badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
       title: "Analytical Exploration of Ultrawideband Helix Slow-Wave Structures Using Multidispersion Phase Velocity Taper",
-      meta: "S. K. Datta, V. Bhanu Naidu, S. U. M. Reddy, Lalit Kumar and B. N. Basu • 
+      meta: "S. K. Datta, V. Bhanu Naidu, S. U. M. Reddy, Lalit Kumar and B. N. Basu",
       year: "2009",
       domains: ["slow-wave", "twt"]
     },
     {
       type: "intl-journal",
-      badge: "IEEE TRANS. PLASMA SCIENCE • FEB 2009",
+      badge: "IEEE TRANS. PLASMA SCIENCE",
       badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
       title: "Analysis of a Multibeam Vircator Configuration for Efficiency Enhancement",
-      meta: "M. Sumathy, S. K. Chhotray, D. Senthil Kumar, K. S. Bhat and Lalit Kumar •
+      meta: "M. Sumathy, S. K. Chhotray, D. Senthil Kumar, K. S. Bhat and Lalit Kumar",
       year: "2009",
       domains: ["hpm", "simulation"]
     },
     {
       type: "intl-journal",
-      badge: "PROGRESS IN EM RESEARCH • FEB 2009",
+      badge: "PROGRESS IN EM RESEARCH",
       badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
       title: "Design of TM0n-Mode Couplers for Diagnostics of a Vircator",
-      meta: "M. Sumathy, S. K. Chhotray, D. Senthil Kumar, K. S. Bhat and Lalit Kumar •
+      meta: "M. Sumathy, S. K. Chhotray, D. Senthil Kumar, K. S. Bhat and Lalit Kumar",
       year: "2009",
       domains: ["hpm", "simulation"]
     },
     {
       type: "intl-journal",
-      badge: "IEEE TRANS. ELECTRON DEVICES • DEC 2009",
+      badge: "IEEE TRANS. ELECTRON DEVICES",
       badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
       title: "Equivalent Circuit Analysis of a Ring-Bar Slow-Wave Structure for High-Power Traveling-Wave Tubes",
-      meta: "S. K. Datta, V. B. Naidu, P. R. R. Rao, Lalit Kumar and B. N. Basu •
+      meta: "S. K. Datta, V. B. Naidu, P. R. R. Rao, Lalit Kumar and B. N. Basu",
       year: "2009",
       domains: ["slow-wave", "twt", "hpm"]
     },
     {
       type: "intl-journal",
-      badge: "INT. J. INFRARED & MM WAVES • APR 2009",
+      badge: "INT. J. INFRARED & MM WAVES",
       badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
       title: "A Simple And Accurate Analysis of Conductivity Loss in Millimeter-Wave Helical Slow-Wave Structures",
-      meta: "S. K. Datta, Lalit Kumar and B. N. Basu • 
+      meta: "S. K. Datta, Lalit Kumar and B. N. Basu",
       year: "2009",
       domains: ["slow-wave", "millimeter", "twt"]
     },
     {
       type: "intl-journal",
-      badge: "INT. J. INFRARED & MM WAVES • NOV 2008",
+      badge: "INT. J. INFRARED & MM WAVES",
       badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
       title: "Analysis of Pi-Mode Stop Band in an Asymmetric Millimeter-Wave Helical Slow-Wave Structure",
-      meta: "S. K. Datta, Lalit Kumar and B. N. Basu •
+      meta: "S. K. Datta, Lalit Kumar and B. N. Basu",
       year: "2008",
       domains: ["slow-wave", "millimeter", "twt"]
     },
     {
       type: "intl-journal",
-      badge: "INT. J. INFRARED & MM WAVES • JUN 2008",
+      badge: "INT. J. INFRARED & MM WAVES",
       badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
       title: "A Simple Closed-Form Formula for Backward-Wave Start-Oscillation Condition in Millimeter-Wave Helix TWTs",
-      meta: "S. K. Datta, Lalit Kumar and B. N. Basu • 
+      meta: "S. K. Datta, Lalit Kumar and B. N. Basu",
       year: "2008",
       domains: ["twt", "millimeter", "slow-wave"]
     },
     {
       type: "intl-journal",
-      badge: "INT. J. INFRARED & MM WAVES • SEP 2007",
+      badge: "INT. J. INFRARED & MM WAVES",
       badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
       title: "Analysis of a Chiral Dielectric Supported Broadband Helix Slow-Wave Structure for Millimeter-Wave TWTs",
-      meta: "S. K. Datta, E. V. Jayashree, S. D. Veena and Lalit Kumar •
+      meta: "S. K. Datta, E. V. Jayashree, S. D. Veena and Lalit Kumar",
       year: "2007",
       domains: ["slow-wave", "millimeter", "twt"]
     },
     {
       type: "intl-journal",
-      badge: "IEEE TRANS. MICROWAVE THEORY TECH. • JUN 2007",
+      badge: "IEEE TRANS. MICROWAVE THEORY TECH.",
       badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
       title: "Inverted Slot-Mode Slow Wave Structures for Traveling-Wave Tubes",
-      meta: "V. Latha Christie, Lalit Kumar and N. Balakrishnan •
+      meta: "V. Latha Christie, Lalit Kumar and N. Balakrishnan",
       year: "2007",
       domains: ["slow-wave", "twt"]
     },
     {
       type: "intl-journal",
-      badge: "PROGRESS IN EM RESEARCH • 2007",
+      badge: "PROGRESS IN EM RESEARCH",
       badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
       title: "Analysis of Propagation Characteristics of Circular Corrugated Waveguides Using Coupled Integral Equation Technique",
-      meta: "V. L. Christie, Lalit Kumar and N. Balakrishnan • 
+      meta: "V. L. Christie, Lalit Kumar and N. Balakrishnan",
       year: "2007",
       domains: ["simulation", "hpm"]
     },
     {
       type: "intl-journal",
-      badge: "MICROWAVE & OPTICAL TECH. LETTERS • NOV 2002",
+      badge: "MICROWAVE & OPTICAL TECH. LETTERS",
       badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
       title: "Improved Equivalent Circuit Model of Practical Coupled Cavity Slow-Wave Structures for TWTs",
-      meta: "V. Latha Christie, Lalit Kumar and N. Balakrishnan •
+      meta: "V. Latha Christie, Lalit Kumar and N. Balakrishnan",
       year: "2002",
       domains: ["slow-wave", "twt"]
     },
     {
       type: "intl-journal",
-      badge: "ITG FACHBERICHT 150 (GERMANY) • APR 1998",
+      badge: "ITG FACHBERICHT (GERMANY)",
       badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
       title: "PIERCE: A Program for Improved Ray Tracing In Collectors & Electron Guns",
-      meta: "Lalit Kumar • Displays and Vacuum Electronics, VDE Verlag, Germany, pp. 503–507",
+      meta: "Lalit Kumar • Displays and Vacuum Electronics, VDE Verlag, Germany",
       year: "1998",
       domains: ["collector", "simulation", "ppm"]
     },
     {
       type: "intl-journal",
-      badge: "IEEE TRANS. ELECTRON DEVICES • SEP 1995",
+      badge: "IEEE TRANS. ELECTRON DEVICES",
       badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
       title: "Three-Dimensional Simulation of Multistage Depressed Collectors on Micro-Computers",
-      meta: "Lalit Kumar, P. Spadtke, R. G. Carter and D. Perring .
+      meta: "Lalit Kumar, P. Spadtke, R. G. Carter and D. Perring",
       year: "1995",
       domains: ["collector", "simulation"]
     },
     {
       type: "intl-journal",
-      badge: "IEE PROCEEDINGS-H • AUG 1992",
+      badge: "IEE PROCEEDINGS-H",
       badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
       title: "Simplified Tape Model of Arbitrarily Loaded Helical Slow-Wave Structures of a Traveling-Wave Tube",
-      meta: "A. K. Sinha, R. Verma, R. K. Gupta, Lalit Kumar, S. N. Joshi, P. K. Jain and B. N. Basu •
+      meta: "A. K. Sinha, R. Verma, R. K. Gupta, Lalit Kumar, S. N. Joshi, P. K. Jain and B. N. Basu",
       year: "1992",
       domains: ["slow-wave", "twt"]
     },
     {
       type: "intl-journal",
-      badge: "NUCLEAR INSTRUMENTS & METHODS (NORTH HOLLAND) • DEC 1990",
+      badge: "NUCLEAR INSTRUMENTS & METHODS (NORTH HOLLAND)",
       badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
       title: "Computer Simulation of Electron Flow in Linear-Beam Microwave Tubes",
-      meta: "Lalit Kumar •
+      meta: "Lalit Kumar",
       year: "1990",
       domains: ["simulation", "ppm", "twt"]
     },
     {
       type: "intl-journal",
-      badge: "IEEE TRANS. ELECTRON DEVICES • SEP 1989",
+      badge: "IEEE TRANS. ELECTRON DEVICES",
       badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
       title: "Modelling of Vane-Loaded Helical Slow-Wave Structures for Broadband Traveling-Wave Tubes",
-      meta: "Lalit Kumar, R. S. Raju, S. N. Joshi and B. N. Basu •
+      meta: "Lalit Kumar, R. S. Raju, S. N. Joshi and B. N. Basu",
       year: "1989",
       domains: ["slow-wave", "twt"]
     },
     {
       type: "intl-journal",
-      badge: "OPTIK (GERMANY) • JUN 1985",
+      badge: "OPTIK (GERMANY)",
       badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
       title: "On The Numerical Design of Electron Guns",
-      meta: "Lalit Kumar and E. Kasper •
+      meta: "Lalit Kumar and E. Kasper",
       year: "1985",
       domains: ["ppm", "simulation"]
     },
     {
       type: "intl-journal",
-      badge: "ELECTRONICS LETTERS • FEB 1978",
+      badge: "ELECTRONICS LETTERS",
       badgeClass: "bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300",
       title: "Radiation From a Radial Waveguide in a Magnetoplasma",
-      meta: "Lalit Kumar and J. S. Verma • 
+      meta: "Lalit Kumar and J. S. Verma",
       year: "1978",
       domains: ["hpm", "simulation"]
     },
@@ -1649,264 +1648,264 @@ Led a team of young scientists & technologists to strengthen, optimize existing 
     // ================= 3. INDIAN JOURNALS (16 Items) =================
     {
       type: "indian-journal",
-      badge: "NANOTECH INSIGHTS (DRDO) • JUL–OCT 2014",
+      badge: "NANOTECH INSIGHTS (DRDO)",
       badgeClass: "bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300",
       title: "Nano electron emitters for vacuum electron devices",
-      meta: "K. Santhosh Kumar, Meduri Ravi, K. S. Bhatt, Lalit Kumar, J. S. Rawat, P. K. Chaudary, P. K. Jain and Balaji Padya •
+      meta: "K. Santhosh Kumar, Meduri Ravi, K. S. Bhatt, Lalit Kumar, J. S. Rawat, P. K. Chaudary, P. K. Jain and Balaji Padya",
       year: "2014",
       domains: ["ppm", "twt"]
     },
     {
       type: "indian-journal",
-      badge: "DEFENCE SCIENCE JOURNAL • SEP 2009",
+      badge: "DEFENCE SCIENCE JOURNAL",
       badgeClass: "bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300",
       title: "Analysis of dielectric loss in a helix slow-wave structure",
-      meta: "S. K. Datta, Lalit Kumar and B. N. Basu •
+      meta: "S. K. Datta, Lalit Kumar and B. N. Basu",
       year: "2009",
       domains: ["slow-wave", "twt"]
     },
     {
       type: "indian-journal",
-      badge: "DEFENCE SCIENCE JOURNAL • JAN 2009",
+      badge: "DEFENCE SCIENCE JOURNAL",
       badgeClass: "bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300",
       title: "Backward-wave oscillation criterion in a step-tapered helix traveling-wave tube",
-      meta: "S. K. Datta, S. Sinha, P. Raja Ramana Rao, S. U. M. Reddy and Lalit Kumar •
+      meta: "S. K. Datta, S. Sinha, P. Raja Ramana Rao, S. U. M. Reddy and Lalit Kumar",
       year: "2009",
       domains: ["twt", "slow-wave"]
     },
     {
       type: "indian-journal",
-      badge: "DEFENCE SCIENCE JOURNAL • NOV 2008",
+      badge: "DEFENCE SCIENCE JOURNAL",
       badgeClass: "bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300",
       title: "Plasma frequency reduction factor",
-      meta: "S. K. Datta and Lalit Kumar •
+      meta: "S. K. Datta and Lalit Kumar",
       year: "2008",
       domains: ["twt", "ppm"]
     },
     {
       type: "indian-journal",
-      badge: "IETE TECHNICAL REVIEW • APR 2003",
+      badge: "IETE TECHNICAL REVIEW",
       badgeClass: "bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300",
       title: "Review of progress in indigenous design development and production of microwave vacuum electronics devices",
-      meta: "Lalit Kumar and K. U. Limaye •
+      meta: "Lalit Kumar and K. U. Limaye",
       year: "2003",
       domains: ["twt", "mpm", "hpm"]
     },
     {
       type: "indian-journal",
-      badge: "IETE TECHNICAL REVIEW • SEP–DEC 1999",
+      badge: "IETE TECHNICAL REVIEW",
       badgeClass: "bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300",
       title: "Design and development of coaxial convergent electron gun for gain and phase matched miniature helix TWT",
-      meta: "R. K. Sharma, S. M. Sharma, A. K. Sinha, R. K. Gupta, S. N. Joshi and Lalit Kumar • 
+      meta: "R. K. Sharma, S. M. Sharma, A. K. Sinha, R. K. Gupta, S. N. Joshi and Lalit Kumar",
       year: "1999",
       domains: ["ppm", "twt", "mpm"]
     },
     {
       type: "indian-journal",
-      badge: "IVS BULLETIN • JUN 1999",
+      badge: "IVS BULLETIN",
       badgeClass: "bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300",
       title: "Determination of dispersion characteristics of coupled-cavity slow wave structures using a synthetic technique",
-      meta: "S. K. Datta, Saif Ulla Taraq, B. Geetha, V. Latha Christie and Lalit Kumar •
+      meta: "S. K. Datta, Saif Ulla Taraq, B. Geetha, V. Latha Christie and Lalit Kumar",
       year: "1999",
       domains: ["slow-wave", "twt"]
     },
     {
       type: "indian-journal",
-      badge: "IETE JOURNAL • JAN–FEB 1994",
+      badge: "IETE JOURNAL",
       badgeClass: "bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300",
       title: "Design and development of an S-band 30W (pulsed) traveling-wave tube",
-      meta: "Lalit Kumar, S. M. Sharma, R. S. Raju, V. Srivastava, R. K. Gupta et al.
+      meta: "Lalit Kumar, S. M. Sharma, R. S. Raju, V. Srivastava, R. K. Gupta et al.",
       year: "1994",
       domains: ["twt"]
     },
     {
       type: "indian-journal",
-      badge: "IETE TECHNICAL REVIEW • JUL–AUG 1993",
+      badge: "IETE TECHNICAL REVIEW",
       badgeClass: "bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300",
       title: "Development of a 30W (peak) S-band helix travelling-wave tube",
-      meta: "Lalit Kumar, S. M. Sharma, R. S. Raju, V. Srivastava, R. K. Gupta et al. •
+      meta: "Lalit Kumar, S. M. Sharma, R. S. Raju, V. Srivastava, R. K. Gupta et al.",
       year: "1993",
       domains: ["twt"]
     },
     {
       type: "indian-journal",
-      badge: "IETE TECHNICAL REVIEW (JC BOSE AWARD) • JAN 1992",
+      badge: "IETE TECHNICAL REVIEW (JC BOSE AWARD)",
       badgeClass: "bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300",
       title: "Computer-aided design of a helix traveling-wave tube (Won IETE JC Bose Best Paper Award 1993)",
-      meta: "R. S. Raju, R. Verma, V. Srivastava, L. Kumar and S. N. Joshi •
+      meta: "R. S. Raju, R. Verma, V. Srivastava, L. Kumar and S. N. Joshi",
       year: "1992",
       domains: ["twt", "simulation"]
     },
     {
       type: "indian-journal",
-      badge: "IETE TECHNICAL REVIEW • JAN 1992",
+      badge: "IETE TECHNICAL REVIEW",
       badgeClass: "bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300",
       title: "A new approach to analysis for loaded tape helix",
-      meta: "A. K. Sinha, R. Verma, S. Kapoor, R. K. Gupta, L. Kumar, S. N. Joshi and B. N. Basu •
+      meta: "A. K. Sinha, R. Verma, S. Kapoor, R. K. Gupta, L. Kumar, S. N. Joshi and B. N. Basu",
       year: "1992",
       domains: ["slow-wave", "twt"]
     },
     {
       type: "indian-journal",
-      badge: "IETE TECHNICAL REVIEW • NOV–DEC 1989",
+      badge: "IETE TECHNICAL REVIEW",
       badgeClass: "bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300",
       title: "Study of a potentially broadband vane-loaded helix slow-wave structure",
-      meta: "S. Kapoor, Lalit Kumar and S. N. Joshi •
+      meta: "S. Kapoor, Lalit Kumar and S. N. Joshi",
       year: "1989",
       domains: ["slow-wave", "twt"]
     },
     {
       type: "indian-journal",
-      badge: "IETE TECHNICAL REVIEW • NOV–DEC 1989",
+      badge: "IETE TECHNICAL REVIEW",
       badgeClass: "bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300",
       title: "A review of experimental techniques for the analysis of gyrotron output modes",
-      meta: "Lalit Kumar •
+      meta: "Lalit Kumar",
       year: "1989",
       domains: ["hpm", "millimeter"]
     },
     {
       type: "indian-journal",
-      badge: "TATA MCGRAW HILL • AUG 1988",
+      badge: "TATA MCGRAW HILL",
       badgeClass: "bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300",
       title: "Mathematical Modelling of electron beam related aspects of linear beam microwave tubes",
-      meta: "H. N. Bandopadhyay, Lalit Kumar, V. Srivastava and S. N. Joshi • Mathematical Modelling in Science & Technology
+      meta: "H. N. Bandopadhyay, Lalit Kumar, V. Srivastava and S. N. Joshi • Mathematical Modelling in Science & Technology",
       year: "1988",
       domains: ["simulation", "ppm", "twt"]
     },
     {
       type: "indian-journal",
-      badge: "INDIAN J. PURE & APPLIED PHYSICS • MAY 1979",
+      badge: "INDIAN J. PURE & APPLIED PHYSICS",
       badgeClass: "bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300",
       title: "Measurement of plasma density in an argon discharge by Langmuir probe and microwave interferometer",
-      meta: "H. Kumar, Lalit Kumar and J. S. Verma •
+      meta: "H. Kumar, Lalit Kumar and J. S. Verma",
       year: "1979",
       domains: ["hpm"]
     },
     {
       type: "indian-journal",
-      badge: "INDIAN J. RADIO & SPACE PHYSICS • FEB 1978",
+      badge: "INDIAN J. RADIO & SPACE PHYSICS",
       badgeClass: "bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300",
       title: "Radiation from a plasma column contained in a glass tube & excited by a waveguide",
-      meta: "Lalit Kumar and J. S. Verma •
+      meta: "Lalit Kumar and J. S. Verma",
       year: "1978",
       domains: ["hpm"]
     },
 
-    // ================= 4. INTERNATIONAL CONFERENCES (Selected Key & Full Records) =================
+    // ================= 4. INTERNATIONAL CONFERENCES (14 Items) =================
     {
       type: "intl-conf",
-      badge: "IEEE IVEC 2015",
+      badge: "IEEE IVEC",
       badgeClass: "bg-cyan-100 text-cyan-800 dark:bg-cyan-900/40 dark:text-cyan-300",
       title: "Design and realization aspects of 0.22 THz TWT",
-      meta: "Anurag Srivastava, Santhosh Kumar K, Santosh Kumar, K. S. Bhat, Lalit Kumar • IEEE IVEC 2015",
+      meta: "Anurag Srivastava, Santhosh Kumar K, Santosh Kumar, K. S. Bhat, Lalit Kumar • IEEE IVEC",
       year: "2015",
       domains: ["millimeter", "twt"]
     },
     {
       type: "intl-conf",
-      badge: "IEEE IVEC 2015",
+      badge: "IEEE IVEC",
       badgeClass: "bg-cyan-100 text-cyan-800 dark:bg-cyan-900/40 dark:text-cyan-300",
       title: "Studies on RF breakdown phenomena in helix TWT",
-      meta: "Talur Chanakya, P. Raja Ramana Rao, S. K. Datta, S. Kamath, Lalit Kumar • IEEE IVEC 2015",
+      meta: "Talur Chanakya, P. Raja Ramana Rao, S. K. Datta, S. Kamath, Lalit Kumar • IEEE IVEC",
       year: "2015",
       domains: ["twt", "slow-wave"]
     },
     {
       type: "intl-conf",
-      badge: "IEEE IVEC 2015",
+      badge: "IEEE IVEC",
       badgeClass: "bg-cyan-100 text-cyan-800 dark:bg-cyan-900/40 dark:text-cyan-300",
       title: "Multigap Cavity design and particle simulation of W-Band EIK",
-      meta: "V. Bhanu Naidu, S. K. Datta, Lalit Kumar • IEEE IVEC 2015",
+      meta: "V. Bhanu Naidu, S. K. Datta, Lalit Kumar • IEEE IVEC",
       year: "2015",
       domains: ["millimeter", "simulation"]
     },
     {
       type: "intl-conf",
-      badge: "IEEE IVEC 2015",
+      badge: "IEEE IVEC",
       badgeClass: "bg-cyan-100 text-cyan-800 dark:bg-cyan-900/40 dark:text-cyan-300",
       title: "Analysis of sheet beam folded waveguide slow wave structure for THz TWT",
-      meta: "Sudhamani HS, SUM Reddy, Lalit Kumar • IEEE IVEC 2015",
+      meta: "Sudhamani HS, SUM Reddy, Lalit Kumar • IEEE IVEC",
       year: "2015",
       domains: ["millimeter", "slow-wave", "twt"]
     },
     {
       type: "intl-conf",
-      badge: "IEEE IVEC 2014 • MONTEREY USA",
+      badge: "IEEE IVEC • MONTEREY USA",
       badgeClass: "bg-cyan-100 text-cyan-800 dark:bg-cyan-900/40 dark:text-cyan-300",
       title: "Analysis of a Planar Inter-Digital Slow Wave Structure",
-      meta: "M. Sumathy, Latha Christie, S. K. Datta and Lalit Kumar • IEEE IVEC-2014, Monterey, USA, pp. 203–204",
+      meta: "M. Sumathy, Latha Christie, S. K. Datta and Lalit Kumar • IEEE IVEC, Monterey, USA",
       year: "2014",
       domains: ["slow-wave", "millimeter"]
     },
     {
       type: "intl-conf",
-      badge: "IEEE IVEC 2013 • PARIS FRANCE",
+      badge: "IEEE IVEC • PARIS FRANCE",
       badgeClass: "bg-cyan-100 text-cyan-800 dark:bg-cyan-900/40 dark:text-cyan-300",
       title: "Folded Meander-Line Slow-Wave Structure for Millimeter-Wave Traveling-Wave Tubes",
-      meta: "M. Sumathy, S. K. Datta and Lalit Kumar • IEEE IVEC-2013, Paris, France",
+      meta: "M. Sumathy, S. K. Datta and Lalit Kumar • IEEE IVEC, Paris, France",
       year: "2013",
       domains: ["slow-wave", "millimeter", "twt"]
     },
     {
       type: "intl-conf",
-      badge: "IEEE IVEC 2012 • MONTEREY USA",
+      badge: "IEEE IVEC • MONTEREY USA",
       badgeClass: "bg-cyan-100 text-cyan-800 dark:bg-cyan-900/40 dark:text-cyan-300",
       title: "Optimization of Couplers of TWT Using TDR Method",
-      meta: "P. R. R. Rao, S. K. Datta and Lalit Kumar • IEEE IVEC-2012, Monterey, USA",
+      meta: "P. R. R. Rao, S. K. Datta and Lalit Kumar • IEEE IVEC, Monterey, USA",
       year: "2012",
       domains: ["twt", "simulation"]
     },
     {
       type: "intl-conf",
-      badge: "IEEE IVEC 2011 • BANGALORE",
+      badge: "IEEE IVEC • BANGALORE",
       badgeClass: "bg-cyan-100 text-cyan-800 dark:bg-cyan-900/40 dark:text-cyan-300",
       title: "Design of a K-Ka Band Helix TWT",
-      meta: "Sushil Raina, A. K. Agrawal, M. Vijay Kumar, Ashok Bansiwal, M. K. Geetha, George Abraham, Kiran Kumar and Lalit Kumar • IEEE IVEC-2011",
+      meta: "Sushil Raina, A. K. Agrawal, M. Vijay Kumar, Ashok Bansiwal, M. K. Geetha, George Abraham, Kiran Kumar and Lalit Kumar • IEEE IVEC",
       year: "2011",
       domains: ["twt", "millimeter"]
     },
     {
       type: "intl-conf",
-      badge: "IEEE IVEC 2011 • BANGALORE",
+      badge: "IEEE IVEC • BANGALORE",
       badgeClass: "bg-cyan-100 text-cyan-800 dark:bg-cyan-900/40 dark:text-cyan-300",
       title: "Embedded Cooling Scheme to Increase the Electronics Packing Density for MPM",
-      meta: "P. Srikrishna, P. V. Siva Rao, S. Subramanian and Lalit Kumar • IEEE IVEC-2011",
+      meta: "P. Srikrishna, P. V. Siva Rao, S. Subramanian and Lalit Kumar • IEEE IVEC",
       year: "2011",
       domains: ["mpm"]
     },
     {
       type: "intl-conf",
-      badge: "IEEE IVEC 2011 • BANGALORE",
+      badge: "IEEE IVEC • BANGALORE",
       badgeClass: "bg-cyan-100 text-cyan-800 dark:bg-cyan-900/40 dark:text-cyan-300",
       title: "Simulation of Collectors for TWT Including the Effects of SEE Using PIERCE",
-      meta: "P. Raja Ramana Rao, S. K. Datta, Lalit Kumar and V. A. Deshmukh • IEEE IVEC-2011",
+      meta: "P. Raja Ramana Rao, S. K. Datta, Lalit Kumar and V. A. Deshmukh • IEEE IVEC",
       year: "2011",
       domains: ["collector", "simulation"]
     },
     {
       type: "intl-conf",
-      badge: "IEEE IVEC 2010 • MONTEREY USA",
+      badge: "IEEE IVEC • MONTEREY USA",
       badgeClass: "bg-cyan-100 text-cyan-800 dark:bg-cyan-900/40 dark:text-cyan-300",
       title: "2D And 3D Analysis of a 2-Stage Depressed Collector Including the Effects of Secondary Electrons",
-      meta: "P. Raja Ramana Rao, S. K. Datta, V. A. Deshmukh and Lalit Kumar • IEEE IVEC-2010, Monterey, California",
+      meta: "P. Raja Ramana Rao, S. K. Datta, V. A. Deshmukh and Lalit Kumar • IEEE IVEC, Monterey, California",
       year: "2010",
       domains: ["collector", "simulation"]
     },
     {
       type: "intl-conf",
-      badge: "IEEE IVEC 2009 • ROME ITALY",
+      badge: "IEEE IVEC • ROME ITALY",
       badgeClass: "bg-cyan-100 text-cyan-800 dark:bg-cyan-900/40 dark:text-cyan-300",
       title: "Three-Dimensional Particle-In-Cell Analysis of Beam-Wave Interaction in a Multi-Section Severed Helix TWT",
-      meta: "V. B. Naidu, S. K. Datta, S. U. M. Reddy and Lalit Kumar • IEEE IVEC-2009, Rome, Italy",
+      meta: "V. B. Naidu, S. K. Datta, S. U. M. Reddy and Lalit Kumar • IEEE IVEC, Rome, Italy",
       year: "2009",
       domains: ["twt", "simulation"]
     },
     {
       type: "intl-conf",
-      badge: "IEEE IVEC 2004 • MONTEREY USA",
+      badge: "IEEE IVEC • MONTEREY USA",
       badgeClass: "bg-cyan-100 text-cyan-800 dark:bg-cyan-900/40 dark:text-cyan-300",
       title: "Design and Development of 6.5 kW X-Band Inverted Slot-Mode Coupled Cavity TWT",
-      meta: "S. Kamath, S. Karmakar, R. Hemamalini, R. Seshadri, M. Santra, M. Ramaswamy, V. L. Christie et al. • IEEE IVEC-2004",
+      meta: "S. Kamath, S. Karmakar, R. Hemamalini, R. Seshadri, M. Santra, M. Ramaswamy, V. L. Christie et al. • IEEE IVEC",
       year: "2004",
       domains: ["twt", "slow-wave"]
     },
@@ -1915,152 +1914,152 @@ Led a team of young scientists & technologists to strengthen, optimize existing 
       badge: "ESA SPACE TWTAS • NOORDWIJK NETHERLANDS",
       badgeClass: "bg-cyan-100 text-cyan-800 dark:bg-cyan-900/40 dark:text-cyan-300",
       title: "Three-Dimensional Modelling of Asymmetric Depressed Collectors",
-      meta: "Lalit Kumar, R. G. Carter and D. Perring • Proc. ESA Workshop on Space TWTAs-1991, ESTEC, Noordwijk
+      meta: "Lalit Kumar, R. G. Carter and D. Perring • Proc. ESA Workshop on Space TWTAs, ESTEC, Noordwijk",
       year: "1991",
       domains: ["collector", "simulation"]
     },
 
-    // ================= 5. NATIONAL CONFERENCES (Selected Key & Full Records) =================
+    // ================= 5. NATIONAL CONFERENCES (8 Items) =================
     {
       type: "nat-conf",
-      badge: "VEDA 2025 • BANGALORE",
+      badge: "VEDA • BANGALORE",
       badgeClass: "bg-teal-100 text-teal-800 dark:bg-teal-900/40 dark:text-teal-300",
       title: "Design and simulation of a UHF band Inductive Output Tube (IOT)",
-      meta: "Presented at National Conference VEDA-2025, MTRDC Bengaluru",
+      meta: "Presented at National Conference VEDA, MTRDC Bengaluru",
       year: "2025",
       domains: ["hpm", "simulation"]
     },
     {
       type: "nat-conf",
-      badge: "VEDA 2015 • MTRDC BANGALORE",
+      badge: "VEDA • MTRDC BANGALORE",
       badgeClass: "bg-teal-100 text-teal-800 dark:bg-teal-900/40 dark:text-teal-300",
       title: "A preliminary experimental demonstration of microwave power transmission",
-      meta: "Jeevan, M., D. Senthil Kumar, R. Seshadri, and Lalit Kumar • Proc. VEDA-2015, 
+      meta: "Jeevan, M., D. Senthil Kumar, R. Seshadri, and Lalit Kumar • Proc. VEDA",
       year: "2015",
       domains: ["hpm"]
     },
     {
       type: "nat-conf",
-      badge: "EWCI 2014 • BANGALORE",
+      badge: "EWCI • BANGALORE",
       badgeClass: "bg-teal-100 text-teal-800 dark:bg-teal-900/40 dark:text-teal-300",
       title: "Design and development of microwave power module for multibeam transmitters for ship borne applications",
-      meta: "Naveen Kumar Sharma, Khilawan Choudhury, Santhosh Kumar Jha, A. J. Zabiulla, K. Mirjith, P. Sidharthan, R. Seshadri, S. Kamath and Lalit Kumar • 3rd Int. Conf. on Electronic Warfare (EWCI 2014)",
+      meta: "Naveen Kumar Sharma, Khilawan Choudhury, Santhosh Kumar Jha, A. J. Zabiulla, K. Mirjith, P. Sidharthan, R. Seshadri, S. Kamath and Lalit Kumar • 3rd Int. Conf. on Electronic Warfare (EWCI)",
       year: "2014",
       domains: ["mpm", "twt"]
     },
     {
       type: "nat-conf",
-      badge: "EWCI 2014 • BANGALORE",
+      badge: "EWCI • BANGALORE",
       badgeClass: "bg-teal-100 text-teal-800 dark:bg-teal-900/40 dark:text-teal-300",
       title: "Design & Development of C-Ku band MPM based transmitter for airborne EW Applications",
-      meta: "Neeraj Kumar, A. K. Singh, K. Mirjith, Ganapathi Hegde, P. Sidharthan, M. Santra, SUM Reddy and Lalit Kumar • EWCI 2014",
+      meta: "Neeraj Kumar, A. K. Singh, K. Mirjith, Ganapathi Hegde, P. Sidharthan, M. Santra, SUM Reddy and Lalit Kumar • EWCI",
       year: "2014",
       domains: ["mpm", "twt"]
     },
     {
       type: "nat-conf",
-      badge: "VEDA 2012 • CEERI PILANI",
+      badge: "VEDA • CEERI PILANI",
       badgeClass: "bg-teal-100 text-teal-800 dark:bg-teal-900/40 dark:text-teal-300",
       title: "Design and development of an MPM based dual transmitter",
-      meta: "S. K. Datta, V. B. Naidu, P. V. Siva Rao, Tapas R. Swain, Amit Kumar Singh, D. Senthil Kumar, P. R. R. Rao et al. • VEDA-2012, CEERI Pilani",
+      meta: "S. K. Datta, V. B. Naidu, P. V. Siva Rao, Tapas R. Swain, Amit Kumar Singh, D. Senthil Kumar, P. R. R. Rao et al. • VEDA, CEERI Pilani",
       year: "2012",
       domains: ["mpm"]
     },
     {
       type: "nat-conf",
-      badge: "VEDA 2012 • CEERI PILANI",
+      badge: "VEDA • CEERI PILANI",
       badgeClass: "bg-teal-100 text-teal-800 dark:bg-teal-900/40 dark:text-teal-300",
       title: "Development of a 150 W pulsed Ku-band multiple beam klystron (MBK)",
-      meta: "Sushil Raina, A. K. Agrawal, Ashok Bansiwal, Mithilesh Kumar, Venkat, M. Vijaykumar, B. M. Fazalunisa et al. • VEDA-2012",
+      meta: "Sushil Raina, A. K. Agrawal, Ashok Bansiwal, Mithilesh Kumar, Venkat, M. Vijaykumar, B. M. Fazalunisa et al. • VEDA",
       year: "2012",
       domains: ["hpm", "ppm"]
     },
     {
       type: "nat-conf",
-      badge: "EWCI 2012",
+      badge: "EWCI",
       badgeClass: "bg-teal-100 text-teal-800 dark:bg-teal-900/40 dark:text-teal-300",
       title: "Development of broadband helix TWTs, microwave power modules and transmitters for EW applications",
-      meta: "S. U. M. Reddy, P. Sidharthan, H. S. Sudhamani, S. Subramanian, M. Santra, S. K. Datta, S. Raina, R. Seshadri, S. Kamath and Lalit Kumar • 2nd Int. Conf. on Electronic Warfare (EWCI 2012)",
+      meta: "S. U. M. Reddy, P. Sidharthan, H. S. Sudhamani, S. Subramanian, M. Santra, S. K. Datta, S. Raina, R. Seshadri, S. Kamath and Lalit Kumar • 2nd Int. Conf. on Electronic Warfare (EWCI)",
       year: "2012",
       domains: ["twt", "mpm"]
     },
     {
       type: "nat-conf",
-      badge: "ETEW 2001 • ADE BANGALORE",
+      badge: "ETEW • ADE BANGALORE",
       badgeClass: "bg-teal-100 text-teal-800 dark:bg-teal-900/40 dark:text-teal-300",
       title: "Microwave Power Module-an electronic super component for EW systems",
-      meta: "Lalit Kumar and K. U. Limaye • Proc. Seminar on Emerging Trends in Electronic Warfare,
+      meta: "Lalit Kumar and K. U. Limaye • Proc. Seminar on Emerging Trends in Electronic Warfare",
       year: "2001",
       domains: ["mpm"]
     },
 
-    // ================= 6. INVITED TALKS, KEYNOTES & LECTURES (Recent & Landmark) =================
+    // ================= 6. INVITED TALKS, KEYNOTES & LECTURES (9 Items) =================
     {
       type: "talk",
-      badge: "INVITED TALK • OCT 2026",
+      badge: "INVITED TALK",
       badgeClass: "bg-indigo-100 text-indigo-800 dark:bg-indigo-900/40 dark:text-indigo-300",
       title: "High Power Microwave Directed Energy Systems for Defence",
-      meta: "Bharat Defence (BDTS) Strategic Colloquium on Electronics & Directed Energy, BITS Pilani, Hyderabad Campus (1 Oct 2026)",
+      meta: "Bharat Defence (BDTS) Strategic Colloquium on Electronics & Directed Energy, BITS Pilani, Hyderabad Campus",
       year: "2026",
       domains: ["hpm"]
     },
     {
       type: "talk",
-      badge: "DRDO OUTREACH • FEB 2026",
+      badge: "DRDO OUTREACH",
       badgeClass: "bg-indigo-100 text-indigo-800 dark:bg-indigo-900/40 dark:text-indigo-300",
       title: "High Power Microwave Directed Energy System: Concepts & Challenges",
-      meta: "DRDO Outreach Program on High Power Microwave, IIT-BHU, Varanasi (19 Feb 2026)",
+      meta: "DRDO Outreach Program on High Power Microwave, IIT-BHU, Varanasi",
       year: "2026",
       domains: ["hpm"]
     },
     {
       type: "talk",
-      badge: "INVITED TALK • DEC 2025",
+      badge: "INVITED TALK",
       badgeClass: "bg-indigo-100 text-indigo-800 dark:bg-indigo-900/40 dark:text-indigo-300",
       title: "Microwave Vacuum Electronics Driving Electric Propulsion",
-      meta: "40th National Symposium on Plasma Science & Technology, IIT Tirupati (27–29 Dec 2025)",
+      meta: "40th National Symposium on Plasma Science & Technology, IIT Tirupati",
       year: "2025",
       domains: ["hpm", "twt"]
     },
     {
       type: "talk",
-      badge: "PLENARY & TUTORIAL • DEC 2025",
+      badge: "PLENARY & TUTORIAL",
       badgeClass: "bg-indigo-100 text-indigo-800 dark:bg-indigo-900/40 dark:text-indigo-300",
       title: "Vacuum Electronic Devices: Forever Young & Growing | Tutorial: HPM Sources, System & Technologies Shaping the Future",
-      meta: "National Conference on Emerging Trends on Vacuum Electron Devices & Applications (VEDA 2025), MTRDC, Bengaluru",
+      meta: "National Conference on Emerging Trends on Vacuum Electron Devices & Applications (VEDA), MTRDC, Bengaluru",
       year: "2025",
       domains: ["twt", "hpm"]
     },
     {
       type: "talk",
-      badge: "CENTENARY & PLENARY TALK • NOV 2024",
+      badge: "CENTENARY & PLENARY TALK",
       badgeClass: "bg-indigo-100 text-indigo-800 dark:bg-indigo-900/40 dark:text-indigo-300",
       title: "(Indian) R & D on Microwave Tubes for Defence & High Power Microwaves DEW for Defence",
-      meta: "Padma Bhushan Dr. Amarjit Singh Centenary Talk & Plenary Lecture, VEDA-2024, CSIR-CEERI, Pilani",
+      meta: "Padma Bhushan Dr. Amarjit Singh Centenary Talk & Plenary Lecture, VEDA, CSIR-CEERI, Pilani",
       year: "2024",
       domains: ["twt", "hpm"]
     },
     {
       type: "talk",
-      badge: "TUTORIAL • SEP 2024",
+      badge: "TUTORIAL",
       badgeClass: "bg-indigo-100 text-indigo-800 dark:bg-indigo-900/40 dark:text-indigo-300",
       title: "Terahertz-wave Vacuum Electronics Devices and Applications",
-      meta: "Tutorial on Terahertz Technology, MTRDC, Bangalore (Sep 2024)",
+      meta: "Tutorial on Terahertz Technology, MTRDC, Bangalore",
       year: "2024",
       domains: ["millimeter"]
     },
     {
       type: "talk",
-      badge: "KEYNOTE ADDRESS • DEC 2022",
+      badge: "KEYNOTE ADDRESS",
       badgeClass: "bg-indigo-100 text-indigo-800 dark:bg-indigo-900/40 dark:text-indigo-300",
       title: "Microwave-THz-wave Technology & Applications – An Indian Perspective",
-      meta: "IEEE Microwaves, Antennas, and Propagation Conference (MAPCON-2022), Bangalore",
+      meta: "IEEE Microwaves, Antennas, and Propagation Conference (MAPCON), Bangalore",
       year: "2022",
       domains: ["millimeter", "twt"]
     },
     {
       type: "talk",
-      badge: "M.TECH WEB-LECTURE SERIES • 2020–2025",
+      badge: "M.TECH WEB-LECTURE SERIES",
       badgeClass: "bg-indigo-100 text-indigo-800 dark:bg-indigo-900/40 dark:text-indigo-300",
       title: "High Power Microwave Sources and Systems Design (15–20 Web-Lectures Series)",
       meta: "Visiting Professor, M.Tech Course on High Power Microwave Systems, Defence Institute of Advanced Technology (DIAT), Pune",
@@ -2069,7 +2068,7 @@ Led a team of young scientists & technologists to strengthen, optimize existing 
     },
     {
       type: "talk",
-      badge: "SLAC STANFORD & UNIV. OF MARYLAND • SEP–OCT 2018",
+      badge: "SLAC STANFORD & UNIV. OF MARYLAND",
       badgeClass: "bg-indigo-100 text-indigo-800 dark:bg-indigo-900/40 dark:text-indigo-300",
       title: "A Perspective on Microwave Vacuum Electronic Devices and Power Modules",
       meta: "SLAC Seminar, Stanford University & IREAP, University of Maryland, College Park, USA",
@@ -2080,52 +2079,52 @@ Led a team of young scientists & technologists to strengthen, optimize existing 
     // ================= 7. TECHNICAL REPORTS & THESIS (7 Items) =================
     {
       type: "report",
-      badge: "TECHNICAL REPORT • LANCASTER UNIV. UK • JUN 1994",
+      badge: "TECHNICAL REPORT • LANCASTER UNIV. UK",
       badgeClass: "bg-purple-100 text-purple-800 dark:bg-purple-900/40 dark:text-purple-300",
       title: "Design Study on a Tilted Electric Field Collector",
-      meta: "Lalit Kumar and R. G. Carter • Lancaster University, UK, 
+      meta: "Lalit Kumar and R. G. Carter • Lancaster University, UK",
       year: "1994",
       domains: ["collector", "simulation"]
     },
     {
       type: "report",
-      badge: "TECHNICAL REPORT • LANCASTER UNIV. UK • OCT 1992",
+      badge: "TECHNICAL REPORT • LANCASTER UNIV. UK",
       badgeClass: "bg-purple-100 text-purple-800 dark:bg-purple-900/40 dark:text-purple-300",
       title: "Study of Interaction Theory for Space TWTs",
-      meta: "Lalit Kumar and R. G. Carter • Lancaster University, UK, 
+      meta: "Lalit Kumar and R. G. Carter • Lancaster University, UK",
       year: "1992",
       domains: ["twt", "slow-wave"]
     },
     {
       type: "report",
-      badge: "FINAL REPORT • LANCASTER UNIV. UK • OCT 1991",
+      badge: "FINAL REPORT • LANCASTER UNIV. UK",
       badgeClass: "bg-purple-100 text-purple-800 dark:bg-purple-900/40 dark:text-purple-300",
       title: "Microwave Tube Design: 3-D Depressed Collector",
-      meta: "Lalit Kumar and R. G. Carter • Lancaster University, UK,
+      meta: "Lalit Kumar and R. G. Carter • Lancaster University, UK",
       year: "1991",
       domains: ["collector", "simulation"]
     },
     {
       type: "report",
-      badge: "SOFTWARE USER MANUAL • LANCASTER UNIV. UK • MAR 1991",
+      badge: "SOFTWARE USER MANUAL • LANCASTER UNIV. UK",
       badgeClass: "bg-purple-100 text-purple-800 dark:bg-purple-900/40 dark:text-purple-300",
       title: "User Manual of LKOBRA: A Package for 3-D Simulation of Asymmetric Depressed Collectors",
-      meta: "Lalit Kumar and R. G. Carter • Lancaster University, UK,
+      meta: "Lalit Kumar and R. G. Carter • Lancaster University, UK",
       year: "1991",
       domains: ["collector", "simulation"]
     },
     {
       type: "report",
-      badge: "PHASE 1 REPORT • LANCASTER UNIV. UK • JUL 1990",
+      badge: "PHASE 1 REPORT • LANCASTER UNIV. UK",
       badgeClass: "bg-purple-100 text-purple-800 dark:bg-purple-900/40 dark:text-purple-300",
       title: "Microwave Tube Design: 3-D Depressed Collector (Phase 1 Report)",
-      meta: "Lalit Kumar and R. G. Carter • Lancaster University, UK,
+      meta: "Lalit Kumar and R. G. Carter • Lancaster University, UK",
       year: "1990",
       domains: ["collector", "simulation"]
     },
     {
       type: "report",
-      badge: "TECHNICAL REPORT • GERMANY • AUG 1985",
+      badge: "TECHNICAL REPORT • GERMANY",
       badgeClass: "bg-purple-100 text-purple-800 dark:bg-purple-900/40 dark:text-purple-300",
       title: "Analysis of Modes in Overmoded Waveguides",
       meta: "Lalit Kumar • TU Hamburg-Harburg & Valvo Roehren und Halbleiterwerke der Philips GmbH, Hamburg",
@@ -2134,7 +2133,7 @@ Led a team of young scientists & technologists to strengthen, optimize existing 
     },
     {
       type: "report",
-      badge: "PH.D. THESIS • BITS PILANI • MAY 1979",
+      badge: "PH.D. THESIS • BITS PILANI",
       badgeClass: "bg-purple-100 text-purple-800 dark:bg-purple-900/40 dark:text-purple-300",
       title: "Radiation from plasma columns excited by circularly symmetric EM sources",
       meta: "Lalit Kumar • Ph.D. Thesis, Birla Institute of Technology & Science (BITS), Pilani",
@@ -2161,12 +2160,9 @@ Led a team of young scientists & technologists to strengthen, optimize existing 
   function updateCategoryCounts() {
     document.getElementById("count-all").textContent = ALL_PUBLICATIONS.length;
     document.getElementById("count-patent").textContent = ALL_PUBLICATIONS.filter(p => p.type === "patent").length;
-    document.getElementById("count-intl-journal").textContent = ALL_PUBLICATIONS.filter(p => p.type === "intl-journal")
-      .length;
-    document.getElementById("count-indian-journal").textContent = ALL_PUBLICATIONS.filter(p => p.type ===
-      "indian-journal").length;
-    document.getElementById("count-intl-conf").textContent = ALL_PUBLICATIONS.filter(p => p.type === "intl-conf")
-    .length;
+    document.getElementById("count-intl-journal").textContent = ALL_PUBLICATIONS.filter(p => p.type === "intl-journal").length;
+    document.getElementById("count-indian-journal").textContent = ALL_PUBLICATIONS.filter(p => p.type === "indian-journal").length;
+    document.getElementById("count-intl-conf").textContent = ALL_PUBLICATIONS.filter(p => p.type === "intl-conf").length;
     document.getElementById("count-nat-conf").textContent = ALL_PUBLICATIONS.filter(p => p.type === "nat-conf").length;
     document.getElementById("count-talk").textContent = ALL_PUBLICATIONS.filter(p => p.type === "talk").length;
     document.getElementById("count-report").textContent = ALL_PUBLICATIONS.filter(p => p.type === "report").length;
@@ -2201,16 +2197,23 @@ Led a team of young scientists & technologists to strengthen, optimize existing 
 
     noPubs.classList.add("hidden");
     container.innerHTML = filtered.map(item => `
-      <div class="p-4 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700/80 hover:border-blue-500/60 transition-all shadow-2xs">
-        <span class="inline-block px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider mb-1.5 ${item.badgeClass}">
-          ${item.badge}
-        </span>
-        <h3 class="text-sm font-bold text-slate-900 dark:text-white leading-snug">
-          ${item.title}
-        </h3>
-        <p class="text-xs text-slate-600 dark:text-slate-300 mt-1">
-          ${item.meta}
-        </p>
+      <div class="p-4 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700/80 hover:border-blue-500/60 transition-all shadow-2xs flex items-start justify-between gap-4">
+        <div class="min-w-0 flex-1">
+          <span class="inline-block px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider mb-1.5 ${item.badgeClass}">
+            ${item.badge}
+          </span>
+          <h3 class="text-sm font-bold text-slate-900 dark:text-white leading-snug">
+            ${item.title}
+          </h3>
+          <p class="text-xs text-slate-600 dark:text-slate-300 mt-1">
+            ${item.meta}
+          </p>
+        </div>
+        <div class="shrink-0 self-start">
+          <span class="inline-flex items-center px-2.5 py-1 rounded-lg text-xs font-extrabold bg-slate-100 dark:bg-slate-900 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-700">
+            ${item.year}
+          </span>
+        </div>
       </div>
     `).join("");
   }
@@ -2255,8 +2258,7 @@ Led a team of young scientists & technologists to strengthen, optimize existing 
 
     document.querySelectorAll(".domain-item").forEach(btn => {
       const icon = btn.querySelector(".check-icon");
-      if (btn.textContent.includes(label) || (domain === "all" && btn.textContent.includes(
-        "All Research Domains"))) {
+      if (btn.textContent.includes(label) || (domain === "all" && btn.textContent.includes("All Research Domains"))) {
         icon.classList.remove("hidden");
       } else {
         icon.classList.add("hidden");
@@ -2879,4 +2881,3 @@ window.handleContactSubmit = function(e) {
   </script>
 </body>
 </html>
-```[cite: 2, 5]
